@@ -1,0 +1,69 @@
+# Compiled class file
+*.class
+.idea/*.xml
+
+# MacOS
+.DS_Store
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+replay_pid*
+
+# ignore large demand files
+CoreModule/src/main/resources/Demand/
+CoreModule/src/main/resources/Supply/
+CoreModule/src/main/resources/Output/
+CoreModule/src/main/resources/hongkong_order.json
+CoreModule/src/main/resources/Graph/Bus/bus_passenger.csv
+CoreModule/src/main/resources/traffic_flow*
+
+# ignore large graph source files
+
+# ignore large output files
+CoreModule/src/main/resources/traffic_flow.csv
+CoreModule/src/main/resources/carInfo.csv
+
+# ignore directorys that are created by mistake
+CoreModule/CoreModule
+CoreModule/D:
+
+# ignore idea files
+.idea/
+
+# ignore pom.xml
+pom.xml
+
+# Local Python caches and installed JavaScript dependencies
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Generated reinforcement-learning experiment outputs and checkpoints
+CoreModule/src/main/resources/RL Scripts/artifacts/
+
+# Local datasets and analysis outputs not published with the source code
+CoreModule/src/main/resources/Graph/Rail/MTR_Service_Network (1).csv
+analysis/atc/*.gml
+analysis/atc/extracted/
+analysis/atc/outputs/
+analysis/atc/spatial/
+analysis/basemaps/*.json
+analysis/basemaps/*.geojson

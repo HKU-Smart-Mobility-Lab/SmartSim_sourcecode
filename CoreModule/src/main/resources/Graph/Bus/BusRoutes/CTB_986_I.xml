@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_986I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001315</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港島民生書院, 太安街</name_tc>
+    <name_en>Munsang College (Hong Kong Island), Tai On Street</name_en>
+    <lat>22.283046192091</lat>
+    <long>114.22329985053</long>
+    <name_sc>港岛民生书院, 太安街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001367</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太富街, 筲箕灣道</name_tc>
+    <name_en>Tai Foo Street, Shau Kei Wan Road</name_en>
+    <lat>22.283156802091</lat>
+    <long>114.22094909053</long>
+    <name_sc>太富街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001288</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>康怡廣場, 康山道</name_tc>
+    <name_en>Kornhill Plaza, Kornhill Road</name_en>
+    <lat>22.284499762091</lat>
+    <long>114.21671745053</long>
+    <name_sc>康怡广场, 康山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001273</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太古坊, 英皇道</name_tc>
+    <name_en>Taikoo Place, King's Road</name_en>
+    <lat>22.286667942091</lat>
+    <long>114.21039739053</long>
+    <name_sc>太古坊, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001274</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>民新街, 英皇道</name_tc>
+    <name_en>Mansion Street, King's Road</name_en>
+    <lat>22.289926312091</lat>
+    <long>114.20930325053</long>
+    <name_sc>民新街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001275</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>模範邨, 英皇道</name_tc>
+    <name_en>Model Housing Estate, King's Road</name_en>
+    <lat>22.291544482091</lat>
+    <long>114.20766679053</long>
+    <name_sc>模范邨, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001276</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>健康村, 英皇道</name_tc>
+    <name_en>Healthy Village, King's Road</name_en>
+    <lat>22.291912702091</lat>
+    <long>114.20634072053</long>
+    <name_sc>健康村, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001277</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>健威花園, 英皇道</name_tc>
+    <name_en>Healthy Gardens, King's Road</name_en>
+    <lat>22.291810122091</lat>
+    <long>114.20389006053</long>
+    <name_sc>健威花园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001279</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>琴行街, 英皇道</name_tc>
+    <name_en>Kam Hong Street, King's Road</name_en>
+    <lat>22.291204122091</lat>
+    <long>114.20095851053</long>
+    <name_sc>琴行街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001628</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.305020162091</lat>
+    <long>114.15920401053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001926</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新翠邨, 紅梅谷路</name_tc>
+    <name_en>Sun Chui Estate, Hung Mui Kuk Road</name_en>
+    <lat>22.370602292091</lat>
+    <long>114.17966726053</long>
+    <name_sc>新翠邨, 红梅谷路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>003551</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>隆亨邨, 田心街</name_tc>
+    <name_en>Lung Hang Estate, Tin Sam Street</name_en>
+    <lat>22.368459912091</lat>
+    <long>114.17807776053</long>
+    <name_sc>隆亨邨, 田心街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003552</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>下徑口村, 顯徑街</name_tc>
+    <name_en>Ha Keng Hau Village, Hin Keng Street</name_en>
+    <lat>22.365397912091</lat>
+    <long>114.17530424053</long>
+    <name_sc>下径口村, 显径街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003553</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>顯田村, 顯徑街</name_tc>
+    <name_en>Hin Tin Village, Hin Keng Street</name_en>
+    <lat>22.362876362091</lat>
+    <long>114.17245847053</long>
+    <name_sc>显田村, 显径街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003554</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>顯田遊樂場, 車公廟路</name_tc>
+    <name_en>Hin Tin Playground, Che Kung Miu Road</name_en>
+    <lat>22.365597312091</lat>
+    <long>114.17302211053</long>
+    <name_sc>显田游乐场, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>003555</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>名城, 車公廟路</name_tc>
+    <name_en>Festival City, Che Kung Miu Road</name_en>
+    <lat>22.368819942091</lat>
+    <long>114.17502124053</long>
+    <name_sc>名城, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001908</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大圍站, 車公廟路</name_tc>
+    <name_en>Tai Wai Station, Che Kung Miu Road</name_en>
+    <lat>22.372602942091</lat>
+    <long>114.18037944053</long>
+    <name_sc>大围站, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001909</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>車公廟, 車公廟路</name_tc>
+    <name_en>Che Kung Temple, Che Kung Miu Road</name_en>
+    <lat>22.374610892091</lat>
+    <long>114.18401355053</long>
+    <name_sc>车公庙, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001910</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>秦石邨, 車公廟路</name_tc>
+    <name_en>Chun Shek Estate, Che Kung Miu Road</name_en>
+    <lat>22.374475262091</lat>
+    <long>114.18663344053</long>
+    <name_sc>秦石邨, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001928</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>乙明邨,  乙明邨街</name_tc>
+    <name_en>Jat Min Chuen, Jat Min Chuen Street</name_en>
+    <lat>22.376165782091</lat>
+    <long>114.19165496053</long>
+    <name_sc>乙明邨,  乙明邨街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001952</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>沙角邨, 沙角街</name_tc>
+    <name_en>Sha Kok Estate, Sha Kok Street</name_en>
+    <lat>22.377280142091</lat>
+    <long>114.19482595053</long>
+    <name_sc>沙角邨, 沙角街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>003761</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>沙田圍</name_tc>
+    <name_en>Sha Tin Wai</name_en>
+    <lat>22.380412232091</lat>
+    <long>114.19640457053</long>
+    <name_sc>沙田围</name_sc>
+  </Station>
+</Route>

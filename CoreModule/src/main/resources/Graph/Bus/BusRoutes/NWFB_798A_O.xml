@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_798AO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001676</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>康盛花園</name_tc>
+    <name_en>Hong Sing Garden</name_en>
+    <lat>22.318373042091</lat>
+    <long>114.25406947053</long>
+    <name_sc>康盛花园</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001677</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>康盛花園, 寶琳北路</name_tc>
+    <name_en>Hong Sing Garden, Po Lam Road North</name_en>
+    <lat>22.319789002091</lat>
+    <long>114.25412188053</long>
+    <name_sc>康盛花园, 宝琳北路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001678</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>翠林邨, 寶琳北路</name_tc>
+    <name_en>Tsui Lam Estate, Po Lam Road North</name_en>
+    <lat>22.322747372091</lat>
+    <long>114.25016544053</long>
+    <name_sc>翠林邨, 宝琳北路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001679</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寶林消防局, 寶琳北路</name_tc>
+    <name_en>Po Lam Fire Station, Po Lam Road North</name_en>
+    <lat>22.326449382091</lat>
+    <long>114.25186367053</long>
+    <name_sc>宝林消防局, 宝琳北路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001680</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>英明苑, 寶琳北路</name_tc>
+    <name_en>Ying Ming Court, Po Lam Road North</name_en>
+    <lat>22.327210912091</lat>
+    <long>114.25595275053</long>
+    <name_sc>英明苑, 宝琳北路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001681</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳賽馬會診所, 寶琳北路</name_tc>
+    <name_en>Tseung Kwan O Jockey Club Clinic, Po Lam Road North</name_en>
+    <lat>22.324870992091</lat>
+    <long>114.25931898053</long>
+    <name_sc>将军澳赛马会诊所, 宝琳北路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001672</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>景林邨, 寶琳北路</name_tc>
+    <name_en>King Lam Estate, Po Lam Road North</name_en>
+    <lat>22.322123952091</lat>
+    <long>114.26144316053</long>
+    <name_sc>景林邨, 宝琳北路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001727</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>重華路</name_tc>
+    <name_en>Chung Wa Road</name_en>
+    <lat>22.316936322091</lat>
+    <long>114.26586361053</long>
+    <name_sc>重华路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001736</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南豐廣場, 培成路</name_tc>
+    <name_en>Nan Fung Plaza, Pui Shing Road</name_en>
+    <lat>22.315095992091</lat>
+    <long>114.26411167053</long>
+    <name_sc>南丰广场, 培成路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001737</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>厚德邨, 寶寧路</name_tc>
+    <name_en>Hau Tak Estate, Po Ning Road</name_en>
+    <lat>22.319202182091</lat>
+    <long>114.26406339053</long>
+    <name_sc>厚德邨, 宝宁路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>003599</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>頌明苑, 寶順路</name_tc>
+    <name_en>Chung Ming Court, Po Shun Road</name_en>
+    <lat>22.317981212091</lat>
+    <long>114.26210648053</long>
+    <name_sc>颂明苑, 宝顺路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>003589</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳隧道巴士轉乘站</name_tc>
+    <name_en>Tseung Kwan O Tunnel Bus-Bus Interchange</name_en>
+    <lat>22.315073802091</lat>
+    <long>114.24024319053</long>
+    <name_sc>将军澳隧道巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001985</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大老山隧道收費廣場</name_tc>
+    <name_en>Tate's Cairn Tunnel Toll Plaza</name_en>
+    <lat>22.376911412091</lat>
+    <long>114.21178876053</long>
+    <name_sc>大老山隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001962</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>田園閣, 沙田圍路</name_tc>
+    <name_en>Greenfield Court, Sha Tin Wai Road</name_en>
+    <lat>22.380025852091</lat>
+    <long>114.19513094053</long>
+    <name_sc>田园阁, 沙田围路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001961</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>沙田站</name_tc>
+    <name_en>Sha Tin Station</name_en>
+    <lat>22.383442502091</lat>
+    <long>114.18809125053</long>
+    <name_sc>沙田站</name_sc>
+  </Station>
+</Route>

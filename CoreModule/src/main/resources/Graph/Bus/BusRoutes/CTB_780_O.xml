@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_780O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002591</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>柴灣 (東)</name_tc>
+    <name_en>Chai Wan (East)</name_en>
+    <lat>22.266863072091</lat>
+    <long>114.24538577053</long>
+    <name_sc>柴湾 (东)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001227</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>樂軒臺, 柴灣道</name_tc>
+    <name_en>Lok Hin Terrace, Chai Wan Road</name_en>
+    <lat>22.264883822091</lat>
+    <long>114.24156861053</long>
+    <name_sc>乐轩台, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001228</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>環翠商場, 柴灣道</name_tc>
+    <name_en>Wan Tsui Shopping Centre, Chai Wan Road</name_en>
+    <lat>22.263138192091</lat>
+    <long>114.23878619053</long>
+    <name_sc>环翠商场, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001339</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>環翠邨澤翠樓, 環翠道</name_tc>
+    <name_en>Chak Tsui House Wan Tsui Estate, Wan Tsui Road</name_en>
+    <lat>22.262518442091</lat>
+    <long>114.23664512053</long>
+    <name_sc>环翠邨泽翠楼, 环翠道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001340</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>興華邨卓華樓, 環翠道</name_tc>
+    <name_en>Cheuk Wah House Hing Wah Estate, Wan Tsui Road</name_en>
+    <lat>22.261748512091</lat>
+    <long>114.23498678053</long>
+    <name_sc>兴华邨卓华楼, 环翠道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001341</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>興華邨豐興樓, 環翠道</name_tc>
+    <name_en>Fung Hing House Hing Wah Estate, Wan Tsui Road</name_en>
+    <lat>22.262516262091</lat>
+    <long>114.23426978053</long>
+    <name_sc>兴华邨丰兴楼, 环翠道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001387</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>興華邨裕興樓, 柴灣道</name_tc>
+    <name_en>Yu Hing House Hing Wah Estate, Chai Wan Road</name_en>
+    <lat>22.264334082091</lat>
+    <long>114.23446855053</long>
+    <name_sc>兴华邨裕兴楼, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001229</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天主教海星堂, 柴灣道</name_tc>
+    <name_en>Star of the Sea Catholic Church, Chai Wan Road</name_en>
+    <lat>22.265027152091</lat>
+    <long>114.23373522053</long>
+    <name_sc>天主教海星堂, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001230</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>興民邨, 柴灣道</name_tc>
+    <name_en>Hing Man Estate, Chai Wan Road</name_en>
+    <lat>22.267894132091</lat>
+    <long>114.23341093053</long>
+    <name_sc>兴民邨, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001231</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>山翠苑, 柴灣道</name_tc>
+    <name_en>Shan Tsui Court, Chai Wan Road</name_en>
+    <lat>22.269331482091</lat>
+    <long>114.23354147053</long>
+    <name_sc>山翠苑, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001232</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>筲箕灣東官立中學, 柴灣道</name_tc>
+    <name_en>Shau Kei Wan East Government Secondary School, Chai Wan Road</name_en>
+    <lat>22.272471812091</lat>
+    <long>114.23263770053</long>
+    <name_sc>筲箕湾东官立中学, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001233</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>阿公岩道, 柴灣道</name_tc>
+    <name_en>A Kung Ngam Road, Chai Wan Road</name_en>
+    <lat>22.274719782091</lat>
+    <long>114.23085406053</long>
+    <name_sc>阿公岩道, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002417</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>舊灣仔警署, 告士打道</name_tc>
+    <name_en>Old Wan Chai Police Station, Gloucester Road</name_en>
+    <lat>22.279365262091</lat>
+    <long>114.17502194053</long>
+    <name_sc>旧湾仔警署, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002421</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>分域街, 告士打道</name_tc>
+    <name_en>Fenwick Street, Gloucester Road</name_en>
+    <lat>22.279171322091</lat>
+    <long>114.17096442053</long>
+    <name_sc>分域街, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001074</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海富中心, 夏慤道</name_tc>
+    <name_en>Admiralty Centre, Harcourt Road</name_en>
+    <lat>22.279523082091</lat>
+    <long>114.16514437053</long>
+    <name_sc>海富中心, 夏悫道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001033</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>皇后像廣場, 干諾道中</name_tc>
+    <name_en>Statue Square, Connaught Road Central</name_en>
+    <lat>22.281992192091</lat>
+    <long>114.16003822053</long>
+    <name_sc>皇后像广场, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001181</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>域多利皇后街, 干諾道中</name_tc>
+    <name_en>Queen Victoria Street, Connaught Road Central</name_en>
+    <lat>22.284417192091</lat>
+    <long>114.15666707053</long>
+    <name_sc>域多利皇后街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001036</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>租庇利街, 干諾道中</name_tc>
+    <name_en>Jubilee Street, Connaught Road Central</name_en>
+    <lat>22.285203642091</lat>
+    <long>114.15604393053</long>
+    <name_sc>租庇利街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001185</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>永和街, 干諾道中</name_tc>
+    <name_en>Wing Wo Street, Connaught Road Central</name_en>
+    <lat>22.285954582091</lat>
+    <long>114.15497687053</long>
+    <name_sc>永和街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001170</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環 3 號碼頭, 民光街</name_tc>
+    <name_en>Central Pier 3, Man Kwong Street</name_en>
+    <lat>22.287492242091</lat>
+    <long>114.15733493053</long>
+    <name_sc>中环 3 号码头, 民光街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001195</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環 5 號碼頭</name_tc>
+    <name_en>Central Pier 5</name_en>
+    <lat>22.286879172091</lat>
+    <long>114.15919907053</long>
+    <name_sc>中环 5 号码头</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001145</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環碼頭</name_tc>
+    <name_en>Central Ferry Piers</name_en>
+    <lat>22.286355062091</lat>
+    <long>114.15973537053</long>
+    <name_sc>中环码头</name_sc>
+  </Station>
+</Route>

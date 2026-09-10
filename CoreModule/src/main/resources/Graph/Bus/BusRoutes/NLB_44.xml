@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_44">
+  <Station>
+    <seq>1</seq>
+    <stopId>289</stopId>
+    <stopName_c>逸東邨</stopName_c>
+    <stopName_s>逸东邨</stopName_s>
+    <stopName_e>Yat Tung Estate</stopName_e>
+    <stopLocation_c>逸東街</stopLocation_c>
+    <stopLocation_s>逸东街</stopLocation_s>
+    <stopLocation_e>Yat Tung Street</stopLocation_e>
+    <lat>22.28205300</lat>
+    <lng>113.93586200</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>76</stopId>
+    <stopName_c>北大嶼山醫院(南行)</stopName_c>
+    <stopName_s>北大屿山医院(南行)</stopName_s>
+    <stopName_e>North Lantau Hospital (South Bound)</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.28186100</lat>
+    <lng>113.93880300</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>77</stopId>
+    <stopName_c>東涌消防局</stopName_c>
+    <stopName_s>东涌消防局</stopName_s>
+    <stopName_e>Tung Chung Fire Station</stopName_e>
+    <stopLocation_c>順東路</stopLocation_c>
+    <stopLocation_s>顺东路</stopLocation_s>
+    <stopLocation_e>Shun Tung Road</stopLocation_e>
+    <lat>22.28603000</lat>
+    <lng>113.94105700</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>78</stopId>
+    <stopName_c>東涌纜車站</stopName_c>
+    <stopName_s>东涌缆车站</stopName_s>
+    <stopName_e>Tung Chung Cable Car Terminal</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28930100</lat>
+    <lng>113.93873300</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>105</stopId>
+    <stopName_c>東涌港鐵站</stopName_c>
+    <stopName_s>东涌港铁站</stopName_s>
+    <stopName_e>Tung Chung MTR Station</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28961300</lat>
+    <lng>113.94021000</lng>
+  </Station>
+</Route>

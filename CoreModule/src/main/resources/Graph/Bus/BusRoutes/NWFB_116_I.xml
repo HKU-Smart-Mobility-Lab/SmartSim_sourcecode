@@ -1,0 +1,366 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_116I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>003028</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>慈雲山 (中)</name_tc>
+    <name_en>Tsz Wan Shan (Central)</name_en>
+    <lat>22.348597652091</lat>
+    <long>114.20018681053</long>
+    <name_sc>慈云山 (中)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001701</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>慈正邨正暉樓, 慈雲山道</name_tc>
+    <name_en>Ching Fai House Tsz Ching Estate, Tsz Wan Shan Road</name_en>
+    <lat>22.350188592091</lat>
+    <long>114.20095618053</long>
+    <name_sc>慈正邨正晖楼, 慈云山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001702</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>慈正邨正康樓, 慈雲山道</name_tc>
+    <name_en>Ching Hong House Tsz Ching Estate, Tsz Wan Shan Road</name_en>
+    <lat>22.348658942091</lat>
+    <long>114.20301440053</long>
+    <name_sc>慈正邨正康楼, 慈云山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001703</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>德愛中學, 慈雲山道</name_tc>
+    <name_en>Tak Oi Secondary School, Tsz Wan Shan Road</name_en>
+    <lat>22.347405502091</lat>
+    <long>114.20422544053</long>
+    <name_sc>德爱中学, 慈云山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>003029</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鑽石山火葬場, 蒲崗村道</name_tc>
+    <name_en>Diamond Hill Crematorium, Po Kong Village Road</name_en>
+    <lat>22.344808562091</lat>
+    <long>114.20705941053</long>
+    <name_sc>钻石山火葬场, 蒲岗村道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001704</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富山邨, 蒲崗村道</name_tc>
+    <name_en>Fu Shan Estate, Po Kong Village Road</name_en>
+    <lat>22.342419562091</lat>
+    <long>114.20805112053</long>
+    <name_sc>富山邨, 蒲岗村道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001705</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>斧山道運動場, 斧山道</name_tc>
+    <name_en>Hammer Hill Road Sports Ground, Hammer Hill Road</name_en>
+    <lat>22.339720692091</lat>
+    <long>114.20736776053</long>
+    <name_sc>斧山道运动场, 斧山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001699</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>四美街, 彩虹道</name_tc>
+    <name_en>Sze Mei Street, Choi Hung Road</name_en>
+    <lat>22.337937222091</lat>
+    <long>114.20174654053</long>
+    <name_sc>四美街, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001450</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>彩虹道遊樂場, 彩虹道</name_tc>
+    <name_en>Choi Hung Road Playground, Choi Hung Road</name_en>
+    <lat>22.337495022091</lat>
+    <long>114.19561951053</long>
+    <name_sc>彩虹道游乐场, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001451</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寧遠街, 彩虹道</name_tc>
+    <name_en>Ning Yuen Street, Choi Hung Road</name_en>
+    <lat>22.334144962091</lat>
+    <long>114.19475521053</long>
+    <name_sc>宁远街, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001577</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富豪東方酒店, 太子道東</name_tc>
+    <name_en>Regal Oriental Hotel, Prince Edward Road East</name_en>
+    <lat>22.327146622091</lat>
+    <long>114.19053280053</long>
+    <name_sc>富豪东方酒店, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>003030</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>馬頭角道, 馬頭涌道</name_tc>
+    <name_en>Ma Tau Kok Road, Ma Tau Chung Road</name_en>
+    <lat>22.322379282091</lat>
+    <long>114.18776440053</long>
+    <name_sc>马头角道, 马头涌道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001538</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>土瓜灣街市, 馬頭圍道</name_tc>
+    <name_en>To Kwa Wan Market, Ma Tau Wai Road</name_en>
+    <lat>22.317651292091</lat>
+    <long>114.18770359053</long>
+    <name_sc>土瓜湾街市, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001643</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>浙江街遊樂場, 漆咸道北</name_tc>
+    <name_en>Chi Kiang Street Playground, Chatham Road North</name_en>
+    <lat>22.313753452091</lat>
+    <long>114.18730143053</long>
+    <name_sc>浙江街游乐场, 漆咸道北</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001644</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北拱街, 漆咸道北</name_tc>
+    <name_en>Pak Kung Street, Chatham Road North</name_en>
+    <lat>22.311833242091</lat>
+    <long>114.18612626053</long>
+    <name_sc>北拱街, 漆咸道北</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001415</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>平治街, 漆咸道北</name_tc>
+    <name_en>Ping Chi Street, Chatham Road North</name_en>
+    <lat>22.309564142091</lat>
+    <long>114.18459248053</long>
+    <name_sc>平治街, 漆咸道北</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001476</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海底隧道收費廣場</name_tc>
+    <name_en>Cross Harbour Tunnel Toll Plaza</name_en>
+    <lat>22.303015922091</lat>
+    <long>114.18084154053</long>
+    <name_sc>海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>002456</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>雲翠大廈, 禮頓道</name_tc>
+    <name_en>Bonaventure House, Leighton Road</name_en>
+    <lat>22.277441222091</lat>
+    <long>114.18464429053</long>
+    <name_sc>云翠大厦, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>002474</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>邊寧頓街</name_tc>
+    <name_en>Pennington Street</name_en>
+    <lat>22.278458822091</lat>
+    <long>114.18603081053</long>
+    <name_sc>边宁顿街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>002673</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南洋酒店, 摩理臣山道</name_tc>
+    <name_en>South Pacific Hotel, Morrison Hill Road</name_en>
+    <lat>22.277139682091</lat>
+    <long>114.18010487053</long>
+    <name_sc>南洋酒店, 摩理臣山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>002438</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>崇光百貨, 軒尼詩道</name_tc>
+    <name_en>Sogo Department Store, Hennessy Road</name_en>
+    <lat>22.280207632091</lat>
+    <long>114.18417804053</long>
+    <name_sc>崇光百货, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>001213</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>維多利亞公園, 高士威道</name_tc>
+    <name_en>Victoria Park, Causeway Road</name_en>
+    <lat>22.281133262091</lat>
+    <long>114.19006592053</long>
+    <name_sc>维多利亚公园, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>001259</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>銀幕街, 英皇道</name_tc>
+    <name_en>Ngan Mok Street, King's Road</name_en>
+    <lat>22.283615512091</lat>
+    <long>114.19246041053</long>
+    <name_sc>银幕街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>001260</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>七海商業中心, 英皇道</name_tc>
+    <name_en>7 Seas Shopping Centre, King's Road</name_en>
+    <lat>22.287742812091</lat>
+    <long>114.19296558053</long>
+    <name_sc>七海商业中心, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>001261</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>電廠街, 英皇道</name_tc>
+    <name_en>Tin Chong Street, King's Road</name_en>
+    <lat>22.290056622091</lat>
+    <long>114.19505769053</long>
+    <name_sc>电厂街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>26</seq>
+    <stop>001262</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>糖水道, 英皇道</name_tc>
+    <name_en>Tong Shui Road, King's Road</name_en>
+    <lat>22.290808072091</lat>
+    <long>114.19810570053</long>
+    <name_sc>糖水道, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>27</seq>
+    <stop>001264</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>港運城, 英皇道</name_tc>
+    <name_en>Island Place, King's Road</name_en>
+    <lat>22.291703622091</lat>
+    <long>114.20248986053</long>
+    <name_sc>港运城, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>28</seq>
+    <stop>001265</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>健康村, 英皇道</name_tc>
+    <name_en>Healthy Village, King's Road</name_en>
+    <lat>22.292089592091</lat>
+    <long>114.20652344053</long>
+    <name_sc>健康村, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>29</seq>
+    <stop>002677</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>模範邨, 英皇道</name_tc>
+    <name_en>Model Housing Estate, King's Road</name_en>
+    <lat>22.291670382091</lat>
+    <long>114.20785144053</long>
+    <name_sc>模范邨, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>30</seq>
+    <stop>003338</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>民新街, 英皇道</name_tc>
+    <name_en>Mansion Street, King's Road</name_en>
+    <lat>22.290055362091</lat>
+    <long>114.20945578053</long>
+    <name_sc>民新街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>31</seq>
+    <stop>001268</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新威園, 英皇道</name_tc>
+    <name_en>Sunway Gardens, King's Road</name_en>
+    <lat>22.285544382091</lat>
+    <long>114.21133814053</long>
+    <name_sc>新威园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>32</seq>
+    <stop>002776</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>基利路</name_tc>
+    <name_en>Greig Road</name_en>
+    <lat>22.283896142091</lat>
+    <long>114.21358259053</long>
+    <name_sc>基利路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>33</seq>
+    <stop>002799</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鰂魚涌</name_tc>
+    <name_en>Quarry Bay</name_en>
+    <lat>22.284230752091</lat>
+    <long>114.21281931053</long>
+    <name_sc>鲗鱼涌</name_sc>
+  </Station>
+</Route>

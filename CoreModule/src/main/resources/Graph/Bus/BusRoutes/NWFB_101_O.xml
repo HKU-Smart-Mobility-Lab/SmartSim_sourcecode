@@ -1,0 +1,388 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_101O" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001152</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅尼地城</name_tc>
+    <name_en>Kennedy Town</name_en>
+    <lat>22.282034062091</lat>
+    <long>114.12264943053</long>
+    <name_sc>坚尼地城</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001163</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西市街, 域多利道</name_tc>
+    <name_en>Sai See Street, Victoria Road</name_en>
+    <lat>22.282182852091</lat>
+    <long>114.12521679053</long>
+    <name_sc>西市街, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001022</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>爹核士街, 吉席街</name_tc>
+    <name_en>Davis Street, Catchick Street</name_en>
+    <lat>22.283220932091</lat>
+    <long>114.12755609053</long>
+    <name_sc>爹核士街, 吉席街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001081</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西祥街, 堅彌地城海旁</name_tc>
+    <name_en>Sai Cheung Street, Kennedy Town Praya</name_en>
+    <lat>22.284984992091</lat>
+    <long>114.13095631053</long>
+    <name_sc>西祥街, 坚弥地城海旁</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001059</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅尼地城游泳池休憩處, 德輔道西</name_tc>
+    <name_en>Kennedy Town Swimming Pool Sitting-out Area, Des Voeux Road West</name_en>
+    <lat>22.287202282091</lat>
+    <long>114.13257171053</long>
+    <name_sc>坚尼地城游泳池休憩处, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001060</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山道, 德輔道西</name_tc>
+    <name_en>Hill Road, Des Voeux Road West</name_en>
+    <lat>22.287192342091</lat>
+    <long>114.13433789053</long>
+    <name_sc>山道, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001192</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>均益大廈第二期, 德輔道西</name_tc>
+    <name_en>Kwan Yick Building Phase II, Des Voeux Road West</name_en>
+    <lat>22.287246062091</lat>
+    <long>114.13780956053</long>
+    <name_sc>均益大厦第二期, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002734</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西區警署, 德輔道西</name_tc>
+    <name_en>Western Police Station, Des Voeux Road West</name_en>
+    <lat>22.287766442091</lat>
+    <long>114.13975075053</long>
+    <name_sc>西区警署, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001064</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東邊街, 德輔道西</name_tc>
+    <name_en>Eastern Street, Des Voeux Road West</name_en>
+    <lat>22.287915452091</lat>
+    <long>114.14422510053</long>
+    <name_sc>东边街, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001065</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>修打蘭街, 德輔道西</name_tc>
+    <name_en>Sutherland Street, Des Voeux Road West</name_en>
+    <lat>22.287779782091</lat>
+    <long>114.14637128053</long>
+    <name_sc>修打兰街, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001044</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>林士街, 德輔道中</name_tc>
+    <name_en>Rumsey Street, Des Voeux Road Central</name_en>
+    <lat>22.286050072091</lat>
+    <long>114.15372775053</long>
+    <name_sc>林士街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002737</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>砵典乍街, 德輔道中</name_tc>
+    <name_en>Pottinger Street, Des Voeux Road Central</name_en>
+    <lat>22.283948002091</lat>
+    <long>114.15630946053</long>
+    <name_sc>砵典乍街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001051</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>皇后像廣場, 德輔道中</name_tc>
+    <name_en>Statue Square, Des Voeux Road Central</name_en>
+    <lat>22.280748762091</lat>
+    <long>114.15964401053</long>
+    <name_sc>皇后像广场, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002427</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>軍器廠街, 軒尼詩道</name_tc>
+    <name_en>Arsenal Street, Hennessy Road</name_en>
+    <lat>22.277848662091</lat>
+    <long>114.16894462053</long>
+    <name_sc>军器厂街, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002431</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>柯布連道, 軒尼詩道</name_tc>
+    <name_en>O'Brien Road, Hennessy Road</name_en>
+    <lat>22.277694092091</lat>
+    <long>114.17312989053</long>
+    <name_sc>柯布连道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002413</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大有廣場, 菲林明道</name_tc>
+    <name_en>Tai Yau Plaza, Fleming Road</name_en>
+    <lat>22.276992282091</lat>
+    <long>114.17491050053</long>
+    <name_sc>大有广场, 菲林明道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>002539</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>克街, 灣仔道</name_tc>
+    <name_en>Heard Street, Wan Chai Road</name_en>
+    <lat>22.277181682091</lat>
+    <long>114.17717573053</long>
+    <name_sc>克街, 湾仔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>002968</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南洋酒店, 摩理臣山道</name_tc>
+    <name_en>South Pacific Hotel, Morrison Hill Road</name_en>
+    <lat>22.276754282091</lat>
+    <long>114.18038082053</long>
+    <name_sc>南洋酒店, 摩理臣山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001475</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海底隧道收費廣場</name_tc>
+    <name_en>Cross Harbour Tunnel Toll Plaza</name_en>
+    <lat>22.302817792091</lat>
+    <long>114.18008423053</long>
+    <name_sc>海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001412</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山谷道, 漆咸道北</name_tc>
+    <name_en>Valley Road, Chatham Road North</name_en>
+    <lat>22.309305192091</lat>
+    <long>114.18379162053</long>
+    <name_sc>山谷道, 漆咸道北</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>001413</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北拱街, 漆咸道北</name_tc>
+    <name_en>Pak Kung Street, Chatham Road North</name_en>
+    <lat>22.312201072091</lat>
+    <long>114.18612482053</long>
+    <name_sc>北拱街, 漆咸道北</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>001534</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>落山道, 馬頭圍道</name_tc>
+    <name_en>Lok Shan Road, Ma Tau Wai Road</name_en>
+    <lat>22.316614492091</lat>
+    <long>114.18747797053</long>
+    <name_sc>落山道, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>001535</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天光道, 馬頭圍道</name_tc>
+    <name_en>Tin Kwong Road, Ma Tau Wai Road</name_en>
+    <lat>22.319316112091</lat>
+    <long>114.18745764053</long>
+    <name_sc>天光道, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>001772</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>馬頭圍邨洋葵樓, 馬頭涌道</name_tc>
+    <name_en>Geranium House Ma Tau Wai Estate, Ma Tau Chung Road</name_en>
+    <lat>22.322467342091</lat>
+    <long>114.18759772053</long>
+    <name_sc>马头围邨洋葵楼, 马头涌道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>001529</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>亞皆老街遊樂場, 馬頭涌道</name_tc>
+    <name_en>Argyle Street Playground, Ma Tau Chung Road</name_en>
+    <lat>22.326431422091</lat>
+    <long>114.18954401053</long>
+    <name_sc>亚皆老街游乐场, 马头涌道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>26</seq>
+    <stop>001572</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富豪東方酒店, 太子道東</name_tc>
+    <name_en>Regal Oriental Hotel, Prince Edward Road East</name_en>
+    <lat>22.328494832091</lat>
+    <long>114.19184067053</long>
+    <name_sc>富豪东方酒店, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>27</seq>
+    <stop>002976</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>景泰街, 太子道東</name_tc>
+    <name_en>King Tai Street, Prince Edward Road East</name_en>
+    <lat>22.334041842091</lat>
+    <long>114.19883754053</long>
+    <name_sc>景泰街, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>28</seq>
+    <stop>001829</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>彩虹邨, 太子道東</name_tc>
+    <name_en>Choi Hung Estate, Prince Edward Road East</name_en>
+    <lat>22.335344522091</lat>
+    <long>114.20407525053</long>
+    <name_sc>彩虹邨, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>29</seq>
+    <stop>001503</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>坪石邨, 太子道東</name_tc>
+    <name_en>Ping Shek Estate, Prince Edward Road East</name_en>
+    <lat>22.333081342091</lat>
+    <long>114.20723458053</long>
+    <name_sc>坪石邨, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>30</seq>
+    <stop>001504</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>啟業邨, 觀塘道</name_tc>
+    <name_en>Kai Yip Estate, Kwun Tong Road</name_en>
+    <lat>22.330616082091</lat>
+    <long>114.21034329053</long>
+    <name_sc>启业邨, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>31</seq>
+    <stop>001505</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>九龍灣站, 觀塘道</name_tc>
+    <name_en>Kowloon Bay Station, Kwun Tong Road</name_en>
+    <lat>22.325498272091</lat>
+    <long>114.21429538053</long>
+    <name_sc>九龙湾站, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>32</seq>
+    <stop>001506</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>牛頭角下邨, 觀塘道</name_tc>
+    <name_en>Lower Ngau Tau Kok Estate, Kwun Tong Road</name_en>
+    <lat>22.321454812091</lat>
+    <long>114.21463179053</long>
+    <name_sc>牛头角下邨, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>33</seq>
+    <stop>001797</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>觀塘道休憩處, 觀塘道</name_tc>
+    <name_en>Kwun Tong Road Sitting-out Area, Kwun Tong Road</name_en>
+    <lat>22.318072952091</lat>
+    <long>114.21503387053</long>
+    <name_sc>观塘道休憩处, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>34</seq>
+    <stop>001508</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>牛頭角站, 觀塘道</name_tc>
+    <name_en>Ngau Tau Kok Station, Kwun Tong Road</name_en>
+    <lat>22.315130552091</lat>
+    <long>114.21954638053</long>
+    <name_sc>牛头角站, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>35</seq>
+    <stop>002977</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>觀塘 (裕民坊)</name_tc>
+    <name_en>Kwun Tong (Yue Man Square)</name_en>
+    <lat>22.314506752091</lat>
+    <long>114.22472004053</long>
+    <name_sc>观塘 (裕民坊)</name_sc>
+  </Station>
+</Route>

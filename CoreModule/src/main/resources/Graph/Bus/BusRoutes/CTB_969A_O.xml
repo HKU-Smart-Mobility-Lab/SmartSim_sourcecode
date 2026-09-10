@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_969AO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002003</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天水圍市中心</name_tc>
+    <name_en>Tin Shui Wai Town Centre</name_en>
+    <lat>22.458893972091</lat>
+    <long>114.00192243053</long>
+    <name_sc>天水围市中心</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001996</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>嘉湖山莊翠湖居, 天榮路</name_tc>
+    <name_en>Chestwood Court Kingswood Villas, Tin Wing Road</name_en>
+    <lat>22.459509232091</lat>
+    <long>113.99984302053</long>
+    <name_sc>嘉湖山庄翠湖居, 天荣路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002037</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天華邨, 天瑞路</name_tc>
+    <name_en>Tin Wah Estate, Tin Shui Road</name_en>
+    <lat>22.459927452091</lat>
+    <long>113.99722013053</long>
+    <name_sc>天华邨, 天瑞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002073</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天悅邨, 天華路</name_tc>
+    <name_en>Tin Yuet Estate, Tin Wah Road</name_en>
+    <lat>22.462029782091</lat>
+    <long>113.99946467053</long>
+    <name_sc>天悅邨, 天华路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002059</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天晴邨晴彩樓, 天華路</name_tc>
+    <name_en>Ching Choi House Tin Ching Estate, Tin Wah Road</name_en>
+    <lat>22.462215262091</lat>
+    <long>114.00287362053</long>
+    <name_sc>天晴邨晴彩楼, 天华路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001989</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>嘉湖山莊美湖居, 天葵路</name_tc>
+    <name_en>Maywood Court Kingswood Villas, Tin Kwai Road</name_en>
+    <lat>22.459617252091</lat>
+    <long>114.00542070053</long>
+    <name_sc>嘉湖山庄美湖居, 天葵路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002030</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>嘉湖山莊景湖居, 天城路</name_tc>
+    <name_en>Kenswood Court Kingswood Villas, Tin Shing Road</name_en>
+    <lat>22.457399692091</lat>
+    <long>114.00556500053</long>
+    <name_sc>嘉湖山庄景湖居, 天城路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>002015</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天慈邨, 天城路</name_tc>
+    <name_en>Tin Tsz Estate, Tin Shing Road</name_en>
+    <lat>22.453313172091</lat>
+    <long>114.00606169053</long>
+    <name_sc>天慈邨, 天城路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001973</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大欖隧道收費廣場</name_tc>
+    <name_en>Tai Lam Tunnel Toll Plaza</name_en>
+    <lat>22.420811642091</lat>
+    <long>114.06438367053</long>
+    <name_sc>大榄隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001027</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環 (港澳碼頭)</name_tc>
+    <name_en>Central (Macau Ferry)</name_en>
+    <lat>22.288274152091</lat>
+    <long>114.15042248053</long>
+    <name_sc>中环 (港澳码头)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001029</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海港政府大樓, 統一碼頭道</name_tc>
+    <name_en>Harbour Building, Pier Road</name_en>
+    <lat>22.286703242091</lat>
+    <long>114.15535823053</long>
+    <name_sc>海港政府大楼, 统一码头道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001031</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大會堂, 干諾道中</name_tc>
+    <name_en>City Hall, Connaught Road Central</name_en>
+    <lat>22.281868122091</lat>
+    <long>114.16153245053</long>
+    <name_sc>大会堂, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001174</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>力寶中心, 紅棉路</name_tc>
+    <name_en>Lippo Centre, Cotton Tree Drive</name_en>
+    <lat>22.279675002091</lat>
+    <long>114.16307119053</long>
+    <name_sc>力宝中心, 红棉路</name_sc>
+  </Station>
+</Route>

@@ -1,0 +1,267 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_76O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003451</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹坑站</name_tc>
+    <name_en>Wong Chuk Hang Station</name_en>
+    <lat>22.248175452091</lat>
+    <long>114.16834820053</long>
+    <name_sc>黄竹坑站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>002369</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>石排灣</name_tc>
+    <name_en>Shek Pai Wan</name_en>
+    <lat>22.249828512091</lat>
+    <long>114.15721795053</long>
+    <name_sc>石排湾</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002158</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>漁暉道, 香港仔大道</name_tc>
+    <name_en>Yue Fai Road, Aberdeen Main Road</name_en>
+    <lat>22.248585702091</lat>
+    <long>114.15575506053</long>
+    <name_sc>渔晖道, 香港仔大道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002159</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>業漁大廈, 香港仔大道</name_tc>
+    <name_en>Yip Yee Mansion, Aberdeen Main Road</name_en>
+    <lat>22.247578892091</lat>
+    <long>114.15849066053</long>
+    <name_sc>业渔大厦, 香港仔大道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002344</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>甄沾記大廈, 黃竹坑道</name_tc>
+    <name_en>Yan's Tower, Wong Chuk Hang Road</name_en>
+    <lat>22.248523252091</lat>
+    <long>114.16362493053</long>
+    <name_sc>甄沾记大厦, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002383</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>業興街, 黃竹坑道</name_tc>
+    <name_en>Yip Hing Street, Wong Chuk Hang Road</name_en>
+    <lat>22.249540662091</lat>
+    <long>114.16811154053</long>
+    <name_sc>业兴街, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002345</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹坑遊樂場, 黃竹坑道</name_tc>
+    <name_en>Wong Chuk Hang Recreation Ground, Wong Chuk Hang Road</name_en>
+    <lat>22.250546142091</lat>
+    <long>114.17056977053</long>
+    <name_sc>黄竹坑游乐场, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>002346</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葛量洪醫院, 黃竹坑道</name_tc>
+    <name_en>Grantham Hospital, Wong Chuk Hang Road</name_en>
+    <lat>22.250382182091</lat>
+    <long>114.17309770053</long>
+    <name_sc>葛量洪医院, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>002221</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹坑老人服務綜合大樓, 南風道</name_tc>
+    <name_en>Wong Chuk Hang Complex for Elderly, Nam Fung Road</name_en>
+    <lat>22.250687422091</lat>
+    <long>114.17442024053</long>
+    <name_sc>黄竹坑老人服务综合大楼, 南风道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002216</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>南風 - 柏架電力隧道, 南風道</name_tc>
+    <name_en>Nam Fung - Parker Cable Tunnel, Nam Fung Road</name_en>
+    <lat>22.254298602091</lat>
+    <long>114.18136199053</long>
+    <name_sc>南风 - 柏架电力隧道, 南风道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>002218</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>深水灣道, 南風道</name_tc>
+    <name_en>Deep Water Bay Road, Nam Fung Road</name_en>
+    <lat>22.254161622091</lat>
+    <long>114.18497755053</long>
+    <name_sc>深水湾道, 南风道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002544</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大潭水塘道, 黃泥涌峽道</name_tc>
+    <name_en>Tai Tam Reservoir Road, Wong Nai Chung Gap Road</name_en>
+    <lat>22.257461242091</lat>
+    <long>114.19249610053</long>
+    <name_sc>大潭水塘道, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002545</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港網球中心, 黃泥涌峽道</name_tc>
+    <name_en>Hong Kong Tennis Centre, Wong Nai Chung Gap Road</name_en>
+    <lat>22.259090472091</lat>
+    <long>114.19230905053</long>
+    <name_sc>香港网球中心, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002546</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>怡園, 黃泥涌峽道</name_tc>
+    <name_en>Woodland Heights, Wong Nai Chung Gap Road</name_en>
+    <lat>22.263140312091</lat>
+    <long>114.18575988053</long>
+    <name_sc>怡园, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002506</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>寶雲道, 司徒拔道</name_tc>
+    <name_en>Bowen Road, Stubbs Road</name_en>
+    <lat>22.264303832091</lat>
+    <long>114.18466630053</long>
+    <name_sc>宝云道, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002507</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>紀園, 司徒拔道</name_tc>
+    <name_en>Craigmount, Stubbs Road</name_en>
+    <lat>22.267170202091</lat>
+    <long>114.18190378053</long>
+    <name_sc>纪园, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002508</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東山臺, 司徒拔道</name_tc>
+    <name_en>Tung Shan Terrace, Stubbs Road</name_en>
+    <lat>22.268329442091</lat>
+    <long>114.18188256053</long>
+    <name_sc>东山台, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002509</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>司徒拔道花園, 司徒拔道</name_tc>
+    <name_en>Stubbs Road Garden, Stubbs Road</name_en>
+    <lat>22.268619682091</lat>
+    <long>114.17984819053</long>
+    <name_sc>司徒拔道花园, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002510</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>肇輝臺, 司徒拔道</name_tc>
+    <name_en>Shiu Fai Terrace, Stubbs Road</name_en>
+    <lat>22.270210462091</lat>
+    <long>114.17842103053</long>
+    <name_sc>肇辉台, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002485</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>伊利沙伯體育館, 皇后大道東</name_tc>
+    <name_en>Queen Elizabeth Stadium, Queen's Road East</name_en>
+    <lat>22.274920852091</lat>
+    <long>114.17867690053</long>
+    <name_sc>伊利沙伯体育馆, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>002469</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>禮頓道, 摩理臣山道</name_tc>
+    <name_en>Leighton Road, Morrison Hill Road</name_en>
+    <lat>22.276257182091</lat>
+    <long>114.18045880053</long>
+    <name_sc>礼顿道, 摩理臣山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>002455</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>勿地臣街, 禮頓道</name_tc>
+    <name_en>Matheson Street, Leighton Road</name_en>
+    <lat>22.277006672091</lat>
+    <long>114.18180360053</long>
+    <name_sc>勿地臣街, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>002456</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>雲翠大廈, 禮頓道</name_tc>
+    <name_en>Bonaventure House, Leighton Road</name_en>
+    <lat>22.277441222091</lat>
+    <long>114.18464429053</long>
+    <name_sc>云翠大厦, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>002474</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>邊寧頓街</name_tc>
+    <name_en>Pennington Street</name_en>
+    <lat>22.278458822091</lat>
+    <long>114.18603081053</long>
+    <name_sc>边宁顿街</name_sc>
+  </Station>
+</Route>

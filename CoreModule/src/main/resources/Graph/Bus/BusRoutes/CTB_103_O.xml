@@ -1,0 +1,454 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_103O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001115</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>蒲飛路</name_tc>
+    <name_en>Pokfield Road</name_en>
+    <lat>22.281620582091</lat>
+    <long>114.13225102053</long>
+    <name_sc>蒲飞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001111</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>蒲飛路, 薄扶林道</name_tc>
+    <name_en>Pokfield Road, Pok Fu Lam Road</name_en>
+    <lat>22.282022522091</lat>
+    <long>114.13223321053</long>
+    <name_sc>蒲飞路, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001112</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>何東夫人堂, 薄扶林道</name_tc>
+    <name_en>Lady Ho Tung Hall, Pok Fu Lam Road</name_en>
+    <lat>22.283611332091</lat>
+    <long>114.13295982053</long>
+    <name_sc>何东夫人堂, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001188</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港潮商學校, 薄扶林道</name_tc>
+    <name_en>Chiu Sheung School Hong Kong, Pok Fu Lam Road</name_en>
+    <lat>22.283597812091</lat>
+    <long>114.13606114053</long>
+    <name_sc>香港潮商学校, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001006</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>英皇書院, 般咸道</name_tc>
+    <name_en>King's College, Bonham Road</name_en>
+    <lat>22.284271882091</lat>
+    <long>114.13975405053</long>
+    <name_sc>英皇书院, 般咸道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001007</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>寧養台, 般咸道</name_tc>
+    <name_en>Ning Yeung Terrace, Bonham Road</name_en>
+    <lat>22.284803832091</lat>
+    <long>114.14117667053</long>
+    <name_sc>宁养台, 般咸道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001008</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東邊街, 般咸道</name_tc>
+    <name_en>Eastern Street, Bonham Road</name_en>
+    <lat>22.284292742091</lat>
+    <long>114.14346201053</long>
+    <name_sc>东边街, 般咸道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001009</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>高街, 般咸道</name_tc>
+    <name_en>High Street, Bonham Road</name_en>
+    <lat>22.284881822091</lat>
+    <long>114.14575316053</long>
+    <name_sc>高街, 般咸道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001010</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>醫院道, 般咸道</name_tc>
+    <name_en>Hospital Road, Bonham Road</name_en>
+    <lat>22.283648272091</lat>
+    <long>114.14741541053</long>
+    <name_sc>医院道, 般咸道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001015</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>樓梯街, 堅道</name_tc>
+    <name_en>Ladder Street, Caine Road</name_en>
+    <lat>22.283116402091</lat>
+    <long>114.14886791053</long>
+    <name_sc>楼梯街, 坚道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001016</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>鴨巴甸街, 堅道</name_tc>
+    <name_en>Aberdeen Street, Caine Road</name_en>
+    <lat>22.282471402091</lat>
+    <long>114.15073989053</long>
+    <name_sc>鸭巴甸街, 坚道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001017</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>明愛中心, 堅道</name_tc>
+    <name_en>Caritas Centre, Caine Road</name_en>
+    <lat>22.280152942091</lat>
+    <long>114.15391248053</long>
+    <name_sc>明爱中心, 坚道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001158</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港禮賓府, 上亞厘畢道</name_tc>
+    <name_en>Government House, Upper Albert Road</name_en>
+    <lat>22.278848112091</lat>
+    <long>114.15636631053</long>
+    <name_sc>香港礼宾府, 上亚厘毕道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001073</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖約翰座堂, 花園道</name_tc>
+    <name_en>St. John's Cathedral, Garden Road</name_en>
+    <lat>22.278373862091</lat>
+    <long>114.15978086053</long>
+    <name_sc>圣约翰座堂, 花园道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001137</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>金鐘站, 金鐘道</name_tc>
+    <name_en>Admiralty Station, Queensway</name_en>
+    <lat>22.278348592091</lat>
+    <long>114.16493918053</long>
+    <name_sc>金钟站, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002427</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>軍器廠街, 軒尼詩道</name_tc>
+    <name_en>Arsenal Street, Hennessy Road</name_en>
+    <lat>22.277848662091</lat>
+    <long>114.16894462053</long>
+    <name_sc>军器厂街, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002431</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>柯布連道, 軒尼詩道</name_tc>
+    <name_en>O'Brien Road, Hennessy Road</name_en>
+    <lat>22.277694092091</lat>
+    <long>114.17312989053</long>
+    <name_sc>柯布连道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002434</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>史釗域道, 軒尼詩道</name_tc>
+    <name_en>Stewart Road, Hennessy Road</name_en>
+    <lat>22.278009642091</lat>
+    <long>114.17617122053</long>
+    <name_sc>史钊域道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002435</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>杜老誌道, 軒尼詩道</name_tc>
+    <name_en>Tonnochy Road, Hennessy Road</name_en>
+    <lat>22.278720922091</lat>
+    <long>114.17909682053</long>
+    <name_sc>杜老志道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002437</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>灣仔消防局, 軒尼詩道</name_tc>
+    <name_en>Wan Chai Fire Station, Hennessy Road</name_en>
+    <lat>22.279686862091</lat>
+    <long>114.18178779053</long>
+    <name_sc>湾仔消防局, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>002555</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>百德新街, 怡和街</name_tc>
+    <name_en>Paterson Street, Yee Wo Street</name_en>
+    <lat>22.279935442091</lat>
+    <long>114.18558549053</long>
+    <name_sc>百德新街, 怡和街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001213</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>維多利亞公園, 高士威道</name_tc>
+    <name_en>Victoria Park, Causeway Road</name_en>
+    <lat>22.281133262091</lat>
+    <long>114.19006592053</long>
+    <name_sc>维多利亚公园, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001251</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>興發街</name_tc>
+    <name_en>Hing Fat Street</name_en>
+    <lat>22.283573922091</lat>
+    <long>114.19109346053</long>
+    <name_sc>兴发街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>002414</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>景隆街, 告士打道</name_tc>
+    <name_en>Cannon Street, Gloucester Road</name_en>
+    <lat>22.281732142091</lat>
+    <long>114.18280892053</long>
+    <name_sc>景隆街, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001475</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海底隧道收費廣場</name_tc>
+    <name_en>Cross Harbour Tunnel Toll Plaza</name_en>
+    <lat>22.302817792091</lat>
+    <long>114.18008423053</long>
+    <name_sc>海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001632</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>伊利沙伯醫院, 衛理道</name_tc>
+    <name_en>Queen Elizabeth Hospital, Wylie Road</name_en>
+    <lat>22.309611312091</lat>
+    <long>114.17610512053</long>
+    <name_sc>伊利沙伯医院, 卫理道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001578</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>嘉輝台, 公主道</name_tc>
+    <name_en>Greenfield Terrace, Princess Margaret Road</name_en>
+    <lat>22.313295812091</lat>
+    <long>114.17677449053</long>
+    <name_sc>嘉辉台, 公主道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>001579</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>醫療輔助隊總部, 公主道</name_tc>
+    <name_en>Auxiliary Medical Services Headquarters, Princess Margaret Road</name_en>
+    <lat>22.317534412091</lat>
+    <long>114.17839683053</long>
+    <name_sc>医疗辅助队总部, 公主道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>001616</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍維景酒店, 窩打老道</name_tc>
+    <name_en>Metropark Hotel Kowloon, Waterloo Road</name_en>
+    <lat>22.319136922091</lat>
+    <long>114.17577537053</long>
+    <name_sc>九龙维景酒店, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>001617</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖佐治大廈, 窩打老道</name_tc>
+    <name_en>St. George's Apartments, Waterloo Road</name_en>
+    <lat>22.323495502091</lat>
+    <long>114.17811905053</long>
+    <name_sc>圣佐治大厦, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>001618</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍塘會, 窩打老道</name_tc>
+    <name_en>Kowloon Tong Club, Waterloo Road</name_en>
+    <lat>22.329741772091</lat>
+    <long>114.17850824053</long>
+    <name_sc>九龙塘会, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>001619</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>基督中心堂, 窩打老道</name_tc>
+    <name_en>Christian Central Church, Waterloo Road</name_en>
+    <lat>22.331951342091</lat>
+    <long>114.17864036053</long>
+    <name_sc>基督中心堂, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>001473</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>禧福道</name_tc>
+    <name_en>Hereford Road</name_en>
+    <lat>22.334053342091</lat>
+    <long>114.17993599053</long>
+    <name_sc>禧福道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>001583</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天保民學校, 聯福道</name_tc>
+    <name_en>Mary Rose School, Renfrew Road</name_en>
+    <lat>22.335157402091</lat>
+    <long>114.18131365053</long>
+    <name_sc>天保民学校, 联福道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>001584</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>浸會大學逸夫校園, 聯福道</name_tc>
+    <name_en>HKBU Shaw Campus, Renfrew Road</name_en>
+    <lat>22.337967112091</lat>
+    <long>114.18157592053</long>
+    <name_sc>浸会大学逸夫校园, 联福道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>36</seq>
+    <stop>001486</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富強苑, 聯合道</name_tc>
+    <name_en>Fu Keung Court, Junction Road</name_en>
+    <lat>22.339407732091</lat>
+    <long>114.18446975053</long>
+    <name_sc>富强苑, 联合道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>37</seq>
+    <stop>001487</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>樂富廣場, 聯合道</name_tc>
+    <name_en>Lok Fu Place, Junction Road</name_en>
+    <lat>22.337917842091</lat>
+    <long>114.18619424053</long>
+    <name_sc>乐富广场, 联合道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>38</seq>
+    <stop>001615</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>樂富邨</name_tc>
+    <name_en>Lok Fu Estate</name_en>
+    <lat>22.339000952091</lat>
+    <long>114.18790862053</long>
+    <name_sc>乐富邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>39</seq>
+    <stop>001527</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天宏苑, 馬仔坑道</name_tc>
+    <name_en>Tin Wang Court, Ma Chai Hang Road</name_en>
+    <lat>22.344396152091</lat>
+    <long>114.18760152053</long>
+    <name_sc>天宏苑, 马仔坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>40</seq>
+    <stop>001454</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>浸信會天虹小學, 竹園道</name_tc>
+    <name_en>Baptist Rainbow Primary School, Chuk Yuen Road</name_en>
+    <lat>22.345234402091</lat>
+    <long>114.19022972053</long>
+    <name_sc>浸信会天虹小学, 竹园道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>41</seq>
+    <stop>001455</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>竹園邨</name_tc>
+    <name_en>Chuk Yuen Estate</name_en>
+    <lat>22.345331622091</lat>
+    <long>114.19223916053</long>
+    <name_sc>竹园邨</name_sc>
+  </Station>
+</Route>

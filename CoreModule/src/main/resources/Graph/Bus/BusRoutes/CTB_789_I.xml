@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_789I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001151</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>金鐘 (樂禮街)</name_tc>
+    <name_en>Admiralty (Rodney Street)</name_en>
+    <lat>22.278684232091</lat>
+    <long>114.16592058053</long>
+    <name_sc>金钟 (乐礼街)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>002427</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>軍器廠街, 軒尼詩道</name_tc>
+    <name_en>Arsenal Street, Hennessy Road</name_en>
+    <lat>22.277848662091</lat>
+    <long>114.16894462053</long>
+    <name_sc>军器厂街, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002431</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>柯布連道, 軒尼詩道</name_tc>
+    <name_en>O'Brien Road, Hennessy Road</name_en>
+    <lat>22.277694092091</lat>
+    <long>114.17312989053</long>
+    <name_sc>柯布连道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002412</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>譚臣道, 菲林明道</name_tc>
+    <name_en>Thomson Road, Fleming Road</name_en>
+    <lat>22.277403262091</lat>
+    <long>114.17485950053</long>
+    <name_sc>谭臣道, 菲林明道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002539</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>克街, 灣仔道</name_tc>
+    <name_en>Heard Street, Wan Chai Road</name_en>
+    <lat>22.277181682091</lat>
+    <long>114.17717573053</long>
+    <name_sc>克街, 湾仔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002540</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天樂里, 灣仔道</name_tc>
+    <name_en>Tin Lok Lane, Wan Chai Road</name_en>
+    <lat>22.277898752091</lat>
+    <long>114.17916388053</long>
+    <name_sc>天乐里, 湾仔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002405</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>堅拿道西</name_tc>
+    <name_en>Canal Road West</name_en>
+    <lat>22.277412402091</lat>
+    <long>114.18097147053</long>
+    <name_sc>坚拿道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001371</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>張振興伉儷書院, 東區走廊</name_tc>
+    <name_en>Chong Gene Hang College, Island Eastern Corridor</name_en>
+    <lat>22.267284472091</lat>
+    <long>114.23771063053</long>
+    <name_sc>张振兴伉俪书院, 东区走廊</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001223</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>宏德居, 柴灣道</name_tc>
+    <name_en>Walton Estate, Chai Wan Road</name_en>
+    <lat>22.263850992091</lat>
+    <long>114.23989662053</long>
+    <name_sc>宏德居, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001224</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>漁灣邨, 柴灣道</name_tc>
+    <name_en>Yue Wan Estate, Chai Wan Road</name_en>
+    <lat>22.265262802091</lat>
+    <long>114.24180700053</long>
+    <name_sc>渔湾邨, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001225</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>常安街, 柴灣道</name_tc>
+    <name_en>Sheung On Street, Chai Wan Road</name_en>
+    <lat>22.265964212091</lat>
+    <long>114.24531836053</long>
+    <name_sc>常安街, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001362</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富欣花園, 小西灣道</name_tc>
+    <name_en>Harmony Garden, Siu Sai Wan Road</name_en>
+    <lat>22.264655872091</lat>
+    <long>114.24820799053</long>
+    <name_sc>富欣花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001369</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富怡花園, 小西灣道</name_tc>
+    <name_en>Cheerful Garden, Siu Sai Wan Road</name_en>
+    <lat>22.262476132091</lat>
+    <long>114.25029280053</long>
+    <name_sc>富怡花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001370</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富景花園, 小西灣道</name_tc>
+    <name_en>Fullview Garden, Siu Sai Wan Road</name_en>
+    <lat>22.263506162091</lat>
+    <long>114.25180554053</long>
+    <name_sc>富景花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001382</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>小西灣 (藍灣半島)</name_tc>
+    <name_en>Siu Sai Wan (Island Resort)</name_en>
+    <lat>22.266350942091</lat>
+    <long>114.25095264053</long>
+    <name_sc>小西湾 (蓝湾半岛)</name_sc>
+  </Station>
+</Route>

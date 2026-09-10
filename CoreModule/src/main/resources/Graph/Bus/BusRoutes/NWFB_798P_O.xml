@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_798PO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002923</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳工業邨</name_tc>
+    <name_en>Tseung Kwan O Industrial Estate</name_en>
+    <lat>22.283136342091</lat>
+    <long>114.27035346053</long>
+    <name_sc>将军澳工业邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002924</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>駿宏街</name_tc>
+    <name_en>Chun Wang Street</name_en>
+    <lat>22.282010352091</lat>
+    <long>114.27278649053</long>
+    <name_sc>骏宏街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>003298</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>駿昌街, 環保大道</name_tc>
+    <name_en>Chun Cheong Street, Wan Po Road</name_en>
+    <lat>22.288384572091</lat>
+    <long>114.27464860053</long>
+    <name_sc>骏昌街, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002928</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>日出康城領都, 環保大道</name_tc>
+    <name_en>Le Prestige LOHAS Park, Wan Po Road</name_en>
+    <lat>22.294212732091</lat>
+    <long>114.27339453053</long>
+    <name_sc>日出康城领都, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002929</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>日出康城首都, 環保大道</name_tc>
+    <name_en>The Capitol LOHAS Park, Wan Po Road</name_en>
+    <lat>22.296755222091</lat>
+    <long>114.27266472053</long>
+    <name_sc>日出康城首都, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002930</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>百勝角, 環保大道</name_tc>
+    <name_en>Pak Shing Kok, Wan Po Road</name_en>
+    <lat>22.303469562091</lat>
+    <long>114.27138882053</long>
+    <name_sc>百胜角, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002931</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>清水灣半島</name_tc>
+    <name_en>Oscar By The Sea</name_en>
+    <lat>22.308858532091</lat>
+    <long>114.26646605053</long>
+    <name_sc>清水湾半岛</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002906</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>唐明街公園, 唐明街</name_tc>
+    <name_en>Tong Ming Street Park, Tong Ming Street</name_en>
+    <lat>22.310702812091</lat>
+    <long>114.25902390053</long>
+    <name_sc>唐明街公园, 唐明街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002933</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>佛教志蓮小學, 唐俊街</name_tc>
+    <name_en>Chi Lin Buddhist Primary School, Tong Chun Street</name_en>
+    <lat>22.309853582091</lat>
+    <long>114.26052688053</long>
+    <name_sc>佛教志莲小学, 唐俊街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001826</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳廣場, 寶邑路</name_tc>
+    <name_en>Tseung Kwan O Plaza, Po Yap Road</name_en>
+    <lat>22.307988842091</lat>
+    <long>114.26243839053</long>
+    <name_sc>将军澳广场, 宝邑路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>003589</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳隧道巴士轉乘站</name_tc>
+    <name_en>Tseung Kwan O Tunnel Bus-Bus Interchange</name_en>
+    <lat>22.315073802091</lat>
+    <long>114.24024319053</long>
+    <name_sc>将军澳隧道巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001985</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大老山隧道收費廣場</name_tc>
+    <name_en>Tate's Cairn Tunnel Toll Plaza</name_en>
+    <lat>22.376911412091</lat>
+    <long>114.21178876053</long>
+    <name_sc>大老山隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001962</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>田園閣, 沙田圍路</name_tc>
+    <name_en>Greenfield Court, Sha Tin Wai Road</name_en>
+    <lat>22.380025852091</lat>
+    <long>114.19513094053</long>
+    <name_sc>田园阁, 沙田围路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001961</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>沙田站</name_tc>
+    <name_en>Sha Tin Station</name_en>
+    <lat>22.383442502091</lat>
+    <long>114.18809125053</long>
+    <name_sc>沙田站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>003638</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>沙田大會堂, 担杆莆街</name_tc>
+    <name_en>Sha Tin Town Hall, Tam Kon Po Street</name_en>
+    <lat>22.382407192091</lat>
+    <long>114.18962967053</long>
+    <name_sc>沙田大会堂, 担杆莆街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>003639</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>帝都酒店, 白鶴汀街</name_tc>
+    <name_en>Royal Park Hotel, Pak Hok Ting Street</name_en>
+    <lat>22.379798002091</lat>
+    <long>114.18807395053</long>
+    <name_sc>帝都酒店, 白鹤汀街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>003640</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>銅鑼灣村, 大埔公路</name_tc>
+    <name_en>Tung Lo Wan Village, Tai Po Road</name_en>
+    <lat>22.377214752091</lat>
+    <long>114.18060435053</long>
+    <name_sc>铜锣湾村, 大埔公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>003641</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美林邨, 大埔公路</name_tc>
+    <name_en>Mei Lam Estate, Tai Po Road</name_en>
+    <lat>22.377214312091</lat>
+    <long>114.17867522053</long>
+    <name_sc>美林邨, 大埔公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>003771</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美輝街</name_tc>
+    <name_en>Mei Fai Street</name_en>
+    <lat>22.376621552091</lat>
+    <long>114.17436370053</long>
+    <name_sc>美辉街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>003106</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美松苑, 美田路</name_tc>
+    <name_en>Mei Chung Court, Mei Tin Road</name_en>
+    <lat>22.380121002091</lat>
+    <long>114.17379753053</long>
+    <name_sc>美松苑, 美田路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>003096</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美林邨美槐樓, 美田路</name_tc>
+    <name_en>Mei Wai House Mei Lam Estate, Mei Tin Road</name_en>
+    <lat>22.380036352091</lat>
+    <long>114.17605796053</long>
+    <name_sc>美林邨美槐楼, 美田路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>003097</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美城苑, 美田路</name_tc>
+    <name_en>May Shing Court, Mei Tin Road</name_en>
+    <lat>22.379248982091</lat>
+    <long>114.17373280053</long>
+    <name_sc>美城苑, 美田路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>003095</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美林邨</name_tc>
+    <name_en>Mei Lam Estate</name_en>
+    <lat>22.377694322091</lat>
+    <long>114.17495297053</long>
+    <name_sc>美林邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>003098</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大圍街市, 美田路</name_tc>
+    <name_en>Tai Wai Market, Mei Tin Road</name_en>
+    <lat>22.373808942091</lat>
+    <long>114.17700305053</long>
+    <name_sc>大围街市, 美田路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>003633</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大圍站</name_tc>
+    <name_en>Tai Wai Station</name_en>
+    <lat>22.373308812091</lat>
+    <long>114.18015964053</long>
+    <name_sc>大围站</name_sc>
+  </Station>
+</Route>

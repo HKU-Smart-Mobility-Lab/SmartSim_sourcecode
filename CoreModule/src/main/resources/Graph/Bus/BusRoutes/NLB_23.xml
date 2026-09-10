@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_23">
+  <Station>
+    <seq>1</seq>
+    <stopId>317</stopId>
+    <stopName_c>東涌達東路巴士總站</stopName_c>
+    <stopName_s>东涌达东路巴士总站</stopName_s>
+    <stopName_e>Tung Chung Tat Tung Road Bus Terminus</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.29058000</lat>
+    <lng>113.93935200</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>80</stopId>
+    <stopName_c>富東廣場</stopName_c>
+    <stopName_s>富东广场</stopName_s>
+    <stopName_e>Fu Tung Plaza</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28887000</lat>
+    <lng>113.94210500</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>81</stopId>
+    <stopName_c>裕東苑</stopName_c>
+    <stopName_s>裕东苑</stopName_s>
+    <stopName_e>Yu Tung Court</stopName_e>
+    <stopLocation_c>順東路</stopLocation_c>
+    <stopLocation_s>顺东路</stopLocation_s>
+    <stopLocation_e>Shun Tung Road</stopLocation_e>
+    <lat>22.28607700</lat>
+    <lng>113.94160300</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>185</stopId>
+    <stopName_c>北大嶼山醫院(北行), 逸東邨美逸樓</stopName_c>
+    <stopName_s>北大屿山医院(北行), 逸东邨美逸楼</stopName_s>
+    <stopName_e>North Lantau Hospital (North Bound), Mei Yat House Yat Tung Estate</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.28129500</lat>
+    <lng>113.93882200</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>289</stopId>
+    <stopName_c>逸東邨</stopName_c>
+    <stopName_s>逸东邨</stopName_s>
+    <stopName_e>Yat Tung Estate</stopName_e>
+    <stopLocation_c>逸東街</stopLocation_c>
+    <stopLocation_s>逸东街</stopLocation_s>
+    <stopLocation_e>Yat Tung Street</stopLocation_e>
+    <lat>22.28205300</lat>
+    <lng>113.93586200</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>76</stopId>
+    <stopName_c>北大嶼山醫院(南行)</stopName_c>
+    <stopName_s>北大屿山医院(南行)</stopName_s>
+    <stopName_e>North Lantau Hospital (South Bound)</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.28186100</lat>
+    <lng>113.93880300</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>90</stopId>
+    <stopName_c>裕泰苑</stopName_c>
+    <stopName_s>裕泰苑</stopName_s>
+    <stopName_e>Yu Tai Court</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.28056500</lat>
+    <lng>113.94106400</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>91</stopId>
+    <stopName_c>赤立角新村</stopName_c>
+    <stopName_s>赤立角新村</stopName_s>
+    <stopName_e>Chek Lap Kok New Village</stopName_e>
+    <stopLocation_c>黃龍坑道</stopLocation_c>
+    <stopLocation_s>黄龙坑道</stopLocation_s>
+    <stopLocation_e>Wong Lung Hang Road</stopLocation_e>
+    <lat>22.27770400</lat>
+    <lng>113.94199600</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>94</stopId>
+    <stopName_c>東涌鄉事委員會</stopName_c>
+    <stopName_s>东涌乡事委员会</stopName_s>
+    <stopName_e>Tung Chung Rural Committee Office</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.27893600</lat>
+    <lng>113.93879500</lng>
+  </Station>
+  <Station>
+    <seq>10</seq>
+    <stopId>279</stopId>
+    <stopName_c>上嶺皮</stopName_c>
+    <stopName_s>上岭皮</stopName_s>
+    <stopName_e>Sheung Ling Pei</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.27879200</lat>
+    <lng>113.93714800</lng>
+  </Station>
+  <Station>
+    <seq>11</seq>
+    <stopId>280</stopId>
+    <stopName_c>下嶺皮</stopName_c>
+    <stopName_s>下岭皮</stopName_s>
+    <stopName_e>Ha Ling Pei</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.27851200</lat>
+    <lng>113.93542300</lng>
+  </Station>
+  <Station>
+    <seq>12</seq>
+    <stopId>282</stopId>
+    <stopName_c>黃家圍</stopName_c>
+    <stopName_s>黄家围</stopName_s>
+    <stopName_e>Wong Ka Wai</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.27703800</lat>
+    <lng>113.93397500</lng>
+  </Station>
+  <Station>
+    <seq>13</seq>
+    <stopId>283</stopId>
+    <stopName_c>龍井頭</stopName_c>
+    <stopName_s>龙井头</stopName_s>
+    <stopName_e>Lung Tseng Tau</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.27570700</lat>
+    <lng>113.93370700</lng>
+  </Station>
+  <Station>
+    <seq>14</seq>
+    <stopId>92</stopId>
+    <stopName_c>石門甲村</stopName_c>
+    <stopName_s>石门甲村</stopName_s>
+    <stopName_e>Shek Mun Kap Village</stopName_e>
+    <stopLocation_c>石門甲道</stopLocation_c>
+    <stopLocation_s>石门甲道</stopLocation_s>
+    <stopLocation_e>Shek Mun Kap Road</stopLocation_e>
+    <lat>22.26940400</lat>
+    <lng>113.93199600</lng>
+  </Station>
+  <Station>
+    <seq>15</seq>
+    <stopId>291</stopId>
+    <stopName_c>石門甲</stopName_c>
+    <stopName_s>石门甲</stopName_s>
+    <stopName_e>Shek Mun Kap</stopName_e>
+    <stopLocation_c>石門甲道</stopLocation_c>
+    <stopLocation_s>石门甲道</stopLocation_s>
+    <stopLocation_e>Shek Mun Kap Road</stopLocation_e>
+    <lat>22.26905700</lat>
+    <lng>113.93118500</lng>
+  </Station>
+</Route>

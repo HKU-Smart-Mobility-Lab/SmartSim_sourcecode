@@ -1,0 +1,520 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_63I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002305</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>赤柱監獄, 東頭灣道</name_tc>
+    <name_en>Stanley Prison, Tung Tau Wan Road</name_en>
+    <lat>22.215506742091</lat>
+    <long>114.21766010053</long>
+    <name_sc>赤柱监狱, 东头湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002302</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聖士提反書院, 東頭灣道</name_tc>
+    <name_en>St. Stephen's College, Tung Tau Wan Road</name_en>
+    <lat>22.216536362091</lat>
+    <long>114.21719449053</long>
+    <name_sc>圣士提反书院, 东头湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002277</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>赤柱村</name_tc>
+    <name_en>Stanley Village</name_en>
+    <lat>22.219212682091</lat>
+    <long>114.21300366053</long>
+    <name_sc>赤柱村</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002378</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>赤柱廣場</name_tc>
+    <name_en>Stanley Plaza</name_en>
+    <lat>22.220223252091</lat>
+    <long>114.20920230053</long>
+    <name_sc>赤柱广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002387</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>馬坑邨駿馬樓, 環角道</name_tc>
+    <name_en>Chun Ma House Ma Hang Estate, Cape Road</name_en>
+    <lat>22.222205242091</lat>
+    <long>114.20584898053</long>
+    <name_sc>马坑邨骏马楼, 环角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002175</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>馬坑邨觀馬樓, 環角道</name_tc>
+    <name_en>Koon Ma House Ma Hang Estate, Cape Road</name_en>
+    <lat>22.220581052091</lat>
+    <long>114.20669370053</long>
+    <name_sc>马坑邨观马楼, 环角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002180</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>赤柱觀音寺, 環角道</name_tc>
+    <name_en>Kwun Yum Buddhist Monastery, Cape Road</name_en>
+    <lat>22.218424852091</lat>
+    <long>114.20682598053</long>
+    <name_sc>赤柱观音寺, 环角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002178</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>柏濤小築, 環角道</name_tc>
+    <name_en>Cypresswaver Villas, Cape Road</name_en>
+    <lat>22.217403942091</lat>
+    <long>114.20637101053</long>
+    <name_sc>柏涛小筑, 环角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002177</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>環角徑, 環角道</name_tc>
+    <name_en>Cape Drive, Cape Road</name_en>
+    <lat>22.217298792091</lat>
+    <long>114.20508929053</long>
+    <name_sc>环角径, 环角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002397</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海天徑, 舂磡角道</name_tc>
+    <name_en>Horizon Drive, Chung Hom Kok Road</name_en>
+    <lat>22.218475062091</lat>
+    <long>114.20470134053</long>
+    <name_sc>海天径, 舂磡角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002194</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>舂坎角消防局, 舂磡角道</name_tc>
+    <name_en>Chung Hom Kok Fire Station, Chung Hom Kok Road</name_en>
+    <lat>22.220322062091</lat>
+    <long>114.20322613053</long>
+    <name_sc>舂坎角消防局, 舂磡角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002192</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>舂磡角道 11 號, 舂磡角道</name_tc>
+    <name_en>11 Chung Hom Kok Road, Chung Hom Kok Road</name_en>
+    <lat>22.223190412091</lat>
+    <long>114.20293698053</long>
+    <name_sc>舂磡角道 11 号, 舂磡角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002272</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>赫蘭道, 淺水灣道</name_tc>
+    <name_en>Headland Road, Repulse Bay Road</name_en>
+    <lat>22.225869452091</lat>
+    <long>114.20314234053</long>
+    <name_sc>赫兰道, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002380</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>淺水灣道 102 號, 淺水灣道</name_tc>
+    <name_en>102 Repulse Bay Road, Repulse Bay Road</name_en>
+    <lat>22.233938732091</lat>
+    <long>114.20093324053</long>
+    <name_sc>浅水湾道 102 号, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002242</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>淺水灣道 90 號, 淺水灣道</name_tc>
+    <name_en>90 Repulse Bay Road, Repulse Bay Road</name_en>
+    <lat>22.235555362091</lat>
+    <long>114.19964630053</long>
+    <name_sc>浅水湾道 90 号, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002257</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>淺水灣別墅, 淺水灣道</name_tc>
+    <name_en>Repulse Bay Villas, Repulse Bay Road</name_en>
+    <lat>22.238098772091</lat>
+    <long>114.19806596053</long>
+    <name_sc>浅水湾別墅, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>002241</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>淺水灣海灘, 淺水灣道</name_tc>
+    <name_en>Repulse Bay Beach, Repulse Bay Road</name_en>
+    <lat>22.238580522091</lat>
+    <long>114.19490222053</long>
+    <name_sc>浅水湾海滩, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>002251</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>麗景道, 淺水灣道</name_tc>
+    <name_en>Belleview Drive, Repulse Bay Road</name_en>
+    <lat>22.237393012091</lat>
+    <long>114.19266000053</long>
+    <name_sc>丽景道, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>002381</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡峰, 淺水灣道</name_tc>
+    <name_en>The Somerset, Repulse Bay Road</name_en>
+    <lat>22.237793702091</lat>
+    <long>114.18966644053</long>
+    <name_sc>怡峰, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>002249</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>曼克頓大廈, 淺水灣道</name_tc>
+    <name_en>Manhattan Tower, Repulse Bay Road</name_en>
+    <lat>22.240702802091</lat>
+    <long>114.18913196053</long>
+    <name_sc>曼克顿大厦, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>002246</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>明慧園, 淺水灣道</name_tc>
+    <name_en>Ming Wai Garden, Repulse Bay Road</name_en>
+    <lat>22.244158102091</lat>
+    <long>114.19096981053</long>
+    <name_sc>明慧园, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>002370</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南山別墅, 淺水灣道</name_tc>
+    <name_en>Monte Verde, Repulse Bay Road</name_en>
+    <lat>22.246079362091</lat>
+    <long>114.19109135053</long>
+    <name_sc>南山別墅, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>002255</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>淺水灣道 16 號, 淺水灣道</name_tc>
+    <name_en>16 Repulse Bay Road, Repulse Bay Road</name_en>
+    <lat>22.249572072091</lat>
+    <long>114.19159341053</long>
+    <name_sc>浅水湾道 16 号, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>002258</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蔚峰園, 淺水灣道</name_tc>
+    <name_en>The Brentwood, Repulse Bay Road</name_en>
+    <lat>22.252812112091</lat>
+    <long>114.19245051053</long>
+    <name_sc>蔚峰园, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>002544</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大潭水塘道, 黃泥涌峽道</name_tc>
+    <name_en>Tai Tam Reservoir Road, Wong Nai Chung Gap Road</name_en>
+    <lat>22.257461242091</lat>
+    <long>114.19249610053</long>
+    <name_sc>大潭水塘道, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>26</seq>
+    <stop>002545</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港網球中心, 黃泥涌峽道</name_tc>
+    <name_en>Hong Kong Tennis Centre, Wong Nai Chung Gap Road</name_en>
+    <lat>22.259090472091</lat>
+    <long>114.19230905053</long>
+    <name_sc>香港网球中心, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>27</seq>
+    <stop>002546</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡園, 黃泥涌峽道</name_tc>
+    <name_en>Woodland Heights, Wong Nai Chung Gap Road</name_en>
+    <lat>22.263140312091</lat>
+    <long>114.18575988053</long>
+    <name_sc>怡园, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>28</seq>
+    <stop>002524</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>瑪利曼小學, 大坑道</name_tc>
+    <name_en>Marymount Primary School, Tai Hang Road</name_en>
+    <lat>22.262654342091</lat>
+    <long>114.19071124053</long>
+    <name_sc>玛利曼小学, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>29</seq>
+    <stop>002525</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>畢拉山道, 大坑道</name_tc>
+    <name_en>Mount Butler Road, Tai Hang Road</name_en>
+    <lat>22.266390032091</lat>
+    <long>114.19046582053</long>
+    <name_sc>毕拉山道, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>30</seq>
+    <stop>002526</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>渣甸山花園大廈, 大坑道</name_tc>
+    <name_en>Jardine's Lookout Garden Mansion, Tai Hang Road</name_en>
+    <lat>22.268757812091</lat>
+    <long>114.18991393053</long>
+    <name_sc>渣甸山花园大厦, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>31</seq>
+    <stop>002527</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>白建時道, 大坑道</name_tc>
+    <name_en>Perkins Road, Tai Hang Road</name_en>
+    <lat>22.271106362091</lat>
+    <long>114.19148188053</long>
+    <name_sc>白建时道, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>32</seq>
+    <stop>002528</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>瑞士花園, 大坑道</name_tc>
+    <name_en>Swiss Towers, Tai Hang Road</name_en>
+    <lat>22.272945472091</lat>
+    <long>114.19187613053</long>
+    <name_sc>瑞士花园, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>33</seq>
+    <stop>002529</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>龍風臺, 大坑道</name_tc>
+    <name_en>Loong Fung Terrace, Tai Hang Road</name_en>
+    <lat>22.274782692091</lat>
+    <long>114.19197716053</long>
+    <name_sc>龙风台, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>34</seq>
+    <stop>002530</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大寶閣, 大坑道</name_tc>
+    <name_en>Trafalgar Court, Tai Hang Road</name_en>
+    <lat>22.276889492091</lat>
+    <long>114.19149485053</long>
+    <name_sc>大宝阁, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>35</seq>
+    <stop>002531</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>優悠台, 大坑道</name_tc>
+    <name_en>C. C. Lodge, Tai Hang Road</name_en>
+    <lat>22.275810472091</lat>
+    <long>114.19323932053</long>
+    <name_sc>优悠台, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>36</seq>
+    <stop>002532</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港真光中學, 大坑道</name_tc>
+    <name_en>True Light Middle School of HK, Tai Hang Road</name_en>
+    <lat>22.276324832091</lat>
+    <long>114.19520168053</long>
+    <name_sc>香港真光中学, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>37</seq>
+    <stop>002533</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>利群道, 大坑道</name_tc>
+    <name_en>Li Kwan Avenue, Tai Hang Road</name_en>
+    <lat>22.276757522091</lat>
+    <long>114.19422681053</long>
+    <name_sc>利群道, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>38</seq>
+    <stop>002534</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>豪園, 大坑道</name_tc>
+    <name_en>Fontana Gardens, Tai Hang Road</name_en>
+    <lat>22.277982862091</lat>
+    <long>114.19076599053</long>
+    <name_sc>豪园, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>39</seq>
+    <stop>002465</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港中央圖書館, 摩頓台</name_tc>
+    <name_en>Hong Kong Central Library, Moreton Terrace</name_en>
+    <lat>22.279536862091</lat>
+    <long>114.18897018053</long>
+    <name_sc>香港中央图书馆, 摩顿台</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>40</seq>
+    <stop>002474</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>邊寧頓街</name_tc>
+    <name_en>Pennington Street</name_en>
+    <lat>22.278458822091</lat>
+    <long>114.18603081053</long>
+    <name_sc>边宁顿街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>41</seq>
+    <stop>001213</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>維多利亞公園, 高士威道</name_tc>
+    <name_en>Victoria Park, Causeway Road</name_en>
+    <lat>22.281133262091</lat>
+    <long>114.19006592053</long>
+    <name_sc>维多利亚公园, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>42</seq>
+    <stop>001259</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>銀幕街, 英皇道</name_tc>
+    <name_en>Ngan Mok Street, King's Road</name_en>
+    <lat>22.283615512091</lat>
+    <long>114.19246041053</long>
+    <name_sc>银幕街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>43</seq>
+    <stop>001260</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>七海商業中心, 英皇道</name_tc>
+    <name_en>7 Seas Shopping Centre, King's Road</name_en>
+    <lat>22.287742812091</lat>
+    <long>114.19296558053</long>
+    <name_sc>七海商业中心, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>44</seq>
+    <stop>001261</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>電廠街, 英皇道</name_tc>
+    <name_en>Tin Chong Street, King's Road</name_en>
+    <lat>22.290056622091</lat>
+    <long>114.19505769053</long>
+    <name_sc>电厂街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>45</seq>
+    <stop>001262</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>糖水道, 英皇道</name_tc>
+    <name_en>Tong Shui Road, King's Road</name_en>
+    <lat>22.290808072091</lat>
+    <long>114.19810570053</long>
+    <name_sc>糖水道, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>46</seq>
+    <stop>001310</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新光戲院, 書局街</name_tc>
+    <name_en>Sunbeam Theatre, Shu Kuk Street</name_en>
+    <lat>22.291615512091</lat>
+    <long>114.20012532053</long>
+    <name_sc>新光戏院, 书局街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>47</seq>
+    <stop>001249</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北角碼頭</name_tc>
+    <name_en>North Point Ferry Pier</name_en>
+    <lat>22.293287872091</lat>
+    <long>114.20149753053</long>
+    <name_sc>北角码头</name_sc>
+  </Station>
+</Route>

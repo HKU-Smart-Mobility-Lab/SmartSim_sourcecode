@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_107PO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001808</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海逸豪園</name_tc>
+    <name_en>Laguna Verde</name_en>
+    <lat>22.307798872091</lat>
+    <long>114.19221990053</long>
+    <name_sc>海逸豪园</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003269</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海韻軒, 紅樂道</name_tc>
+    <name_en>Harbourview Horizon, Hung Lok Road</name_en>
+    <lat>22.303047922091</lat>
+    <long>114.18521331053</long>
+    <name_sc>海韵轩, 红乐道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001803</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>紅磡南道</name_tc>
+    <name_en>Hung Hom South Road</name_en>
+    <lat>22.305195542091</lat>
+    <long>114.18504872053</long>
+    <name_sc>红磡南道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001804</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機利士南路</name_tc>
+    <name_en>Gillies Avenue South</name_en>
+    <lat>22.307347652091</lat>
+    <long>114.18452885053</long>
+    <name_sc>机利士南路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001537</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海底隧道收費廣場</name_tc>
+    <name_en>Cross Harbour Tunnel Toll Plaza</name_en>
+    <lat>22.302678002091</lat>
+    <long>114.18065137053</long>
+    <name_sc>海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002414</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>景隆街, 告士打道</name_tc>
+    <name_en>Cannon Street, Gloucester Road</name_en>
+    <lat>22.281732142091</lat>
+    <long>114.18280892053</long>
+    <name_sc>景隆街, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002348</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港仔隧道收費廣場</name_tc>
+    <name_en>Aberdeen Tunnel Toll Plaza</name_en>
+    <lat>22.249770482091</lat>
+    <long>114.17533612053</long>
+    <name_sc>香港仔隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>002356</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>業興街, 黃竹坑道</name_tc>
+    <name_en>Yip Hing Street, Wong Chuk Hang Road</name_en>
+    <lat>22.249175622091</lat>
+    <long>114.16779618053</long>
+    <name_sc>业兴街, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>002358</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>勝利工廠大廈, 黃竹坑道</name_tc>
+    <name_en>Victory Factory Building, Wong Chuk Hang Road</name_en>
+    <lat>22.248392422091</lat>
+    <long>114.16314899053</long>
+    <name_sc>胜利工厂大厦, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002160</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>逸港居, 香港仔海傍道</name_tc>
+    <name_en>Ocean Court, Aberdeen Praya Road</name_en>
+    <lat>22.247488362091</lat>
+    <long>114.15902634053</long>
+    <name_sc>逸港居, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>002161</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港仔海濱公園, 香港仔海傍道</name_tc>
+    <name_en>Aberdeen Promenade, Aberdeen Praya Road</name_en>
+    <lat>22.246983922091</lat>
+    <long>114.15584999053</long>
+    <name_sc>香港仔海滨公园, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002162</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港仔魚類批發市場, 香港仔海傍道</name_tc>
+    <name_en>Aberdeen Wholesale Fish Market, Aberdeen Praya Road</name_en>
+    <lat>22.247980382091</lat>
+    <long>114.15243083053</long>
+    <name_sc>香港仔鱼类批发市场, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002163</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>田灣街, 香港仔海傍道</name_tc>
+    <name_en>Tin Wan Street, Aberdeen Praya Road</name_en>
+    <lat>22.248632712091</lat>
+    <long>114.14809052053</long>
+    <name_sc>田湾街, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002261</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>華富道, 石排灣道</name_tc>
+    <name_en>Wah Fu Road, Shek Pai Wan Road</name_en>
+    <lat>22.252557142091</lat>
+    <long>114.14024833053</long>
+    <name_sc>华富道, 石排湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002328</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>薄扶林消防局, 域多利道</name_tc>
+    <name_en>Pok Fu Lam Fire Station, Victoria Road</name_en>
+    <lat>22.253384012091</lat>
+    <long>114.13827310053</long>
+    <name_sc>薄扶林消防局, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002320</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>華翠街, 域多利道</name_tc>
+    <name_en>Wah Chui Street, Victoria Road</name_en>
+    <lat>22.255022552091</lat>
+    <long>114.13613662053</long>
+    <name_sc>华翠街, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002329</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>域多利道分區電力站, 域多利道</name_tc>
+    <name_en>Victoria Road Zone Sub-station, Victoria Road</name_en>
+    <lat>22.256229222091</lat>
+    <long>114.13441163053</long>
+    <name_sc>域多利道分区电力站, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002696</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>貝沙灣南灣, 數碼港道</name_tc>
+    <name_en>Bel-Air on the Peak, Cyberport Road</name_en>
+    <lat>22.255717912091</lat>
+    <long>114.13371182053</long>
+    <name_sc>贝沙湾南湾, 数码港道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002391</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>貝沙灣, 數碼港道</name_tc>
+    <name_en>Residence Bel-Air, Cyberport Road</name_en>
+    <lat>22.258219982091</lat>
+    <long>114.13291952053</long>
+    <name_sc>贝沙湾, 数码港道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002392</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>數碼港</name_tc>
+    <name_en>Cyberport</name_en>
+    <lat>22.261996412091</lat>
+    <long>114.13067455053</long>
+    <name_sc>数码港</name_sc>
+  </Station>
+</Route>

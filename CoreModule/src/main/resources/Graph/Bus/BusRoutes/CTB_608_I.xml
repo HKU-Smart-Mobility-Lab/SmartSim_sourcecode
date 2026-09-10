@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_608I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001207</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>筲箕灣</name_tc>
+    <name_en>Shau Kei Wan</name_en>
+    <lat>22.278421122091</lat>
+    <long>114.22833128053</long>
+    <name_sc>筲箕湾</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001301</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新成街, 筲箕灣道</name_tc>
+    <name_en>Sun Sing Street, Shau Kei Wan Road</name_en>
+    <lat>22.278724872091</lat>
+    <long>114.22622512053</long>
+    <name_sc>新成街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001302</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海晏街, 筲箕灣道</name_tc>
+    <name_en>Hoi An Street, Shau Kei Wan Road</name_en>
+    <lat>22.280716692091</lat>
+    <long>114.22345551053</long>
+    <name_sc>海晏街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001303</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西灣河文娛中心, 筲箕灣道</name_tc>
+    <name_en>Sai Wan Ho Civic Centre, Shau Kei Wan Road</name_en>
+    <lat>22.281794772091</lat>
+    <long>114.22202073053</long>
+    <name_sc>西湾河文娱中心, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001367</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太富街, 筲箕灣道</name_tc>
+    <name_en>Tai Foo Street, Shau Kei Wan Road</name_en>
+    <lat>22.283156802091</lat>
+    <long>114.22094909053</long>
+    <name_sc>太富街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001288</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>康怡廣場, 康山道</name_tc>
+    <name_en>Kornhill Plaza, Kornhill Road</name_en>
+    <lat>22.284499762091</lat>
+    <long>114.21671745053</long>
+    <name_sc>康怡广场, 康山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001271</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>寶峰園, 英皇道</name_tc>
+    <name_en>Bo Fung Gardens, King's Road</name_en>
+    <lat>22.284594642091</lat>
+    <long>114.21416959053</long>
+    <name_sc>宝峰园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001365</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新威園, 英皇道</name_tc>
+    <name_en>Sunway Gardens, King's Road</name_en>
+    <lat>22.285529212091</lat>
+    <long>114.21108139053</long>
+    <name_sc>新威园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001274</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>民新街, 英皇道</name_tc>
+    <name_en>Mansion Street, King's Road</name_en>
+    <lat>22.289926312091</lat>
+    <long>114.20930325053</long>
+    <name_sc>民新街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001276</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>健康村, 英皇道</name_tc>
+    <name_en>Healthy Village, King's Road</name_en>
+    <lat>22.291912702091</lat>
+    <long>114.20634072053</long>
+    <name_sc>健康村, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001323</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>電照街</name_tc>
+    <name_en>Tin Chiu Street</name_en>
+    <lat>22.292956022091</lat>
+    <long>114.20312743053</long>
+    <name_sc>电照街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001464</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東區海底隧道收費廣場</name_tc>
+    <name_en>Eastern Harbour Crossing Toll Plaza</name_en>
+    <lat>22.301175862091</lat>
+    <long>114.23338190053</long>
+    <name_sc>东区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001649</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>常悅道, 宏照道</name_tc>
+    <name_en>Sheung Yuet Road, Wang Chiu Road</name_en>
+    <lat>22.321241952091</lat>
+    <long>114.20897841053</long>
+    <name_sc>常悅道, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001607</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>臨華街, 宏照道</name_tc>
+    <name_en>Lam Wah Street, Wang Chiu Road</name_en>
+    <lat>22.322591022091</lat>
+    <long>114.20883070053</long>
+    <name_sc>临华街, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001608</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍灣運動場, 宏照道</name_tc>
+    <name_en>Kowloon Bay Sports Ground, Wang Chiu Road</name_en>
+    <lat>22.326599152091</lat>
+    <long>114.20842271053</long>
+    <name_sc>九龙湾运动场, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001645</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>麗晶花園第 18 座, 宏照道</name_tc>
+    <name_en>Block 18 Richland Gardens, Wang Chiu Road</name_en>
+    <lat>22.329777772091</lat>
+    <long>114.20810420053</long>
+    <name_sc>丽晶花园第 18 座, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001609</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>麗晶花園第 13 座, 宏照道</name_tc>
+    <name_en>Block 13 Richland Gardens, Wang Chiu Road</name_en>
+    <lat>22.330826612091</lat>
+    <long>114.20684023053</long>
+    <name_sc>丽晶花园第 13 座, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>003537</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德朗邨, 承啟道</name_tc>
+    <name_en>Tak Long Estate, Shing Kai Road</name_en>
+    <lat>22.329424582091</lat>
+    <long>114.20487963053</long>
+    <name_sc>德朗邨, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>003507</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天寰, 沐安街</name_tc>
+    <name_en>Victoria Skye, Muk On Street</name_en>
+    <lat>22.328876902091</lat>
+    <long>114.20198678053</long>
+    <name_sc>天寰, 沐安街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>003611</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機電工程署總部, 承啟道</name_tc>
+    <name_en>EMSD Headquarters, Shing Kai Road</name_en>
+    <lat>22.326170162091</lat>
+    <long>114.20259762053</long>
+    <name_sc>机电工程署总部, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001811</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>翔龍灣, 土瓜灣道</name_tc>
+    <name_en>Grand Waterfront, To Kwa Wan Road</name_en>
+    <lat>22.319877362091</lat>
+    <long>114.19312049053</long>
+    <name_sc>翔龙湾, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001812</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>貴州街, 土瓜灣道</name_tc>
+    <name_en>Kwei Chow Street, To Kwa Wan Road</name_en>
+    <lat>22.318293832091</lat>
+    <long>114.19163321053</long>
+    <name_sc>贵州街, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001813</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>落山道, 土瓜灣道</name_tc>
+    <name_en>Lok Shan Road, To Kwa Wan Road</name_en>
+    <lat>22.317070972091</lat>
+    <long>114.19047281053</long>
+    <name_sc>落山道, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>003538</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>銀漢街, 土瓜灣道</name_tc>
+    <name_en>Ngan Hon Street, To Kwa Wan Road</name_en>
+    <lat>22.314961322091</lat>
+    <long>114.18847609053</long>
+    <name_sc>银汉街, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001534</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>落山道, 馬頭圍道</name_tc>
+    <name_en>Lok Shan Road, Ma Tau Wai Road</name_en>
+    <lat>22.316614492091</lat>
+    <long>114.18747797053</long>
+    <name_sc>落山道, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001535</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天光道, 馬頭圍道</name_tc>
+    <name_en>Tin Kwong Road, Ma Tau Wai Road</name_en>
+    <lat>22.319316112091</lat>
+    <long>114.18745764053</long>
+    <name_sc>天光道, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001536</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>馬頭圍邨洋葵樓, 馬頭圍道</name_tc>
+    <name_en>Geranium House Ma Tau Wai Estate, Ma Tau Wai Road</name_en>
+    <lat>22.322094642091</lat>
+    <long>114.18743596053</long>
+    <name_sc>马头围邨洋葵楼, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>003536</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍城 (盛德街)</name_tc>
+    <name_en>Kowloon City (Shing Tak Street)</name_en>
+    <lat>22.323834302091</lat>
+    <long>114.18760630053</long>
+    <name_sc>九龙城 (盛德街)</name_sc>
+  </Station>
+</Route>

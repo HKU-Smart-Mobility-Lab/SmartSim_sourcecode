@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_2XO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>003155</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西灣河 (嘉亨灣)</name_tc>
+    <name_en>Sai Wan Ho (Grand Promenade)</name_en>
+    <lat>22.284739002091</lat>
+    <long>114.22425488053</long>
+    <name_sc>西湾河 (嘉亨湾)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>003156</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東旭苑東曉閣, 愛勤道</name_tc>
+    <name_en>Tung Hiu House Tung Yuk Court, Oi Kan Road</name_en>
+    <lat>22.282842192091</lat>
+    <long>114.22700325053</long>
+    <name_sc>东旭苑东晓阁, 爱勤道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001389</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>愛蝶灣, 愛賢街</name_tc>
+    <name_en>Aldrich Garden, Oi Yin Street</name_en>
+    <lat>22.281199452091</lat>
+    <long>114.22826243053</long>
+    <name_sc>爱蝶湾, 爱贤街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002693</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>峻峰花園, 東喜道</name_tc>
+    <name_en>Perfect Mount Gardens, Tung Hei Road</name_en>
+    <lat>22.279101962091</lat>
+    <long>114.22878229053</long>
+    <name_sc>峻峰花园, 东喜道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001207</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>筲箕灣</name_tc>
+    <name_en>Shau Kei Wan</name_en>
+    <lat>22.278421122091</lat>
+    <long>114.22833128053</long>
+    <name_sc>筲箕湾</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002782</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海灣華庭, 筲箕灣道</name_tc>
+    <name_en>Marina Lodge, Shau Kei Wan Road</name_en>
+    <lat>22.277932192091</lat>
+    <long>114.22670333053</long>
+    <name_sc>海湾华庭, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001301</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新成街, 筲箕灣道</name_tc>
+    <name_en>Sun Sing Street, Shau Kei Wan Road</name_en>
+    <lat>22.278724872091</lat>
+    <long>114.22622512053</long>
+    <name_sc>新成街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001302</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海晏街, 筲箕灣道</name_tc>
+    <name_en>Hoi An Street, Shau Kei Wan Road</name_en>
+    <lat>22.280716692091</lat>
+    <long>114.22345551053</long>
+    <name_sc>海晏街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001303</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西灣河文娛中心, 筲箕灣道</name_tc>
+    <name_en>Sai Wan Ho Civic Centre, Shau Kei Wan Road</name_en>
+    <lat>22.281794772091</lat>
+    <long>114.22202073053</long>
+    <name_sc>西湾河文娱中心, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001313</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太康樓, 太康街</name_tc>
+    <name_en>Tai Hong House, Tai Hong Street</name_en>
+    <lat>22.283340892091</lat>
+    <long>114.22177946053</long>
+    <name_sc>太康楼, 太康街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001374</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>永興街</name_tc>
+    <name_en>Wing Hing Street</name_en>
+    <lat>22.285345432091</lat>
+    <long>114.19236143053</long>
+    <name_sc>永兴街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001215</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港中央圖書館, 高士威道</name_tc>
+    <name_en>Hong Kong Central Library, Causeway Road</name_en>
+    <lat>22.280082042091</lat>
+    <long>114.18887826053</long>
+    <name_sc>香港中央图书馆, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002439</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>希慎廣場, 軒尼詩道</name_tc>
+    <name_en>Hysan Place, Hennessy Road</name_en>
+    <lat>22.279999772091</lat>
+    <long>114.18335916053</long>
+    <name_sc>希慎广场, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002442</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北海中心, 軒尼詩道</name_tc>
+    <name_en>CNT Tower, Hennessy Road</name_en>
+    <lat>22.278327962091</lat>
+    <long>114.17845458053</long>
+    <name_sc>北海中心, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002444</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>軒尼詩道官立小學, 軒尼詩道</name_tc>
+    <name_en>Hennessy Road Government Primary School, Hennessy Road</name_en>
+    <lat>22.277744552091</lat>
+    <long>114.17543474053</long>
+    <name_sc>轩尼诗道官立小学, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>003415</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>會展站</name_tc>
+    <name_en>Exhibition Centre Station</name_en>
+    <lat>22.281692412091</lat>
+    <long>114.17584606053</long>
+    <name_sc>会展站</name_sc>
+  </Station>
+</Route>

@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_87">
+  <Station>
+    <seq>1</seq>
+    <stopId>307</stopId>
+    <stopName_c>大橋香港口岸</stopName_c>
+    <stopName_s>大桥香港口岸</stopName_s>
+    <stopName_e>HZMB Hong Kong Port</stopName_e>
+    <stopLocation_c>大橋香港口岸 (抵港層)</stopLocation_c>
+    <stopLocation_s>大桥香港口岸 (抵港层)</stopLocation_s>
+    <stopLocation_e>HZMB Hong Kong Port (Arrival Level)</stopLocation_e>
+    <lat>22.31640000</lat>
+    <lng>113.95085600</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>117</stopId>
+    <stopName_c>機場(客運大樓)</stopName_c>
+    <stopName_s>机场(客运大楼)</stopName_s>
+    <stopName_e>Airport (Passenger Terminal Building)</stopName_e>
+    <stopLocation_c>暢達路</stopLocation_c>
+    <stopLocation_s>畅达路</stopLocation_s>
+    <stopLocation_e>Cheong Tat Road</stopLocation_e>
+    <lat>22.31456900</lat>
+    <lng>113.93661000</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>118</stopId>
+    <stopName_c>暢達路</stopName_c>
+    <stopName_s>畅达路</stopName_s>
+    <stopName_e>Cheong Tat Road</stopName_e>
+    <stopLocation_c>暢達路</stopLocation_c>
+    <stopLocation_s>畅达路</stopLocation_s>
+    <stopLocation_e>Cheong Tat Road</stopLocation_e>
+    <lat>22.31623600</lat>
+    <lng>113.93594800</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>120</stopId>
+    <stopName_c>富豪機場酒店</stopName_c>
+    <stopName_s>富豪机场酒店</stopName_s>
+    <stopName_e>Regal Airport Hotel</stopName_e>
+    <stopLocation_c>暢達路</stopLocation_c>
+    <stopLocation_s>畅达路</stopLocation_s>
+    <stopLocation_e>Cheong Tat Road</stopLocation_e>
+    <lat>22.31943000</lat>
+    <lng>113.93394200</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>311</stopId>
+    <stopName_c>機場博覽館</stopName_c>
+    <stopName_s>机场博览馆</stopName_s>
+    <stopName_e>AsiaWorld-Expo</stopName_e>
+    <stopLocation_c>機場博覽館</stopLocation_c>
+    <stopLocation_s>机场博览馆</stopLocation_s>
+    <stopLocation_e>AsiaWorld-Expo</stopLocation_e>
+    <lat>22.31932300</lat>
+    <lng>113.94044600</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>312</stopId>
+    <stopName_c>香港天際萬豪酒店</stopName_c>
+    <stopName_s>香港天际万豪酒店</stopName_s>
+    <stopName_e>Hong Kong SkyCity Marriott Hotel</stopName_e>
+    <stopLocation_c>航天城東路</stopLocation_c>
+    <stopLocation_s>航天城东路</stopLocation_s>
+    <stopLocation_e>Sky City Road East</stopLocation_e>
+    <lat>22.31777700</lat>
+    <lng>113.94331700</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>308</stopId>
+    <stopName_c>大橋香港口岸旅檢大樓</stopName_c>
+    <stopName_s>大桥香港口岸旅检大楼</stopName_s>
+    <stopName_e>HZMB Hong Kong Port Passenger Clearance Building</stopName_e>
+    <stopLocation_c>大橋香港口岸</stopLocation_c>
+    <stopLocation_s>大桥香港口岸</stopLocation_s>
+    <stopLocation_e>HZMB Hong Kong Port</stopLocation_e>
+    <lat>22.31721100</lat>
+    <lng>113.95053100</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>313</stopId>
+    <stopName_c>大橋香港口岸</stopName_c>
+    <stopName_s>大桥香港口岸</stopName_s>
+    <stopName_e>HZMB Hong Kong Port</stopName_e>
+    <stopLocation_c>大橋香港口岸 (抵港層)</stopLocation_c>
+    <stopLocation_s>大桥香港口岸 (抵港层)</stopLocation_s>
+    <stopLocation_e>HZMB Hong Kong Port (Arrival Level)</stopLocation_e>
+    <lat>22.31640000</lat>
+    <lng>113.95085600</lng>
+  </Station>
+</Route>

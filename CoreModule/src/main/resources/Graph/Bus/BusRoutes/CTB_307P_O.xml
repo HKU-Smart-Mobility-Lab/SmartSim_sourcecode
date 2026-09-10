@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_307PO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001363</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天后站</name_tc>
+    <name_en>Tin Hau Station</name_en>
+    <lat>22.282838422091</lat>
+    <long>114.19185190053</long>
+    <name_sc>天后站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001260</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>七海商業中心, 英皇道</name_tc>
+    <name_en>7 Seas Shopping Centre, King's Road</name_en>
+    <lat>22.287742812091</lat>
+    <long>114.19296558053</long>
+    <name_sc>七海商业中心, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001261</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>電廠街, 英皇道</name_tc>
+    <name_en>Tin Chong Street, King's Road</name_en>
+    <lat>22.290056622091</lat>
+    <long>114.19505769053</long>
+    <name_sc>电厂街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001263</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新光戲院, 英皇道</name_tc>
+    <name_en>Sunbeam Theatre, King's Road</name_en>
+    <lat>22.291180532091</lat>
+    <long>114.19990139053</long>
+    <name_sc>新光戏院, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001264</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港運城, 英皇道</name_tc>
+    <name_en>Island Place, King's Road</name_en>
+    <lat>22.291703622091</lat>
+    <long>114.20248986053</long>
+    <name_sc>港运城, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001265</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>健康村, 英皇道</name_tc>
+    <name_en>Healthy Village, King's Road</name_en>
+    <lat>22.292089592091</lat>
+    <long>114.20652344053</long>
+    <name_sc>健康村, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002677</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>模範邨, 英皇道</name_tc>
+    <name_en>Model Housing Estate, King's Road</name_en>
+    <lat>22.291670382091</lat>
+    <long>114.20785144053</long>
+    <name_sc>模范邨, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001267</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北角官立小學, 英皇道</name_tc>
+    <name_en>North Point Government Primary School, King's Road</name_en>
+    <lat>22.288825782091</lat>
+    <long>114.20986716053</long>
+    <name_sc>北角官立小学, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001268</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新威園, 英皇道</name_tc>
+    <name_en>Sunway Gardens, King's Road</name_en>
+    <lat>22.285544382091</lat>
+    <long>114.21133814053</long>
+    <name_sc>新威园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001393</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>船塢里, 英皇道</name_tc>
+    <name_en>Shipyard Lane, King's Road</name_en>
+    <lat>22.284773752091</lat>
+    <long>114.21420833053</long>
+    <name_sc>船坞里, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001270</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太古城中心, 英皇道</name_tc>
+    <name_en>Cityplaza, King's Road</name_en>
+    <lat>22.285287892091</lat>
+    <long>114.21758355053</long>
+    <name_sc>太古城中心, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001313</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太康樓, 太康街</name_tc>
+    <name_en>Tai Hong House, Tai Hong Street</name_en>
+    <lat>22.283340892091</lat>
+    <long>114.22177946053</long>
+    <name_sc>太康楼, 太康街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001464</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東區海底隧道收費廣場</name_tc>
+    <name_en>Eastern Harbour Crossing Toll Plaza</name_en>
+    <lat>22.301175862091</lat>
+    <long>114.23338190053</long>
+    <name_sc>东区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001985</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大老山隧道收費廣場</name_tc>
+    <name_en>Tate's Cairn Tunnel Toll Plaza</name_en>
+    <lat>22.376911412091</lat>
+    <long>114.21178876053</long>
+    <name_sc>大老山隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002017</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>廣福邨, 大埔公路</name_tc>
+    <name_en>Kwong Fuk Estate, Tai Po Road</name_en>
+    <lat>22.446408552091</lat>
+    <long>114.17296515053</long>
+    <name_sc>广福邨, 大埔公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>003325</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>廣福球場, 南運路</name_tc>
+    <name_en>Kwong Fuk Football Ground, Nam Wan Road</name_en>
+    <lat>22.447785352091</lat>
+    <long>114.17183183053</long>
+    <name_sc>广福球场, 南运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>003242</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大埔中心第五期, 南運路</name_tc>
+    <name_en>Tai Po Centre Phase 5, Nam Wan Road</name_en>
+    <lat>22.453032962091</lat>
+    <long>114.17231730053</long>
+    <name_sc>大埔中心第五期, 南运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002021</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大埔中心</name_tc>
+    <name_en>Tai Po Centre</name_en>
+    <lat>22.452921712091</lat>
+    <long>114.16936829053</long>
+    <name_sc>大埔中心</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>003243</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>安慈路, 汀角路</name_tc>
+    <name_en>On Chee Road, Ting Kok Road</name_en>
+    <lat>22.452233162091</lat>
+    <long>114.16553520053</long>
+    <name_sc>安慈路, 汀角路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>003244</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太和廣場, 寶雅路</name_tc>
+    <name_en>Tai Wo Plaza, Po Nga Road</name_en>
+    <lat>22.450459542091</lat>
+    <long>114.16094631053</long>
+    <name_sc>太和广场, 宝雅路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>003245</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大埔公眾泳池, 汀太路</name_tc>
+    <name_en>Tai Po Public Swimming Pool, Ting Tai Road</name_en>
+    <lat>22.454717632091</lat>
+    <long>114.16429793053</long>
+    <name_sc>大埔公众泳池, 汀太路</name_sc>
+  </Station>
+</Route>

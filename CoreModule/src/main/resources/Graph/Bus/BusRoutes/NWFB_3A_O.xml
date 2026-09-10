@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_3AO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001171</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環 (天星碼頭)</name_tc>
+    <name_en>Central (Star Ferry)</name_en>
+    <lat>22.286604172091</lat>
+    <long>114.16035307053</long>
+    <name_sc>中环 (天星码头)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001144</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>國際金融中心二期, 民耀街</name_tc>
+    <name_en>Two International Finance Centre, Man Yiu Street</name_en>
+    <lat>22.285016122091</lat>
+    <long>114.15994519053</long>
+    <name_sc>国际金融中心二期, 民耀街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001035</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>恒生銀行總行, 干諾道中</name_tc>
+    <name_en>Hang Seng Bank Head Office, Connaught Road Central</name_en>
+    <lat>22.284812302091</lat>
+    <long>114.15631844053</long>
+    <name_sc>恒生银行总行, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001124</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環中心, 皇后大道中</name_tc>
+    <name_en>The Center, Queen's Road Central</name_en>
+    <lat>22.284328902091</lat>
+    <long>114.15390976053</long>
+    <name_sc>中环中心, 皇后大道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001126</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>荷李活華庭, 皇后大道中</name_tc>
+    <name_en>Hollywood Terrace, Queen's Road Central</name_en>
+    <lat>22.284443202091</lat>
+    <long>114.15115814053</long>
+    <name_sc>荷李活华庭, 皇后大道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001127</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>上環文娛中心, 皇后大道中</name_tc>
+    <name_en>Sheung Wan Civic Centre, Queen's Road Central</name_en>
+    <lat>22.285970352091</lat>
+    <long>114.14910338053</long>
+    <name_sc>上环文娱中心, 皇后大道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001134</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>帝后華庭, 皇后大道西</name_tc>
+    <name_en>Queen's Terrace, Queen's Road West</name_en>
+    <lat>22.286525342091</lat>
+    <long>114.14736012053</long>
+    <name_sc>帝后华庭, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001135</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>修打蘭街, 皇后大道西</name_tc>
+    <name_en>Sutherland Street, Queen's Road West</name_en>
+    <lat>22.286631802091</lat>
+    <long>114.14534782053</long>
+    <name_sc>修打兰街, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001130</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>正街, 皇后大道西</name_tc>
+    <name_en>Centre Street, Queen's Road West</name_en>
+    <lat>22.286844142091</lat>
+    <long>114.14276129053</long>
+    <name_sc>正街, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001131</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西邊街, 皇后大道西</name_tc>
+    <name_en>Western Street, Queen's Road West</name_en>
+    <lat>22.286915762091</lat>
+    <long>114.14144558053</long>
+    <name_sc>西边街, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001119</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>李陞小學, 薄扶林道</name_tc>
+    <name_en>Li Sing Primary School, Pok Fu Lam Road</name_en>
+    <lat>22.285487302091</lat>
+    <long>114.13994098053</long>
+    <name_sc>李陞小学, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001116</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港大學西閘, 薄扶林道</name_tc>
+    <name_en>HKU West Gate, Pok Fu Lam Road</name_en>
+    <lat>22.283588212091</lat>
+    <long>114.13569933053</long>
+    <name_sc>香港大学西闸, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001117</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>何東夫人堂, 薄扶林道</name_tc>
+    <name_en>Lady Ho Tung Hall, Pok Fu Lam Road</name_en>
+    <lat>22.283819002091</lat>
+    <long>114.13341793053</long>
+    <name_sc>何东夫人堂, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001120</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蒲飛路, 薄扶林道</name_tc>
+    <name_en>Pokfield Road, Pok Fu Lam Road</name_en>
+    <lat>22.281996732091</lat>
+    <long>114.13241370053</long>
+    <name_sc>蒲飞路, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001118</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>薄扶林道遊樂場, 薄扶林道</name_tc>
+    <name_en>Pok Fu Lam Road Playground, Pok Fu Lam Road</name_en>
+    <lat>22.278417902091</lat>
+    <long>114.13115417053</long>
+    <name_sc>薄扶林道游乐场, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002681</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>安利別墅, 摩星嶺道</name_tc>
+    <name_en>On Lee, Mount Davis Road</name_en>
+    <lat>22.275296422091</lat>
+    <long>114.12907675053</long>
+    <name_sc>安利別墅, 摩星岭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>002683</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>翠暉臺, 摩星嶺道</name_tc>
+    <name_en>Greenvale, Mount Davis Road</name_en>
+    <lat>22.274436102091</lat>
+    <long>114.12720821053</long>
+    <name_sc>翠晖台, 摩星岭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>002685</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>湖苑, 摩星嶺道</name_tc>
+    <name_en>Ocean View, Mount Davis Road</name_en>
+    <lat>22.273101922091</lat>
+    <long>114.12457056053</long>
+    <name_sc>湖苑, 摩星岭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>002686</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聖嘉勒女書院, 摩星嶺道</name_tc>
+    <name_en>St. Clare's Girls' School, Mount Davis Road</name_en>
+    <lat>22.272410102091</lat>
+    <long>114.12199582053</long>
+    <name_sc>圣嘉勒女书院, 摩星岭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>002688</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>翠海別墅, 摩星嶺道</name_tc>
+    <name_en>Cape Mansions, Mount Davis Road</name_en>
+    <lat>22.273379362091</lat>
+    <long>114.12005622053</long>
+    <name_sc>翠海別墅, 摩星岭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>002690</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>域多利道, 摩星嶺道</name_tc>
+    <name_en>Victoria Road, Mount Davis Road</name_en>
+    <lat>22.273560882091</lat>
+    <long>114.11911553053</long>
+    <name_sc>域多利道, 摩星岭道</name_sc>
+  </Station>
+</Route>

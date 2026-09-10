@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_8O" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001306</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>杏花邨</name_tc>
+    <name_en>Heng Fa Chuen</name_en>
+    <lat>22.275253582091</lat>
+    <long>114.24121292053</long>
+    <name_sc>杏花邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002624</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>杏花新城 (東翼), 盛泰道</name_tc>
+    <name_en>Paradise Mall (East), Shing Tai Road</name_en>
+    <lat>22.276444212091</lat>
+    <long>114.24048923053</long>
+    <name_sc>杏花新城 (东翼), 盛泰道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001308</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>城巴柴灣車廠, 盛泰道</name_tc>
+    <name_en>Citybus Chai Wan Depot, Shing Tai Road</name_en>
+    <lat>22.270807152091</lat>
+    <long>114.24075282053</long>
+    <name_sc>城巴柴湾车厂, 盛泰道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001343</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>柴灣工業城, 永泰道</name_tc>
+    <name_en>Chai Wan Industrial City, Wing Tai Road</name_en>
+    <lat>22.267580942091</lat>
+    <long>114.24236493053</long>
+    <name_sc>柴湾工业城, 永泰道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001227</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>樂軒臺, 柴灣道</name_tc>
+    <name_en>Lok Hin Terrace, Chai Wan Road</name_en>
+    <lat>22.264883822091</lat>
+    <long>114.24156861053</long>
+    <name_sc>乐轩台, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001228</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>環翠商場, 柴灣道</name_tc>
+    <name_en>Wan Tsui Shopping Centre, Chai Wan Road</name_en>
+    <lat>22.263138192091</lat>
+    <long>114.23878619053</long>
+    <name_sc>环翠商场, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001292</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>利眾街</name_tc>
+    <name_en>Lee Chung Street</name_en>
+    <lat>22.265718062091</lat>
+    <long>114.23593399053</long>
+    <name_sc>利众街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002582</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>康翠臺, 康民街</name_tc>
+    <name_en>Greenwood Terrace, Hong Man Street</name_en>
+    <lat>22.266460292091</lat>
+    <long>114.23499120053</long>
+    <name_sc>康翠台, 康民街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001253</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>康民工業中心, 康民街</name_tc>
+    <name_en>Hong Man Industrial Centre, Hong Man Street</name_en>
+    <lat>22.264902502091</lat>
+    <long>114.23450655053</long>
+    <name_sc>康民工业中心, 康民街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001229</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天主教海星堂, 柴灣道</name_tc>
+    <name_en>Star of the Sea Catholic Church, Chai Wan Road</name_en>
+    <lat>22.265027152091</lat>
+    <long>114.23373522053</long>
+    <name_sc>天主教海星堂, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001230</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>興民邨, 柴灣道</name_tc>
+    <name_en>Hing Man Estate, Chai Wan Road</name_en>
+    <lat>22.267894132091</lat>
+    <long>114.23341093053</long>
+    <name_sc>兴民邨, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001231</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山翠苑, 柴灣道</name_tc>
+    <name_en>Shan Tsui Court, Chai Wan Road</name_en>
+    <lat>22.269331482091</lat>
+    <long>114.23354147053</long>
+    <name_sc>山翠苑, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001232</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>筲箕灣東官立中學, 柴灣道</name_tc>
+    <name_en>Shau Kei Wan East Government Secondary School, Chai Wan Road</name_en>
+    <lat>22.272471812091</lat>
+    <long>114.23263770053</long>
+    <name_sc>筲箕湾东官立中学, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001233</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>阿公岩道, 柴灣道</name_tc>
+    <name_en>A Kung Ngam Road, Chai Wan Road</name_en>
+    <lat>22.274719782091</lat>
+    <long>114.23085406053</long>
+    <name_sc>阿公岩道, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001374</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>永興街</name_tc>
+    <name_en>Wing Hing Street</name_en>
+    <lat>22.285345432091</lat>
+    <long>114.19236143053</long>
+    <name_sc>永兴街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001215</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港中央圖書館, 高士威道</name_tc>
+    <name_en>Hong Kong Central Library, Causeway Road</name_en>
+    <lat>22.280082042091</lat>
+    <long>114.18887826053</long>
+    <name_sc>香港中央图书馆, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>002554</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡和街</name_tc>
+    <name_en>Yee Wo Street</name_en>
+    <lat>22.279929702091</lat>
+    <long>114.18500787053</long>
+    <name_sc>怡和街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>002442</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北海中心, 軒尼詩道</name_tc>
+    <name_en>CNT Tower, Hennessy Road</name_en>
+    <lat>22.278327962091</lat>
+    <long>114.17845458053</long>
+    <name_sc>北海中心, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>002444</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>軒尼詩道官立小學, 軒尼詩道</name_tc>
+    <name_en>Hennessy Road Government Primary School, Hennessy Road</name_en>
+    <lat>22.277744552091</lat>
+    <long>114.17543474053</long>
+    <name_sc>轩尼诗道官立小学, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>003415</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>會展站</name_tc>
+    <name_en>Exhibition Centre Station</name_en>
+    <lat>22.281692412091</lat>
+    <long>114.17584606053</long>
+    <name_sc>会展站</name_sc>
+  </Station>
+</Route>

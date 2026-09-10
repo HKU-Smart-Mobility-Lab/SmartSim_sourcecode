@@ -1,0 +1,140 @@
+Subject: [PATCH] patch
+---
+Index: CoreModule/src/main/java/MainFunction/Simulator.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/CoreModule/src/main/java/MainFunction/Simulator.java b/CoreModule/src/main/java/MainFunction/Simulator.java
+--- a/CoreModule/src/main/java/MainFunction/Simulator.java	
++++ b/CoreModule/src/main/java/MainFunction/Simulator.java	
+@@ -160,7 +160,7 @@
+ 
+     public void loadNetwork() {
+         networkV2 = new NetworkV2();
+-        networkV2.read("CoreModule/src/main/resources/Graph/hong_kong-latest.osm.pbf");
++        networkV2.read("src/main/resources/Graph/hong_kong-latest.osm.pbf");
+         TravelTime travelTime = new FreeSpeedTravelTime();
+         TravelDisutility travelDisutility = new OnlyTimeDependentTravelDisutility(travelTime);
+ 
+@@ -401,7 +401,7 @@
+                 values.add(0.0);
+                 values.add(networdkLink.getFreespeed());
+                 values.add(linkWithRunningVehicle.get(key).get(0).getSpeed());
+-                res.put((String) networdkLink.getAttributes().getAttribute("origid"), values);
++                res.put(String.valueOf(networdkLink.getAttributes().getAttribute("origid")), values);
+             } else {
+                 List<Double> values = res.get(key);
+                 values.set(0, values.get(0) + 1);
+@@ -417,7 +417,7 @@
+                 values.add(0.0);
+                 values.add(networdkLink.getFreespeed());
+                 values.add(linkWithRunningVehicle.get(key).get(0).getSpeed());
+-                res.put((String) networdkLink.getAttributes().getAttribute("origid"), values);
++                res.put(String.valueOf(networdkLink.getAttributes().getAttribute("origid")), values);
+             } else {
+                 List<Double> values = res.get(key);
+                 values.set(1, values.get(1) + 1);
+@@ -433,7 +433,7 @@
+                 values.add(Double.valueOf(value));
+                 values.add(networdkLink.getFreespeed());
+                 values.add(linkWithRunningVehicle.get(key).get(0).getSpeed());
+-                res.put((String) networdkLink.getAttributes().getAttribute("origid"), values);
++                res.put(String.valueOf(networdkLink.getAttributes().getAttribute("origid")), values);
+             } else {
+                 List<Double> values = res.get(key);
+                 values.set(2, values.get(2) + 1);
+@@ -633,8 +633,8 @@
+         // 读入司机和订单信息
+ 
+         vehicles = supplyInput.loadSupply(
+-            "/Users/zhangyuhao/JavaProjects/SmartSim/CoreModule/src/main/resources" + "/hongkong_driver.csv", config)
+-            .subList(0, 2000);
++                        "D:/zhangyuhao/SmartSim/CoreModule/src/main/resources" + "/hongkong_driver.csv", config)
++                .subList(0, 2000);
+ 
+         // vehicles = supplyInput.loadSupply(
+         // "CoreModule/src/main/resources/hongkong_driver.csv", config)
+@@ -645,7 +645,7 @@
+         // allPassengers = demandInput.loadDemand(
+         // "/Users/zhangyuhao/JavaProjects/SmartSim/CoreModule/src/main/resources" + "/hongkong_order.json", config);
+ 
+-        allPassengers = demandInput.loadDemand("CoreModule/src/main/resources/hongkong_order.json", config);
++        allPassengers = demandInput.loadDemand("D:/zhangyuhao/SmartSim/CoreModule/src/main/resources/hongkong_order.json", config);
+ 
+         for (Map.Entry<Integer, List<Passenger>> entry : allPassengers.entrySet()) {
+             List<Passenger> passengers = entry.getValue();
+Index: CoreModule/src/main/java/Utils/SimUtil.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/CoreModule/src/main/java/Utils/SimUtil.java b/CoreModule/src/main/java/Utils/SimUtil.java
+--- a/CoreModule/src/main/java/Utils/SimUtil.java	
++++ b/CoreModule/src/main/java/Utils/SimUtil.java	
+@@ -127,7 +127,7 @@
+         try {
+             String root = System.getProperty("user.dir");
+             String FileName = "config.properties";
+-            String filePath = root + File.separator + "CoreModule" + File.separator + "src" + File.separator + "main"
++            String filePath = root + File.separator + "src" + File.separator + "main"
+                     + File.separator + "resources" + File.separator + FileName;
+             BufferedReader bufferedReader = new BufferedReader(new FileReader(filePath));
+             Properties props = new Properties();
+Index: CoreModule/src/main/resources/config.properties
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>ISO-8859-1
+===================================================================
+diff --git a/CoreModule/src/main/resources/config.properties b/CoreModule/src/main/resources/config.properties
+--- a/CoreModule/src/main/resources/config.properties	
++++ b/CoreModule/src/main/resources/config.properties	
+@@ -3,19 +3,19 @@
+ # file I/O
+ file.request=requestpath
+ file.driver=driverpath
+-file.roadnetwork= CoreModule/src/main/resources/Graph/hong_kong-latest.osm.pbf
++file.roadnetwork= src/main/resources/Graph/hong_kong-latest.osm.pbf
+ file.model= # modify naming when needed
+-file.mtr.networkTopology= CoreModule/src/main/resources/Graph/Rail/MTR_Service_Network.csv
+-file.mtr.untraveledStations= CoreModule/src/main/resources/Graph/Rail/mtr_stations_untraveled.json
+-file.mtr.networkRouteplan= CoreModule/src/main/resources/Graph/Rail/mtr_line_routeplan.json
+-file.mtr.adjacentStationETA= CoreModule/src/main/resources/Graph/Rail/stationcode_distance_googlemap.json
+-file.mtr.passengerTravelplan= CoreModule/src/main/resources/Graph/Rail/mtr_travel_plan_database_least_interchange.json
+-file.mtr.StationExits= CoreModule/src/main/resources/Graph/Rail/MTR_Station_Exits.csv
+-file.bus.networkTopology= CoreModule/src/main/resources/Graph/Bus/bus_network_graph_distance.json
+-file.bus.busRouteids= CoreModule/src/main/resources/Graph/Bus/bus_route_ids.txt
+-file.bus.busRouteDirectory= CoreModule/src/main/resources/Graph/Bus/BusRoutes
+-file.bus.busStationNames= CoreModule/src/main/resources/Graph/Bus/bus_station_names.txt
+-file.bus.busFlowOutputFileDir= CoreModule/src/main/resources/Output/bus_traffic_flow.csv
++file.mtr.networkTopology= src/main/resources/Graph/Rail/MTR_Service_Network.csv
++file.mtr.untraveledStations= src/main/resources/Graph/Rail/mtr_stations_untraveled.json
++file.mtr.networkRouteplan= src/main/resources/Graph/Rail/mtr_line_routeplan.json
++file.mtr.adjacentStationETA= src/main/resources/Graph/Rail/stationcode_distance_googlemap.json
++file.mtr.passengerTravelplan= src/main/resources/Graph/Rail/mtr_travel_plan_database_least_interchange.json
++file.mtr.StationExits= src/main/resources/Graph/Rail/MTR_Station_Exits.csv
++file.bus.networkTopology= src/main/resources/Graph/Bus/bus_network_graph_distance.json
++file.bus.busRouteids= src/main/resources/Graph/Bus/bus_route_ids.txt
++file.bus.busRouteDirectory= src/main/resources/Graph/Bus/BusRoutes
++file.bus.busStationNames= src/main/resources/Graph/Bus/bus_station_names.txt
++file.bus.busFlowOutputFileDir= src/main/resources/Output/bus_traffic_flow.csv
+ 
+ # simulator runtime config
+ simulation.t_initial=0
+Index: CoreModule/src/main/java/SmartSimLauncher.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/CoreModule/src/main/java/SmartSimLauncher.java b/CoreModule/src/main/java/SmartSimLauncher.java
+--- a/CoreModule/src/main/java/SmartSimLauncher.java	
++++ b/CoreModule/src/main/java/SmartSimLauncher.java	
+@@ -30,7 +30,7 @@
+     public Properties loadConfig() throws IOException {
+         String root = System.getProperty("user.dir");
+         String FileName = "config.properties";
+-        String filePath = root + File.separator + "CoreModule" + File.separator + "src" + File.separator + "main"
++        String filePath = root + File.separator + "src" + File.separator + "main"
+                 + File.separator + "resources" + File.separator + FileName;
+         BufferedReader bufferedReader = new BufferedReader(new FileReader(filePath));
+         Properties props = new Properties();

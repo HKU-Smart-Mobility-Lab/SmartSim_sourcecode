@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_H2I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>003445</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>半島酒店</name_tc>
+    <name_en>The Peninsula</name_en>
+    <lat>22.295329082091</lat>
+    <long>114.17121211053</long>
+    <name_sc>半岛酒店</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001553</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>雅蘭中心, 彌敦道</name_tc>
+    <name_en>Grand Plaza, Nathan Road</name_en>
+    <lat>22.317926322091</lat>
+    <long>114.16954519053</long>
+    <name_sc>雅兰中心, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>003533</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>雅翔道</name_tc>
+    <name_en>Nga Cheung Road</name_en>
+    <lat>22.303575762091</lat>
+    <long>114.15977876053</long>
+    <name_sc>雅翔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>003772</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西九文化區, 博物館道</name_tc>
+    <name_en>West Kowloon Cultural District, Museum Drive</name_en>
+    <lat>22.300980182091</lat>
+    <long>114.15732594053</long>
+    <name_sc>西九文化区, 博物馆道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001403</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>柯士甸道, 廣東道</name_tc>
+    <name_en>Austin Road, Canton Road</name_en>
+    <lat>22.301518502091</lat>
+    <long>114.16811772053</long>
+    <name_sc>柯士甸道, 广东道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001402</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北京道, 廣東道</name_tc>
+    <name_en>Peking Road, Canton Road</name_en>
+    <lat>22.295743602091</lat>
+    <long>114.16936782053</long>
+    <name_sc>北京道, 广东道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001587</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>尖東站, 梳士巴利道</name_tc>
+    <name_en>East Tsim Sha Tsui Station, Salisbury Road</name_en>
+    <lat>22.295215502091</lat>
+    <long>114.17460773053</long>
+    <name_sc>尖东站, 梳士巴利道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001476</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海底隧道收費廣場</name_tc>
+    <name_en>Cross Harbour Tunnel Toll Plaza</name_en>
+    <lat>22.303015922091</lat>
+    <long>114.18084154053</long>
+    <name_sc>海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002570</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>伊利莎伯大廈, 告士打道</name_tc>
+    <name_en>Elizabeth House, Gloucester Road</name_en>
+    <lat>22.281546792091</lat>
+    <long>114.18126242053</long>
+    <name_sc>伊利莎伯大厦, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002964</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港會議展覽中心, 港灣道</name_tc>
+    <name_en>HK Convention &amp; Exhibition Centre, Harbour Road</name_en>
+    <lat>22.280558592091</lat>
+    <long>114.17348404053</long>
+    <name_sc>香港会议展览中心, 港湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001171</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環 (天星碼頭)</name_tc>
+    <name_en>Central (Star Ferry)</name_en>
+    <lat>22.286604172091</lat>
+    <long>114.16035307053</long>
+    <name_sc>中环 (天星码头)</name_sc>
+  </Station>
+</Route>

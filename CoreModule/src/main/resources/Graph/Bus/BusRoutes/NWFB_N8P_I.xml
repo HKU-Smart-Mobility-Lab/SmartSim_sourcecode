@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_N8PI" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002424</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>灣景中心大廈, 港灣道</name_tc>
+    <name_en>Causeway Centre, Harbour Road</name_en>
+    <lat>22.280746782091</lat>
+    <long>114.17625590053</long>
+    <name_sc>湾景中心大厦, 港湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002434</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>史釗域道, 軒尼詩道</name_tc>
+    <name_en>Stewart Road, Hennessy Road</name_en>
+    <lat>22.278009642091</lat>
+    <long>114.17617122053</long>
+    <name_sc>史钊域道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002435</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>杜老誌道, 軒尼詩道</name_tc>
+    <name_en>Tonnochy Road, Hennessy Road</name_en>
+    <lat>22.278720922091</lat>
+    <long>114.17909682053</long>
+    <name_sc>杜老志道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002437</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>灣仔消防局, 軒尼詩道</name_tc>
+    <name_en>Wan Chai Fire Station, Hennessy Road</name_en>
+    <lat>22.279686862091</lat>
+    <long>114.18178779053</long>
+    <name_sc>湾仔消防局, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002438</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>崇光百貨, 軒尼詩道</name_tc>
+    <name_en>Sogo Department Store, Hennessy Road</name_en>
+    <lat>22.280207632091</lat>
+    <long>114.18417804053</long>
+    <name_sc>崇光百货, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002574</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>百德新街, 怡和街</name_tc>
+    <name_en>Paterson Street, Yee Wo Street</name_en>
+    <lat>22.279778702091</lat>
+    <long>114.18607065053</long>
+    <name_sc>百德新街, 怡和街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001213</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>維多利亞公園, 高士威道</name_tc>
+    <name_en>Victoria Park, Causeway Road</name_en>
+    <lat>22.281133262091</lat>
+    <long>114.19006592053</long>
+    <name_sc>维多利亚公园, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001251</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>興發街</name_tc>
+    <name_en>Hing Fat Street</name_en>
+    <lat>22.283573922091</lat>
+    <long>114.19109346053</long>
+    <name_sc>兴发街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>003305</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港東樹木組, 東喜道</name_tc>
+    <name_en>Hong Kong East Tree Team, Tung Hei Road</name_en>
+    <lat>22.281346692091</lat>
+    <long>114.23008649053</long>
+    <name_sc>香港东树木组, 东喜道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001377</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海防博物館, 東喜道</name_tc>
+    <name_en>Hong Kong Museum of Coastal Defence, Tung Hei Road</name_en>
+    <lat>22.282748932091</lat>
+    <long>114.23350634053</long>
+    <name_sc>海防博物馆, 东喜道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001371</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>張振興伉儷書院, 東區走廊</name_tc>
+    <name_en>Chong Gene Hang College, Island Eastern Corridor</name_en>
+    <lat>22.267284472091</lat>
+    <long>114.23771063053</long>
+    <name_sc>张振兴伉俪书院, 东区走廊</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001223</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>宏德居, 柴灣道</name_tc>
+    <name_en>Walton Estate, Chai Wan Road</name_en>
+    <lat>22.263850992091</lat>
+    <long>114.23989662053</long>
+    <name_sc>宏德居, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001224</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>漁灣邨, 柴灣道</name_tc>
+    <name_en>Yue Wan Estate, Chai Wan Road</name_en>
+    <lat>22.265262802091</lat>
+    <long>114.24180700053</long>
+    <name_sc>渔湾邨, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001225</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>常安街, 柴灣道</name_tc>
+    <name_en>Sheung On Street, Chai Wan Road</name_en>
+    <lat>22.265964212091</lat>
+    <long>114.24531836053</long>
+    <name_sc>常安街, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001362</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富欣花園, 小西灣道</name_tc>
+    <name_en>Harmony Garden, Siu Sai Wan Road</name_en>
+    <lat>22.264655872091</lat>
+    <long>114.24820799053</long>
+    <name_sc>富欣花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002580</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富怡道, 小西灣道</name_tc>
+    <name_en>Fu Yee Road, Siu Sai Wan Road</name_en>
+    <lat>22.263330512091</lat>
+    <long>114.24923738053</long>
+    <name_sc>富怡道, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001370</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富景花園, 小西灣道</name_tc>
+    <name_en>Fullview Garden, Siu Sai Wan Road</name_en>
+    <lat>22.263506162091</lat>
+    <long>114.25180554053</long>
+    <name_sc>富景花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001382</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>小西灣 (藍灣半島)</name_tc>
+    <name_en>Siu Sai Wan (Island Resort)</name_en>
+    <lat>22.266350942091</lat>
+    <long>114.25095264053</long>
+    <name_sc>小西湾 (蓝湾半岛)</name_sc>
+  </Station>
+</Route>

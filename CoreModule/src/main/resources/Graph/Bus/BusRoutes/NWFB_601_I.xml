@@ -1,0 +1,333 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_601I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>003068</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寶達邨</name_tc>
+    <name_en>Po Tat Estate</name_en>
+    <lat>22.317747462091</lat>
+    <long>114.23613488053</long>
+    <name_sc>宝达邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>003069</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>秀茂坪邨秀程樓, 秀茂坪道</name_tc>
+    <name_en>Sau Ching House Sau Mau Ping Estate, Sau Mau Ping Road</name_en>
+    <lat>22.319972722091</lat>
+    <long>114.23322657053</long>
+    <name_sc>秀茂坪邨秀程楼, 秀茂坪道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>003070</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>秀茂坪邨秀康樓, 秀茂坪道</name_tc>
+    <name_en>Sau Hong House Sau Mau Ping Estate, Sau Mau Ping Road</name_en>
+    <lat>22.322786402091</lat>
+    <long>114.23070803053</long>
+    <name_sc>秀茂坪邨秀康楼, 秀茂坪道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001781</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>秀茂坪邨秀樂樓, 秀明道</name_tc>
+    <name_en>Sau Lok House Sau Mau Ping Estate, Sau Ming Road</name_en>
+    <lat>22.321295142091</lat>
+    <long>114.23088557053</long>
+    <name_sc>秀茂坪邨秀乐楼, 秀明道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001746</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>秀茂坪商場, 秀明道</name_tc>
+    <name_en>Sau Mau Ping Shopping Centre, Sau Ming Road</name_en>
+    <lat>22.319147142091</lat>
+    <long>114.23144359053</long>
+    <name_sc>秀茂坪商场, 秀明道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001747</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>秀茂坪邨秀安樓, 秀明道</name_tc>
+    <name_en>Sau On House Sau Mau Ping Estate, Sau Ming Road</name_en>
+    <lat>22.316625812091</lat>
+    <long>114.23339814053</long>
+    <name_sc>秀茂坪邨秀安楼, 秀明道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001782</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>秀茂坪邨秀明樓, 秀明道</name_tc>
+    <name_en>Sau Ming House Sau Mau Ping Estate, Sau Ming Road</name_en>
+    <lat>22.315026212091</lat>
+    <long>114.23459637053</long>
+    <name_sc>秀茂坪邨秀明楼, 秀明道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>003037</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>梁式芝書院, 曉光街</name_tc>
+    <name_en>Leung Shek Chee College, Hiu Kwong Street</name_en>
+    <lat>22.315395292091</lat>
+    <long>114.23313012053</long>
+    <name_sc>梁式芝书院, 晓光街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>003038</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>曉麗苑, 曉光街</name_tc>
+    <name_en>Hiu Lai Court, Hiu Kwong Street</name_en>
+    <lat>22.318599472091</lat>
+    <long>114.22989079053</long>
+    <name_sc>晓丽苑, 晓光街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>003039</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>祥和苑, 協和街</name_tc>
+    <name_en>Cheung Wo Court, Hip Wo Street</name_en>
+    <lat>22.319575222091</lat>
+    <long>114.22743869053</long>
+    <name_sc>祥和苑, 协和街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>003040</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>和樂邨, 協和街</name_tc>
+    <name_en>Wo Lok Estate, Hip Wo Street</name_en>
+    <lat>22.316970212091</lat>
+    <long>114.22662762053</long>
+    <name_sc>和乐邨, 协和街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001474</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>同仁街, 協和街</name_tc>
+    <name_en>Tung Yan Street, Hip Wo Street</name_en>
+    <lat>22.313044482091</lat>
+    <long>114.22648429053</long>
+    <name_sc>同仁街, 协和街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001510</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>觀塘站</name_tc>
+    <name_en>Kwun Tong Station</name_en>
+    <lat>22.311946222091</lat>
+    <long>114.22849203053</long>
+    <name_sc>观塘站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001518</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>觀塘游泳池, 鯉魚門道</name_tc>
+    <name_en>Kwun Tong Swimming Pool, Lei Yue Mun Road</name_en>
+    <lat>22.310380582091</lat>
+    <long>114.22952246053</long>
+    <name_sc>观塘游泳池, 鲤鱼门道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001519</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>藍田站</name_tc>
+    <name_en>Lam Tin Station</name_en>
+    <lat>22.307091882091</lat>
+    <long>114.23347123053</long>
+    <name_sc>蓝田站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001463</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東區海底隧道收費廣場</name_tc>
+    <name_en>Eastern Harbour Crossing Toll Plaza</name_en>
+    <lat>22.300498232091</lat>
+    <long>114.23351297053</long>
+    <name_sc>东区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001278</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>港運城, 英皇道</name_tc>
+    <name_en>Island Place, King's Road</name_en>
+    <lat>22.291505782091</lat>
+    <long>114.20241339053</long>
+    <name_sc>港运城, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001281</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美麗閣, 英皇道</name_tc>
+    <name_en>Mary Court, King's Road</name_en>
+    <lat>22.290567652091</lat>
+    <long>114.19788360053</long>
+    <name_sc>美丽阁, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001283</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>炮台山站, 英皇道</name_tc>
+    <name_en>Fortress Hill Station, King's Road</name_en>
+    <lat>22.288146742091</lat>
+    <long>114.19355472053</long>
+    <name_sc>炮台山站, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001286</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>清風街, 英皇道</name_tc>
+    <name_en>Tsing Fung Street, King's Road</name_en>
+    <lat>22.284713662091</lat>
+    <long>114.19291666053</long>
+    <name_sc>清风街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>001215</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港中央圖書館, 高士威道</name_tc>
+    <name_en>Hong Kong Central Library, Causeway Road</name_en>
+    <lat>22.280082042091</lat>
+    <long>114.18887826053</long>
+    <name_sc>香港中央图书馆, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>002439</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>希慎廣場, 軒尼詩道</name_tc>
+    <name_en>Hysan Place, Hennessy Road</name_en>
+    <lat>22.279999772091</lat>
+    <long>114.18335916053</long>
+    <name_sc>希慎广场, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>002440</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅拿道東, 軒尼詩道</name_tc>
+    <name_en>Canal Road East, Hennessy Road</name_en>
+    <lat>22.279528242091</lat>
+    <long>114.18192401053</long>
+    <name_sc>坚拿道东, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>002457</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>加路連山道, 禮頓道</name_tc>
+    <name_en>Caroline Hill Road, Leighton Road</name_en>
+    <lat>22.277432082091</lat>
+    <long>114.18577553053</long>
+    <name_sc>加路连山道, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>002567</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>禮頓中心, 禮頓道</name_tc>
+    <name_en>Leighton Centre, Leighton Road</name_en>
+    <lat>22.277364802091</lat>
+    <long>114.18298954053</long>
+    <name_sc>礼顿中心, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>26</seq>
+    <stop>002442</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北海中心, 軒尼詩道</name_tc>
+    <name_en>CNT Tower, Hennessy Road</name_en>
+    <lat>22.278327962091</lat>
+    <long>114.17845458053</long>
+    <name_sc>北海中心, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>27</seq>
+    <stop>002444</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>軒尼詩道官立小學, 軒尼詩道</name_tc>
+    <name_en>Hennessy Road Government Primary School, Hennessy Road</name_en>
+    <lat>22.277744552091</lat>
+    <long>114.17543474053</long>
+    <name_sc>轩尼诗道官立小学, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>28</seq>
+    <stop>002459</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>盧押道</name_tc>
+    <name_en>Luard Road</name_en>
+    <lat>22.278430822091</lat>
+    <long>114.17162290053</long>
+    <name_sc>卢押道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>29</seq>
+    <stop>001074</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海富中心, 夏慤道</name_tc>
+    <name_en>Admiralty Centre, Harcourt Road</name_en>
+    <lat>22.279523082091</lat>
+    <long>114.16514437053</long>
+    <name_sc>海富中心, 夏悫道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>30</seq>
+    <stop>001138</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>金鐘站</name_tc>
+    <name_en>Admiralty Station</name_en>
+    <lat>22.278641252091</lat>
+    <long>114.16563501053</long>
+    <name_sc>金钟站</name_sc>
+  </Station>
+</Route>

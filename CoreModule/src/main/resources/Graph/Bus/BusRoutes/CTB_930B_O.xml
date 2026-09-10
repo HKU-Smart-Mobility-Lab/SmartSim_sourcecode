@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_930BO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003461</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葵盛 (東)</name_tc>
+    <name_en>Kwai Shing (East)</name_en>
+    <lat>22.363970062091</lat>
+    <long>114.12751218053</long>
+    <name_sc>葵盛 (东)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003462</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葵聯邨, 葵聯路</name_tc>
+    <name_en>Kwai Luen Estate, Kwai Luen Road</name_en>
+    <lat>22.361508512091</lat>
+    <long>114.12417314053</long>
+    <name_sc>葵联邨, 葵联路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003463</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葵盛西邨, 葵聯路</name_tc>
+    <name_en>Kwai Shing West Estate, Kwai Luen Road</name_en>
+    <lat>22.361220882091</lat>
+    <long>114.12241974053</long>
+    <name_sc>葵盛西邨, 葵联路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>003464</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>盧光輝紀念學校, 葵盛圍</name_tc>
+    <name_en>Lu Kwong Fai Memorial School, Kwai Shing Circuit</name_en>
+    <lat>22.363726942091</lat>
+    <long>114.12274552053</long>
+    <name_sc>卢光辉纪念学校, 葵盛围</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>003465</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>高盛臺, 葵盛圍</name_tc>
+    <name_en>High Prosperity Terrace, Kwai Shing Circuit</name_en>
+    <lat>22.364958032091</lat>
+    <long>114.12371054053</long>
+    <name_sc>高盛台, 葵盛围</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003466</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葵盛邨盛安樓, 葵盛圍</name_tc>
+    <name_en>Shing On House Kwai Shing Estate, Kwai Shing Circuit</name_en>
+    <lat>22.365502042091</lat>
+    <long>114.12618223053</long>
+    <name_sc>葵盛邨盛安楼, 葵盛围</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003467</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葵葉街, 葵盛圍</name_tc>
+    <name_en>Kwai Yip Street, Kwai Shing Circuit</name_en>
+    <lat>22.365073552091</lat>
+    <long>114.12761411053</long>
+    <name_sc>葵叶街, 葵盛围</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003468</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>林護紀念中學, 葵盛圍</name_tc>
+    <name_en>Lam Woo Memorial Secondary School, Kwai Shing Circuit</name_en>
+    <lat>22.365739442091</lat>
+    <long>114.13017204053</long>
+    <name_sc>林护纪念中学, 葵盛围</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001975</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葵涌邨夏葵樓, 大窩口道</name_tc>
+    <name_en>Ha Kwai House Kwai Chung Estate, Tai Wo Hau Road</name_en>
+    <lat>22.366280442091</lat>
+    <long>114.13110127053</long>
+    <name_sc>葵涌邨夏葵楼, 大窝口道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001976</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葵涌邨秋葵樓, 大窩口道</name_tc>
+    <name_en>Chau Kwai House Kwai Chung Estate, Tai Wo Hau Road</name_en>
+    <lat>22.368083342091</lat>
+    <long>114.13029130053</long>
+    <name_sc>葵涌邨秋葵楼, 大窝口道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>003702</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葵涌邨綠葵樓, 上角街</name_tc>
+    <name_en>Luk Kwai House Kwai Chung Estate, Sheung Kok Street</name_en>
+    <lat>22.368139052091</lat>
+    <long>114.12827023053</long>
+    <name_sc>葵涌邨绿葵楼, 上角街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>003703</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葵涌邨芷葵樓, 上角街</name_tc>
+    <name_en>Tsz Kwai House Kwai Chung Estate, Sheung Kok Street</name_en>
+    <lat>22.368113422091</lat>
+    <long>114.12691415053</long>
+    <name_sc>葵涌邨芷葵楼, 上角街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001978</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大窩口邨富華樓, 大窩口道</name_tc>
+    <name_en>Fu Wah House Tai Wo Hau Estate, Tai Wo Hau Road</name_en>
+    <lat>22.366136962091</lat>
+    <long>114.12517337053</long>
+    <name_sc>大窝口邨富华楼, 大窝口道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001979</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大窩口邨富安樓, 大窩口道</name_tc>
+    <name_en>Fu On House Tai Wo Hau Estate, Tai Wo Hau Road</name_en>
+    <lat>22.367524642091</lat>
+    <long>114.12455629053</long>
+    <name_sc>大窝口邨富安楼, 大窝口道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001987</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>荃富街, 德士古道</name_tc>
+    <name_en>Tsuen Fu Street, Texaco Road</name_en>
+    <lat>22.368122382091</lat>
+    <long>114.12224666053</long>
+    <name_sc>荃富街, 德士古道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>003253</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西消防街, 干諾道西</name_tc>
+    <name_en>Western Fire Services Street, Connaught Road West</name_en>
+    <lat>22.288829522091</lat>
+    <long>114.14586294053</long>
+    <name_sc>西消防街, 干诺道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001028</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港澳碼頭, 干諾道中</name_tc>
+    <name_en>Macau Ferry, Connaught Road Central</name_en>
+    <lat>22.287714882091</lat>
+    <long>114.15133682053</long>
+    <name_sc>港澳码头, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001029</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海港政府大樓, 統一碼頭道</name_tc>
+    <name_en>Harbour Building, Pier Road</name_en>
+    <lat>22.286703242091</lat>
+    <long>114.15535823053</long>
+    <name_sc>海港政府大楼, 统一码头道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001030</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>怡和大廈, 干諾道中</name_tc>
+    <name_en>Jardine House, Connaught Road Central</name_en>
+    <lat>22.282618792091</lat>
+    <long>114.15929917053</long>
+    <name_sc>怡和大厦, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001137</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>金鐘站, 金鐘道</name_tc>
+    <name_en>Admiralty Station, Queensway</name_en>
+    <lat>22.278348592091</lat>
+    <long>114.16493918053</long>
+    <name_sc>金钟站, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>002430</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>盧押道, 軒尼詩道</name_tc>
+    <name_en>Luard Road, Hennessy Road</name_en>
+    <lat>22.277681222091</lat>
+    <long>114.17099800053</long>
+    <name_sc>卢押道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>002432</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>菲林明道, 軒尼詩道</name_tc>
+    <name_en>Fleming Road, Hennessy Road</name_en>
+    <lat>22.277753192091</lat>
+    <long>114.17369502053</long>
+    <name_sc>菲林明道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>002435</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>杜老誌道, 軒尼詩道</name_tc>
+    <name_en>Tonnochy Road, Hennessy Road</name_en>
+    <lat>22.278720922091</lat>
+    <long>114.17909682053</long>
+    <name_sc>杜老志道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>002437</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>灣仔消防局, 軒尼詩道</name_tc>
+    <name_en>Wan Chai Fire Station, Hennessy Road</name_en>
+    <lat>22.279686862091</lat>
+    <long>114.18178779053</long>
+    <name_sc>湾仔消防局, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>002555</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>百德新街, 怡和街</name_tc>
+    <name_en>Paterson Street, Yee Wo Street</name_en>
+    <lat>22.279935442091</lat>
+    <long>114.18558549053</long>
+    <name_sc>百德新街, 怡和街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>002535</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖保祿醫院, 銅鑼灣道</name_tc>
+    <name_en>St. Paul's Hospital, Tung Lo Wan Road</name_en>
+    <lat>22.278919992091</lat>
+    <long>114.18806171053</long>
+    <name_sc>圣保禄医院, 铜锣湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>002536</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>銅鑼灣 (摩頓台)</name_tc>
+    <name_en>Causeway Bay (Moreton Terrace)</name_en>
+    <lat>22.278739572091</lat>
+    <long>114.18998843053</long>
+    <name_sc>铜锣湾 (摩顿台)</name_sc>
+  </Station>
+</Route>

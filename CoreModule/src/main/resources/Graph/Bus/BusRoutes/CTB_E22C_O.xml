@@ -1,0 +1,267 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_E22CO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002917</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>調景嶺站</name_tc>
+    <name_en>Tiu Keng Leng Station</name_en>
+    <lat>22.304894682091</lat>
+    <long>114.25161911053</long>
+    <name_sc>调景岭站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001778</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>唐明苑, 唐明街</name_tc>
+    <name_en>Tong Ming Court, Tong Ming Street</name_en>
+    <lat>22.310249752091</lat>
+    <long>114.25772815053</long>
+    <name_sc>唐明苑, 唐明街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001826</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>將軍澳廣場, 寶邑路</name_tc>
+    <name_en>Tseung Kwan O Plaza, Po Yap Road</name_en>
+    <lat>22.307988842091</lat>
+    <long>114.26243839053</long>
+    <name_sc>将军澳广场, 宝邑路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001752</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新寶城, 銀澳路</name_tc>
+    <name_en>La Cite Noble, Ngan O Road</name_en>
+    <lat>22.314385862091</lat>
+    <long>114.26662602053</long>
+    <name_sc>新宝城, 银澳路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001736</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>南豐廣場, 培成路</name_tc>
+    <name_en>Nan Fung Plaza, Pui Shing Road</name_en>
+    <lat>22.315095992091</lat>
+    <long>114.26411167053</long>
+    <name_sc>南丰广场, 培成路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001737</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>厚德邨, 寶寧路</name_tc>
+    <name_en>Hau Tak Estate, Po Ning Road</name_en>
+    <lat>22.319202182091</lat>
+    <long>114.26406339053</long>
+    <name_sc>厚德邨, 宝宁路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001753</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>景林邨, 寶琳北路</name_tc>
+    <name_en>King Lam Estate, Po Lam Road North</name_en>
+    <lat>22.322157142091</lat>
+    <long>114.26110043053</long>
+    <name_sc>景林邨, 宝琳北路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001785</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>欣景路</name_tc>
+    <name_en>Yan King Road</name_en>
+    <lat>22.323409582091</lat>
+    <long>114.25876793053</long>
+    <name_sc>欣景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001683</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>梁潔華小學, 寶豐路</name_tc>
+    <name_en>Leung Kit Wah Primary School, Po Fung Road</name_en>
+    <lat>22.323417872091</lat>
+    <long>114.25566861053</long>
+    <name_sc>梁洁华小学, 宝丰路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001760</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>茵怡花園, 寶康路</name_tc>
+    <name_en>Verbena Heights, Po Hong Road</name_en>
+    <lat>22.321848032091</lat>
+    <long>114.25538107053</long>
+    <name_sc>茵怡花园, 宝康路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001759</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>寶康公園, 寶康路</name_tc>
+    <name_en>Po Hong Park, Po Hong Road</name_en>
+    <lat>22.318971602091</lat>
+    <long>114.25648629053</long>
+    <name_sc>宝康公园, 宝康路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001695</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>鑽石山站, 龍翔道</name_tc>
+    <name_en>Diamond Hill Station, Lung Cheung Road</name_en>
+    <lat>22.339272392091</lat>
+    <long>114.20228739053</long>
+    <name_sc>钻石山站, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001690</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>沙田坳道, 龍翔道</name_tc>
+    <name_en>Shatin Pass Road, Lung Cheung Road</name_en>
+    <lat>22.341586742091</lat>
+    <long>114.19546107053</long>
+    <name_sc>沙田坳道, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001524</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>摩士公園游泳池, 龍翔道</name_tc>
+    <name_en>Morse Park Swimming Pool, Lung Cheung Road</name_en>
+    <lat>22.341541322091</lat>
+    <long>114.19151762053</long>
+    <name_sc>摩士公园游泳池, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001761</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天馬苑, 龍翔道</name_tc>
+    <name_en>Tin Ma Court, Lung Cheung Road</name_en>
+    <lat>22.342510512091</lat>
+    <long>114.18578915053</long>
+    <name_sc>天马苑, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001725</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>畢架山花園, 龍翔道</name_tc>
+    <name_en>Beacon Heights, Lung Cheung Road</name_en>
+    <lat>22.341581972091</lat>
+    <long>114.16679537053</long>
+    <name_sc>毕架山花园, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001853</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>青嶼幹線巴士轉乘站</name_tc>
+    <name_en>Lantau Link Bus-Bus Interchange</name_en>
+    <lat>22.338232802091</lat>
+    <long>114.04196854053</long>
+    <name_sc>青屿干线巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001844</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>國泰城, 觀景路</name_tc>
+    <name_en>Cathay Pacific City, Scenic Road</name_en>
+    <lat>22.297636222091</lat>
+    <long>113.93331853053</long>
+    <name_sc>国泰城, 观景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001872</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>駿運南路, 駿運路</name_tc>
+    <name_en>Chun Wan Road South, Chun Wan Road</name_en>
+    <lat>22.296307722091</lat>
+    <long>113.92828152053</long>
+    <name_sc>骏运南路, 骏运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001838</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場空運中心, 駿運路</name_tc>
+    <name_en>Airport Freight Forwarding Centre, Chun Wan Road</name_en>
+    <lat>22.295103112091</lat>
+    <long>113.92453797053</long>
+    <name_sc>机场空运中心, 骏运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001842</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>亞洲空運中心, 駿坪路</name_tc>
+    <name_en>Asia Airfreight Terminal, Chun Ping Road</name_en>
+    <lat>22.295849412091</lat>
+    <long>113.92082136053</long>
+    <name_sc>亚洲空运中心, 骏坪路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001852</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>DHL 中亞區樞紐中心, 南環路</name_tc>
+    <name_en>DHL's Central Asia Hub, South Perimeter Road</name_en>
+    <lat>22.295218092091</lat>
+    <long>113.91729784053</long>
+    <name_sc>DHL 中亚区枢纽中心, 南环路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001849</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>政府飛行服務隊, 南環路</name_tc>
+    <name_en>Government Flying Service, South Perimeter Road</name_en>
+    <lat>22.295433112091</lat>
+    <long>113.91058324053</long>
+    <name_sc>政府飞行服务队, 南环路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001850</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>飛機維修區</name_tc>
+    <name_en>Aircraft Maintenance Area</name_en>
+    <lat>22.304293352091</lat>
+    <long>113.89929240053</long>
+    <name_sc>飞机维修区</name_sc>
+  </Station>
+</Route>

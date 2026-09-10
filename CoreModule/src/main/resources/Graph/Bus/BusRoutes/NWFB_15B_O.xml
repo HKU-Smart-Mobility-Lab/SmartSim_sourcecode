@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_15BO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002557</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>灣仔 (會展新翼)</name_tc>
+    <name_en>Wan Chai (Convention Centre)</name_en>
+    <lat>22.284153862091</lat>
+    <long>114.17420828053</long>
+    <name_sc>湾仔 (会展新翼)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>003414</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>會議道, 博覽道東</name_tc>
+    <name_en>Convention Avenue, Expo Drive East</name_en>
+    <lat>22.282578752091</lat>
+    <long>114.17444217053</long>
+    <name_sc>会议道, 博览道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001335</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>銅鑼灣避風塘, 維園道</name_tc>
+    <name_en>Causeway Bay Typhoon Shelter, Victoria Park Road</name_en>
+    <lat>22.284074312091</lat>
+    <long>114.18628546053</long>
+    <name_sc>铜锣湾避风塘, 维园道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001374</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>永興街</name_tc>
+    <name_en>Wing Hing Street</name_en>
+    <lat>22.285345432091</lat>
+    <long>114.19236143053</long>
+    <name_sc>永兴街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001215</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港中央圖書館, 高士威道</name_tc>
+    <name_en>Hong Kong Central Library, Causeway Road</name_en>
+    <lat>22.280082042091</lat>
+    <long>114.18887826053</long>
+    <name_sc>香港中央图书馆, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002439</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>希慎廣場, 軒尼詩道</name_tc>
+    <name_en>Hysan Place, Hennessy Road</name_en>
+    <lat>22.279999772091</lat>
+    <long>114.18335916053</long>
+    <name_sc>希慎广场, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002440</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅拿道東, 軒尼詩道</name_tc>
+    <name_en>Canal Road East, Hennessy Road</name_en>
+    <lat>22.279528242091</lat>
+    <long>114.18192401053</long>
+    <name_sc>坚拿道东, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002404</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅拿道巴士專用線</name_tc>
+    <name_en>Canal Road bus only road</name_en>
+    <lat>22.278043882091</lat>
+    <long>114.18120688053</long>
+    <name_sc>坚拿道巴士专用线</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002558</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>跑馬地馬場, 摩理臣山道</name_tc>
+    <name_en>Happy Valley Racecourse, Morrison Hill Road</name_en>
+    <lat>22.275441072091</lat>
+    <long>114.18030536053</long>
+    <name_sc>跑马地马场, 摩理臣山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002494</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>肇輝臺, 司徒拔道</name_tc>
+    <name_en>Shiu Fai Terrace, Stubbs Road</name_en>
+    <lat>22.270625942091</lat>
+    <long>114.17857535053</long>
+    <name_sc>肇辉台, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002495</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>司徒拔道休憩處, 司徒拔道</name_tc>
+    <name_en>Stubbs Road Sitting-out Area, Stubbs Road</name_en>
+    <lat>22.268871652091</lat>
+    <long>114.17941913053</long>
+    <name_sc>司徒拔道休憩处, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002496</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東山臺, 司徒拔道</name_tc>
+    <name_en>Tung Shan Terrace, Stubbs Road</name_en>
+    <lat>22.268090162091</lat>
+    <long>114.18216103053</long>
+    <name_sc>东山台, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002497</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>港安醫院, 司徒拔道</name_tc>
+    <name_en>Hong Kong Adventist Hospital, Stubbs Road</name_en>
+    <lat>22.264490902091</lat>
+    <long>114.18437858053</long>
+    <name_sc>港安医院, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002498</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>松柏新邨, 司徒拔道</name_tc>
+    <name_en>Evergreen Villa, Stubbs Road</name_en>
+    <lat>22.266050922091</lat>
+    <long>114.18189884053</long>
+    <name_sc>松柏新邨, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002499</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>白普理小學, 司徒拔道</name_tc>
+    <name_en>Bradbury School, Stubbs Road</name_en>
+    <lat>22.266052912091</lat>
+    <long>114.17982223053</long>
+    <name_sc>白普理小学, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002500</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聶歌信山道, 司徒拔道</name_tc>
+    <name_en>Mount Nicholson Road, Stubbs Road</name_en>
+    <lat>22.268599772091</lat>
+    <long>114.17634956053</long>
+    <name_sc>聂歌信山道, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>002501</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>白璧, 司徒拔道</name_tc>
+    <name_en>White Jade, Stubbs Road</name_en>
+    <lat>22.269649162091</lat>
+    <long>114.17485878053</long>
+    <name_sc>白璧, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>003360</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>傲璇, 司徒拔道</name_tc>
+    <name_en>Opus Hong Kong, Stubbs Road</name_en>
+    <lat>22.268951302091</lat>
+    <long>114.17380857053</long>
+    <name_sc>傲璇, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001097</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>灣仔峽道, 山頂道</name_tc>
+    <name_en>Wan Chai Gap Road, Peak Road</name_en>
+    <lat>22.267945642091</lat>
+    <long>114.16981318053</long>
+    <name_sc>湾仔峡道, 山顶道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001103</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太古大廈, 山頂道</name_tc>
+    <name_en>Taikoo House, Peak Road</name_en>
+    <lat>22.269872582091</lat>
+    <long>114.16940181053</long>
+    <name_sc>太古大厦, 山顶道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>001105</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>僑福道, 山頂道</name_tc>
+    <name_en>Guildford Road, Peak Road</name_en>
+    <lat>22.268500322091</lat>
+    <long>114.16367058053</long>
+    <name_sc>侨福道, 山顶道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>001104</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>忌利文道, 山頂道</name_tc>
+    <name_en>Craigmin Road, Peak Road</name_en>
+    <lat>22.266550152091</lat>
+    <long>114.15989730053</long>
+    <name_sc>忌利文道, 山顶道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>001099</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山頂警署, 山頂道</name_tc>
+    <name_en>The Peak Police Station, Peak Road</name_en>
+    <lat>22.265872392091</lat>
+    <long>114.15387456053</long>
+    <name_sc>山顶警署, 山顶道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>001098</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>加列山道, 山頂道</name_tc>
+    <name_en>Mount Kellett Road, Peak Road</name_en>
+    <lat>22.267210782091</lat>
+    <long>114.15118856053</long>
+    <name_sc>加列山道, 山顶道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>001096</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山頂</name_tc>
+    <name_en>The Peak</name_en>
+    <lat>22.270374722091</lat>
+    <long>114.14960381053</long>
+    <name_sc>山顶</name_sc>
+  </Station>
+</Route>

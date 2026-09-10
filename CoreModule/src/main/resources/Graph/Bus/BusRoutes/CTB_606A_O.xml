@@ -1,0 +1,344 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_606AO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001651</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>彩雲 (豐盛街)</name_tc>
+    <name_en>Choi Wan (Fung Shing Street)</name_en>
+    <lat>22.333441022091</lat>
+    <long>114.21648658053</long>
+    <name_sc>彩云 (丰盛街)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001776</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>彩雲邨, 清水灣道</name_tc>
+    <name_en>Choi Wan Estate, Clear Water Bay Road</name_en>
+    <lat>22.333499332091</lat>
+    <long>114.21476078053</long>
+    <name_sc>彩云邨, 清水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001654</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>坪石邨</name_tc>
+    <name_en>Ping Shek Estate</name_en>
+    <lat>22.334128192091</lat>
+    <long>114.21002009053</long>
+    <name_sc>坪石邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001768</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>坪石邨翠石樓, 彩虹交匯處</name_tc>
+    <name_en>Tsui Shek House Ping Shek Estate, Choi Hung Interchange</name_en>
+    <lat>22.333270812091</lat>
+    <long>114.20773008053</long>
+    <name_sc>坪石邨翠石楼, 彩虹交汇处</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001504</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>啟業邨, 觀塘道</name_tc>
+    <name_en>Kai Yip Estate, Kwun Tong Road</name_en>
+    <lat>22.330616082091</lat>
+    <long>114.21034329053</long>
+    <name_sc>启业邨, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003605</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>彩興路</name_tc>
+    <name_en>Choi Hing Road</name_en>
+    <lat>22.331222212091</lat>
+    <long>114.21236533053</long>
+    <name_sc>彩兴路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003292</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>彩盈邨盈安樓, 彩霞道</name_tc>
+    <name_en>Ying On House Choi Ying Estate, Choi Ha Road</name_en>
+    <lat>22.329093702091</lat>
+    <long>114.21514140053</long>
+    <name_sc>彩盈邨盈安楼, 彩霞道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003293</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>彩盈邨盈順樓, 彩霞道</name_tc>
+    <name_en>Ying Shun House Choi Ying Estate, Choi Ha Road</name_en>
+    <lat>22.326756312091</lat>
+    <long>114.21531237053</long>
+    <name_sc>彩盈邨盈顺楼, 彩霞道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003354</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>彩頤居, 彩霞道</name_tc>
+    <name_en>Cheerful Court, Choi Ha Road</name_en>
+    <lat>22.325801572091</lat>
+    <long>114.21672494053</long>
+    <name_sc>彩颐居, 彩霞道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002584</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>牛頭角</name_tc>
+    <name_en>Ngau Tau Kok</name_en>
+    <lat>22.323140442091</lat>
+    <long>114.21678296053</long>
+    <name_sc>牛头角</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001669</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>牛頭角上邨, 牛頭角道</name_tc>
+    <name_en>Upper Ngau Tau Kok Estate, Ngau Tau Kok Road</name_en>
+    <lat>22.320624872091</lat>
+    <long>114.21569085053</long>
+    <name_sc>牛头角上邨, 牛头角道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001656</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>花園大廈喜鵲樓, 牛頭角道</name_tc>
+    <name_en>Hay Cheuk Lau Garden Estate, Ngau Tau Kok Road</name_en>
+    <lat>22.317085042091</lat>
+    <long>114.21761447053</long>
+    <name_sc>花园大厦喜鹊楼, 牛头角道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001508</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>牛頭角站, 觀塘道</name_tc>
+    <name_en>Ngau Tau Kok Station, Kwun Tong Road</name_en>
+    <lat>22.315130552091</lat>
+    <long>114.21954638053</long>
+    <name_sc>牛头角站, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001509</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>觀塘市中心, 觀塘道</name_tc>
+    <name_en>Kwun Tong Town Centre, Kwun Tong Road</name_en>
+    <lat>22.313441392091</lat>
+    <long>114.22397362053</long>
+    <name_sc>观塘市中心, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001510</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>觀塘站</name_tc>
+    <name_en>Kwun Tong Station</name_en>
+    <lat>22.311531522091</lat>
+    <long>114.22790524053</long>
+    <name_sc>观塘站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001518</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>觀塘游泳池, 鯉魚門道</name_tc>
+    <name_en>Kwun Tong Swimming Pool, Lei Yue Mun Road</name_en>
+    <lat>22.310380582091</lat>
+    <long>114.22952246053</long>
+    <name_sc>观塘游泳池, 鲤鱼门道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001519</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>藍田站</name_tc>
+    <name_en>Lam Tin Station</name_en>
+    <lat>22.307091882091</lat>
+    <long>114.23347123053</long>
+    <name_sc>蓝田站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001463</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東區海底隧道收費廣場</name_tc>
+    <name_en>Eastern Harbour Crossing Toll Plaza</name_en>
+    <lat>22.300498232091</lat>
+    <long>114.23351297053</long>
+    <name_sc>东区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001265</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>健康村, 英皇道</name_tc>
+    <name_en>Healthy Village, King's Road</name_en>
+    <lat>22.292089592091</lat>
+    <long>114.20652344053</long>
+    <name_sc>健康村, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001266</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>模範邨, 英皇道</name_tc>
+    <name_en>Model Housing Estate, King's Road</name_en>
+    <lat>22.291271952091</lat>
+    <long>114.20871956053</long>
+    <name_sc>模范邨, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>003338</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>民新街, 英皇道</name_tc>
+    <name_en>Mansion Street, King's Road</name_en>
+    <lat>22.290055362091</lat>
+    <long>114.20945578053</long>
+    <name_sc>民新街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001268</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新威園, 英皇道</name_tc>
+    <name_en>Sunway Gardens, King's Road</name_en>
+    <lat>22.285544382091</lat>
+    <long>114.21133814053</long>
+    <name_sc>新威园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001393</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>船塢里, 英皇道</name_tc>
+    <name_en>Shipyard Lane, King's Road</name_en>
+    <lat>22.284773752091</lat>
+    <long>114.21420833053</long>
+    <name_sc>船坞里, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001270</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太古城中心, 英皇道</name_tc>
+    <name_en>Cityplaza, King's Road</name_en>
+    <lat>22.285287892091</lat>
+    <long>114.21758355053</long>
+    <name_sc>太古城中心, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001313</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太康樓, 太康街</name_tc>
+    <name_en>Tai Hong House, Tai Hong Street</name_en>
+    <lat>22.283340892091</lat>
+    <long>114.22177946053</long>
+    <name_sc>太康楼, 太康街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001315</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港島民生書院, 太安街</name_tc>
+    <name_en>Munsang College (Hong Kong Island), Tai On Street</name_en>
+    <lat>22.283046192091</lat>
+    <long>114.22329985053</long>
+    <name_sc>港岛民生书院, 太安街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001376</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東欣苑, 耀興道</name_tc>
+    <name_en>Tung Yan Court, Yiu Hing Road</name_en>
+    <lat>22.280708762091</lat>
+    <long>114.22082397053</long>
+    <name_sc>东欣苑, 耀兴道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>001350</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東熹苑, 耀興道</name_tc>
+    <name_en>Tung Hei Court, Yiu Hing Road</name_en>
+    <lat>22.280367472091</lat>
+    <long>114.21968477053</long>
+    <name_sc>东熹苑, 耀兴道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>001351</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東熹苑逸熹閣, 耀興道</name_tc>
+    <name_en>Yat Hei House Tung Hei Court, Yiu Hing Road</name_en>
+    <lat>22.279405242091</lat>
+    <long>114.21832255053</long>
+    <name_sc>东熹苑逸熹阁, 耀兴道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>001352</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>耀東邨耀華樓, 耀興道</name_tc>
+    <name_en>Yiu Wah House Yiu Tung Estate, Yiu Hing Road</name_en>
+    <lat>22.279321902091</lat>
+    <long>114.22110893053</long>
+    <name_sc>耀东邨耀华楼, 耀兴道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>002676</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>耀東邨</name_tc>
+    <name_en>Yiu Tung Estate</name_en>
+    <lat>22.277949642091</lat>
+    <long>114.22288024053</long>
+    <name_sc>耀东邨</name_sc>
+  </Station>
+</Route>

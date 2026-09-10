@@ -1,0 +1,443 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_793I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002836</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蘇屋邨</name_tc>
+    <name_en>So Uk Estate</name_en>
+    <lat>22.340784972091</lat>
+    <long>114.15881631053</long>
+    <name_sc>苏屋邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002845</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蘇屋邨杜鵑樓, 保安道</name_tc>
+    <name_en>Azalea House So Uk Estate, Po On Road</name_en>
+    <lat>22.339571922091</lat>
+    <long>114.15663301053</long>
+    <name_sc>苏屋邨杜鹃楼, 保安道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002842</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長發街, 青山道</name_tc>
+    <name_en>Cheung Fat Street, Castle Peak Road</name_en>
+    <lat>22.338304542091</lat>
+    <long>114.15655635053</long>
+    <name_sc>长发街, 青山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>003232</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>永隆街, 青山道</name_tc>
+    <name_en>Wing Lung Street, Castle Peak Road</name_en>
+    <lat>22.337672732091</lat>
+    <long>114.15737477053</long>
+    <name_sc>永隆街, 青山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002887</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東京街, 青山道</name_tc>
+    <name_en>Tonkin Street, Castle Peak Road</name_en>
+    <lat>22.336158072091</lat>
+    <long>114.15931964053</long>
+    <name_sc>东京街, 青山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001405</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>營盤街, 青山道</name_tc>
+    <name_en>Camp Street, Castle Peak Road</name_en>
+    <lat>22.335460892091</lat>
+    <long>114.16022133053</long>
+    <name_sc>营盘街, 青山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002872</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寶血醫院, 青山道</name_tc>
+    <name_en>Precious Blood Hospital, Castle Peak Road</name_en>
+    <lat>22.334155302091</lat>
+    <long>114.16191366053</long>
+    <name_sc>宝血医院, 青山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002873</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>石硤尾街, 大埔道</name_tc>
+    <name_en>Shek Kip Mei Street, Tai Po Road</name_en>
+    <lat>22.330996832091</lat>
+    <long>114.16547736053</long>
+    <name_sc>石硖尾街, 大埔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002874</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西洋菜里, 大埔道</name_tc>
+    <name_en>Sai Yeung Choi Lane, Tai Po Road</name_en>
+    <lat>22.328753722091</lat>
+    <long>114.16679815053</long>
+    <name_sc>西洋菜里, 大埔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001556</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太子站, 彌敦道</name_tc>
+    <name_en>Prince Edward Station, Nathan Road</name_en>
+    <lat>22.325863322091</lat>
+    <long>114.16808965053</long>
+    <name_sc>太子站, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001557</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聯合廣場, 彌敦道</name_tc>
+    <name_en>Allied Plaza, Nathan Road</name_en>
+    <lat>22.323454062091</lat>
+    <long>114.16858963053</long>
+    <name_sc>联合广场, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002716</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>花園街街市, 旺角道</name_tc>
+    <name_en>Fa Yuen Street Market, Mong Kok Road</name_en>
+    <lat>22.321174472091</lat>
+    <long>114.17052777053</long>
+    <name_sc>花园街街市, 旺角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002717</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>嘉道理道, 亞皆老街</name_tc>
+    <name_en>Kadoorie Avenue, Argyle Street</name_en>
+    <lat>22.320311822091</lat>
+    <long>114.17432683053</long>
+    <name_sc>嘉道理道, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002718</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中華電力公司, 亞皆老街</name_tc>
+    <name_en>CLP Power, Argyle Street</name_en>
+    <lat>22.320606122091</lat>
+    <long>114.17577330053</long>
+    <name_sc>中华电力公司, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002875</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>九龍醫院主座及西翼大樓, 亞皆老街</name_tc>
+    <name_en>Kowloon Hospital Main Building and West Wing, Argyle Street</name_en>
+    <lat>22.322781462091</lat>
+    <long>114.18052037053</long>
+    <name_sc>九龙医院主座及西翼大楼, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>003061</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>醫院管理局大樓, 亞皆老街</name_tc>
+    <name_en>Hospital Authority Building, Argyle Street</name_en>
+    <lat>22.323751152091</lat>
+    <long>114.18276475053</long>
+    <name_sc>医院管理局大楼, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>003062</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港眼科醫院, 亞皆老街</name_tc>
+    <name_en>Hong Kong Eye Hospital, Argyle Street</name_en>
+    <lat>22.324667182091</lat>
+    <long>114.18481022053</long>
+    <name_sc>香港眼科医院, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>003406</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>播道醫院, 亞皆老街</name_tc>
+    <name_en>Evangel Hospital, Argyle Street</name_en>
+    <lat>22.325850932091</lat>
+    <long>114.18698313053</long>
+    <name_sc>播道医院, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001572</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富豪東方酒店, 太子道東</name_tc>
+    <name_en>Regal Oriental Hotel, Prince Edward Road East</name_en>
+    <lat>22.328494832091</lat>
+    <long>114.19184067053</long>
+    <name_sc>富豪东方酒店, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001573</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>譽港灣, 太子道東</name_tc>
+    <name_en>The Latitude, Prince Edward Road East</name_en>
+    <lat>22.332716012091</lat>
+    <long>114.19630742053</long>
+    <name_sc>誉港湾, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>002976</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>景泰街, 太子道東</name_tc>
+    <name_en>King Tai Street, Prince Edward Road East</name_en>
+    <lat>22.334041842091</lat>
+    <long>114.19883754053</long>
+    <name_sc>景泰街, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>001503</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>坪石邨, 太子道東</name_tc>
+    <name_en>Ping Shek Estate, Prince Edward Road East</name_en>
+    <lat>22.333081342091</lat>
+    <long>114.20723458053</long>
+    <name_sc>坪石邨, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>001773</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>臨華街, 宏照道</name_tc>
+    <name_en>Lam Wah Street, Wang Chiu Road</name_en>
+    <lat>22.323544232091</lat>
+    <long>114.20888965053</long>
+    <name_sc>临华街, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>001655</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>常悅道</name_tc>
+    <name_en>Sheung Yuet Road</name_en>
+    <lat>22.321528602091</lat>
+    <long>114.20793837053</long>
+    <name_sc>常悅道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>003595</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳隧道巴士轉乘站</name_tc>
+    <name_en>Tseung Kwan O Tunnel Bus-Bus Interchange</name_en>
+    <lat>22.315689052091</lat>
+    <long>114.24021817053</long>
+    <name_sc>将军澳隧道巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>26</seq>
+    <stop>002917</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>調景嶺站</name_tc>
+    <name_en>Tiu Keng Leng Station</name_en>
+    <lat>22.304894682091</lat>
+    <long>114.25161911053</long>
+    <name_sc>调景岭站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>27</seq>
+    <stop>001821</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>健明邨, 景嶺路</name_tc>
+    <name_en>Kin Ming Estate, King Ling Road</name_en>
+    <lat>22.306625192091</lat>
+    <long>114.25182331053</long>
+    <name_sc>健明邨, 景岭路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>28</seq>
+    <stop>001778</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>唐明苑, 唐明街</name_tc>
+    <name_en>Tong Ming Court, Tong Ming Street</name_en>
+    <lat>22.310249752091</lat>
+    <long>114.25772815053</long>
+    <name_sc>唐明苑, 唐明街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>29</seq>
+    <stop>002906</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>唐明街公園, 唐明街</name_tc>
+    <name_en>Tong Ming Street Park, Tong Ming Street</name_en>
+    <lat>22.310702812091</lat>
+    <long>114.25902390053</long>
+    <name_sc>唐明街公园, 唐明街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>30</seq>
+    <stop>002933</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>佛教志蓮小學, 唐俊街</name_tc>
+    <name_en>Chi Lin Buddhist Primary School, Tong Chun Street</name_en>
+    <lat>22.309853582091</lat>
+    <long>114.26052688053</long>
+    <name_sc>佛教志莲小学, 唐俊街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>31</seq>
+    <stop>003477</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寶盈花園, 唐俊街</name_tc>
+    <name_en>Bauhinia Garden, Tong Chun Street</name_en>
+    <lat>22.306173672091</lat>
+    <long>114.26157118053</long>
+    <name_sc>宝盈花园, 唐俊街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>32</seq>
+    <stop>003473</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>播道書院, 至善街</name_tc>
+    <name_en>Evangel College, Chi Shin Street</name_en>
+    <lat>22.304918592091</lat>
+    <long>114.26303172053</long>
+    <name_sc>播道书院, 至善街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>33</seq>
+    <stop>003160</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蓬萊路, 環保大道</name_tc>
+    <name_en>Pung Loi Road, Wan Po Road</name_en>
+    <lat>22.308323742091</lat>
+    <long>114.26794468053</long>
+    <name_sc>蓬莱路, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>34</seq>
+    <stop>003642</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>消防及救護學院, 百勝角路</name_tc>
+    <name_en>Fire and Ambulance Services Academy, Pak Shing Kok Road</name_en>
+    <lat>22.305577922091</lat>
+    <long>114.27468266053</long>
+    <name_sc>消防及救护学院, 百胜角路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>35</seq>
+    <stop>003225</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>百勝角, 環保大道</name_tc>
+    <name_en>Pak Shing Kok, Wan Po Road</name_en>
+    <lat>22.301638722091</lat>
+    <long>114.27241311053</long>
+    <name_sc>百胜角, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>36</seq>
+    <stop>002919</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>峻瀅, 環保大道</name_tc>
+    <name_en>The Beaumount, Wan Po Road</name_en>
+    <lat>22.297406192091</lat>
+    <long>114.27252052053</long>
+    <name_sc>峻滢, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>37</seq>
+    <stop>002920</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>MEGA Plus 數據中心, 環保大道</name_tc>
+    <name_en>MEGA Plus Data Centre, Wan Po Road</name_en>
+    <lat>22.294319422091</lat>
+    <long>114.27362115053</long>
+    <name_sc>MEGA Plus 数据中心, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>38</seq>
+    <stop>002921</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大赤沙消防局, 駿日街</name_tc>
+    <name_en>Tai Chik Sha Fire Station, Chun Yat Street</name_en>
+    <lat>22.289449782091</lat>
+    <long>114.27314272053</long>
+    <name_sc>大赤沙消防局, 骏日街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>39</seq>
+    <stop>002922</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>駿日街</name_tc>
+    <name_en>Chun Yat Street</name_en>
+    <lat>22.286971392091</lat>
+    <long>114.27149158053</long>
+    <name_sc>骏日街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>40</seq>
+    <stop>002923</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳工業邨</name_tc>
+    <name_en>Tseung Kwan O Industrial Estate</name_en>
+    <lat>22.283136342091</lat>
+    <long>114.27035346053</long>
+    <name_sc>将军澳工业邨</name_sc>
+  </Station>
+</Route>

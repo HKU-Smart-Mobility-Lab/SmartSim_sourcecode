@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_3">
+  <Station>
+    <seq>1</seq>
+    <stopId>127</stopId>
+    <stopName_c>紅磡 (紅鸞道)</stopName_c>
+    <stopName_s>红磡 (红鸾道)</stopName_s>
+    <stopName_e>Hung Hom (Hung Luen Road)</stopName_e>
+    <stopLocation_c>紅磡灣紅鸞道</stopLocation_c>
+    <stopLocation_s>红磡湾红鸾道</stopLocation_s>
+    <stopLocation_e>Hung Hom Bay Hung Luen Road</stopLocation_e>
+    <lat>22.30141600</lat>
+    <lng>114.18809200</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>128</stopId>
+    <stopName_c>尖東港鐵站</stopName_c>
+    <stopName_s>尖东港铁站</stopName_s>
+    <stopName_e>East Tsim Sha Tsui MTR Station</stopName_e>
+    <stopLocation_c>梳士巴利道</stopLocation_c>
+    <stopLocation_s>梳士巴利道</stopLocation_s>
+    <stopLocation_e>Salisbury Road</stopLocation_e>
+    <lat>22.29479800</lat>
+    <lng>114.17438000</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>129</stopId>
+    <stopName_c>九龍公園</stopName_c>
+    <stopName_s>九龙公园</stopName_s>
+    <stopName_e>Kowloon Park</stopName_e>
+    <stopLocation_c>彌敦道</stopLocation_c>
+    <stopLocation_s>弥敦道</stopLocation_s>
+    <stopLocation_e>Nathan Road</stopLocation_e>
+    <lat>22.29872100</lat>
+    <lng>114.17192800</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>183</stopId>
+    <stopName_c>奶路臣街</stopName_c>
+    <stopName_s>奶路臣街</stopName_s>
+    <stopName_e>Nelson Street</stopName_e>
+    <stopLocation_c>彌敦道</stopLocation_c>
+    <stopLocation_s>弥敦道</stopLocation_s>
+    <stopLocation_e>Nathan Road</stopLocation_e>
+    <lat>22.31801800</lat>
+    <lng>114.16951500</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>131</stopId>
+    <stopName_c>太子港鐵站</stopName_c>
+    <stopName_s>太子港铁站</stopName_s>
+    <stopName_e>Prince Edward MTR Station</stopName_e>
+    <stopLocation_c>彌敦道</stopLocation_c>
+    <stopLocation_s>弥敦道</stopLocation_s>
+    <stopLocation_e>Nathan Road</stopLocation_e>
+    <lat>22.32581600</lat>
+    <lng>114.16787600</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>132</stopId>
+    <stopName_c>欽州街</stopName_c>
+    <stopName_s>钦州街</stopName_s>
+    <stopName_e>Yen Chow Street</stopName_e>
+    <stopLocation_c>長沙灣道</stopLocation_c>
+    <stopLocation_s>长沙湾道</stopLocation_s>
+    <stopLocation_e>Cheung Sha Wan Road</stopLocation_e>
+    <lat>22.33129900</lat>
+    <lng>114.16136900</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>184</stopId>
+    <stopName_c>怡閣苑</stopName_c>
+    <stopName_s>怡阁苑</stopName_s>
+    <stopName_e>Yee Kok Court</stopName_e>
+    <stopLocation_c>長沙灣道</stopLocation_c>
+    <stopLocation_s>长沙湾道</stopLocation_s>
+    <stopLocation_e>Cheung Sha Wan Road</stopLocation_e>
+    <lat>22.33389400</lat>
+    <lng>114.15804300</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>317</stopId>
+    <stopName_c>東涌達東路巴士總站</stopName_c>
+    <stopName_s>东涌达东路巴士总站</stopName_s>
+    <stopName_e>Tung Chung Tat Tung Road Bus Terminus</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.29058000</lat>
+    <lng>113.93935200</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>28</stopId>
+    <stopName_c>塘福村</stopName_c>
+    <stopName_s>塘福村</stopName_s>
+    <stopName_e>Tong Fuk Village</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22756500</lat>
+    <lng>113.93270600</lng>
+  </Station>
+  <Station>
+    <seq>10</seq>
+    <stopId>62</stopId>
+    <stopName_c>昂坪</stopName_c>
+    <stopName_s>昂坪</stopName_s>
+    <stopName_e>Ngong Ping</stopName_e>
+    <stopLocation_c>寶昂路</stopLocation_c>
+    <stopLocation_s>宝昂路</stopLocation_s>
+    <stopLocation_e>Po Ngong Road</stopLocation_e>
+    <lat>22.25561200</lat>
+    <lng>113.90286200</lng>
+  </Station>
+</Route>

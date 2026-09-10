@@ -1,0 +1,256 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_904I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002847</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>荔枝角</name_tc>
+    <name_en>Lai Chi Kok</name_en>
+    <lat>22.341509492091</lat>
+    <long>114.13715589053</long>
+    <name_sc>荔枝角</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>003270</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>荔灣道, 美荔道</name_tc>
+    <name_en>Lai Wan Road, Mei Lai Road</name_en>
+    <lat>22.339770672091</lat>
+    <long>114.13993243053</long>
+    <name_sc>荔湾道, 美荔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002848</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蘭秀道, 美荔道</name_tc>
+    <name_en>Nassau Street, Mei Lai Road</name_en>
+    <lat>22.338454852091</lat>
+    <long>114.14070431053</long>
+    <name_sc>兰秀道, 美荔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002816</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大南西街, 荔枝角道</name_tc>
+    <name_en>Tai Nan West Street, Lai Chi Kok Road</name_en>
+    <lat>22.336056872091</lat>
+    <long>114.14937653053</long>
+    <name_sc>大南西街, 荔枝角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001437</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>昌華街, 長沙灣道</name_tc>
+    <name_en>Cheung Wah Street, Cheung Sha Wan Road</name_en>
+    <lat>22.338601292091</lat>
+    <long>114.15198567053</long>
+    <name_sc>昌华街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001440</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長沙灣站, 長沙灣道</name_tc>
+    <name_en>Cheung Sha Wan Station, Cheung Sha Wan Road</name_en>
+    <lat>22.336700112091</lat>
+    <long>114.15486415053</long>
+    <name_sc>长沙湾站, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001441</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東京街, 長沙灣道</name_tc>
+    <name_en>Tonkin Street, Cheung Sha Wan Road</name_en>
+    <lat>22.335144032091</lat>
+    <long>114.15680913053</long>
+    <name_sc>东京街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001443</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>欽州街, 長沙灣道</name_tc>
+    <name_en>Yen Chow Street, Cheung Sha Wan Road</name_en>
+    <lat>22.332255142091</lat>
+    <long>114.16045790053</long>
+    <name_sc>钦州街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001444</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北河街, 長沙灣道</name_tc>
+    <name_en>Pei Ho Street, Cheung Sha Wan Road</name_en>
+    <lat>22.330910012091</lat>
+    <long>114.16219576053</long>
+    <name_sc>北河街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001447</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>楓樹街, 長沙灣道</name_tc>
+    <name_en>Maple Street, Cheung Sha Wan Road</name_en>
+    <lat>22.328333182091</lat>
+    <long>114.16552917053</long>
+    <name_sc>枫树街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001556</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太子站, 彌敦道</name_tc>
+    <name_en>Prince Edward Station, Nathan Road</name_en>
+    <lat>22.325863322091</lat>
+    <long>114.16808965053</long>
+    <name_sc>太子站, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001557</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聯合廣場, 彌敦道</name_tc>
+    <name_en>Allied Plaza, Nathan Road</name_en>
+    <lat>22.323454062091</lat>
+    <long>114.16858963053</long>
+    <name_sc>联合广场, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002849</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西洋菜南街</name_tc>
+    <name_en>Sai Yeung Choi Street South</name_en>
+    <lat>22.320571512091</lat>
+    <long>114.16975671053</long>
+    <name_sc>西洋菜南街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001396</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>旺角街市, 亞皆老街</name_tc>
+    <name_en>Mong Kok Market, Argyle Street</name_en>
+    <lat>22.318800102091</lat>
+    <long>114.16693654053</long>
+    <name_sc>旺角街市, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001423</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>銘基書院, 櫻桃街</name_tc>
+    <name_en>Ming Kei College, Cherry Street</name_en>
+    <lat>22.318582002091</lat>
+    <long>114.16438793053</long>
+    <name_sc>铭基书院, 樱桃街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002878</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>帝柏海灣, 櫻桃街</name_tc>
+    <name_en>Central Park, Cherry Street</name_en>
+    <lat>22.317851152091</lat>
+    <long>114.16189949053</long>
+    <name_sc>帝柏海湾, 樱桃街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001070</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山道, 德輔道西</name_tc>
+    <name_en>Hill Road, Des Voeux Road West</name_en>
+    <lat>22.286627542091</lat>
+    <long>114.13607459053</long>
+    <name_sc>山道, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001082</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅尼地城游泳池, 堅彌地城海旁</name_tc>
+    <name_en>Kennedy Town Swimming Pool, Kennedy Town Praya</name_en>
+    <lat>22.285484642091</lat>
+    <long>114.13174773053</long>
+    <name_sc>坚尼地城游泳池, 坚弥地城海旁</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001083</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山市街, 堅彌地城海旁</name_tc>
+    <name_en>Sands Street, Kennedy Town Praya</name_en>
+    <lat>22.284330652091</lat>
+    <long>114.13037010053</long>
+    <name_sc>山市街, 坚弥地城海旁</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>001004</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北街, 卑路乍街</name_tc>
+    <name_en>North Street, Belcher's Street</name_en>
+    <lat>22.282646942091</lat>
+    <long>114.12866820053</long>
+    <name_sc>北街, 卑路乍街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>002590</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>加多近街</name_tc>
+    <name_en>Cadogan Street</name_en>
+    <lat>22.282790252091</lat>
+    <long>114.12590822053</long>
+    <name_sc>加多近街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>001177</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>卑路乍灣</name_tc>
+    <name_en>Belcher Bay</name_en>
+    <lat>22.284611882091</lat>
+    <long>114.12845352053</long>
+    <name_sc>卑路乍湾</name_sc>
+  </Station>
+</Route>

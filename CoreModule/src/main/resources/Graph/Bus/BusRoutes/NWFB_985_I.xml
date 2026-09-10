@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_985I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001138</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>金鐘站</name_tc>
+    <name_en>Admiralty Station</name_en>
+    <lat>22.278641252091</lat>
+    <long>114.16563501053</long>
+    <name_sc>金钟站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001054</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>置地廣場, 德輔道中</name_tc>
+    <name_en>The Landmark, Des Voeux Road Central</name_en>
+    <lat>22.281316152091</lat>
+    <long>114.15825054053</long>
+    <name_sc>置地广场, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001184</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環街市, 德輔道中</name_tc>
+    <name_en>Central Market, Des Voeux Road Central</name_en>
+    <lat>22.284417902091</lat>
+    <long>114.15575187053</long>
+    <name_sc>中环街市, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001175</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>急庇利街, 德輔道中</name_tc>
+    <name_en>Cleverly Street, Des Voeux Road Central</name_en>
+    <lat>22.286597682091</lat>
+    <long>114.15157623053</long>
+    <name_sc>急庇利街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001628</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.305020162091</lat>
+    <long>114.15920401053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001926</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新翠邨, 紅梅谷路</name_tc>
+    <name_en>Sun Chui Estate, Hung Mui Kuk Road</name_en>
+    <lat>22.370602292091</lat>
+    <long>114.17966726053</long>
+    <name_sc>新翠邨, 红梅谷路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>003551</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>隆亨邨, 田心街</name_tc>
+    <name_en>Lung Hang Estate, Tin Sam Street</name_en>
+    <lat>22.368459912091</lat>
+    <long>114.17807776053</long>
+    <name_sc>隆亨邨, 田心街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>003552</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>下徑口村, 顯徑街</name_tc>
+    <name_en>Ha Keng Hau Village, Hin Keng Street</name_en>
+    <lat>22.365397912091</lat>
+    <long>114.17530424053</long>
+    <name_sc>下径口村, 显径街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>003553</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>顯田村, 顯徑街</name_tc>
+    <name_en>Hin Tin Village, Hin Keng Street</name_en>
+    <lat>22.362876362091</lat>
+    <long>114.17245847053</long>
+    <name_sc>显田村, 显径街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>003554</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>顯田遊樂場, 車公廟路</name_tc>
+    <name_en>Hin Tin Playground, Che Kung Miu Road</name_en>
+    <lat>22.365597312091</lat>
+    <long>114.17302211053</long>
+    <name_sc>显田游乐场, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>003555</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>名城, 車公廟路</name_tc>
+    <name_en>Festival City, Che Kung Miu Road</name_en>
+    <lat>22.368819942091</lat>
+    <long>114.17502124053</long>
+    <name_sc>名城, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>003556</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海福花園, 美田路</name_tc>
+    <name_en>Holford Garden, Mei Tin Road</name_en>
+    <lat>22.373435542091</lat>
+    <long>114.17697175053</long>
+    <name_sc>海福花园, 美田路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>003106</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美松苑, 美田路</name_tc>
+    <name_en>Mei Chung Court, Mei Tin Road</name_en>
+    <lat>22.380121002091</lat>
+    <long>114.17379753053</long>
+    <name_sc>美松苑, 美田路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>003096</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美林邨美槐樓, 美田路</name_tc>
+    <name_en>Mei Wai House Mei Lam Estate, Mei Tin Road</name_en>
+    <lat>22.380036352091</lat>
+    <long>114.17605796053</long>
+    <name_sc>美林邨美槐楼, 美田路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>003097</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美城苑, 美田路</name_tc>
+    <name_en>May Shing Court, Mei Tin Road</name_en>
+    <lat>22.379248982091</lat>
+    <long>114.17373280053</long>
+    <name_sc>美城苑, 美田路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>003095</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美林邨</name_tc>
+    <name_en>Mei Lam Estate</name_en>
+    <lat>22.377694322091</lat>
+    <long>114.17495297053</long>
+    <name_sc>美林邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>003557</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美田邨美全樓, 香粉寮街</name_tc>
+    <name_en>Mei Chuen House Mei Tin Estate, Heung Fan Liu Street</name_en>
+    <lat>22.377265582091</lat>
+    <long>114.17287806053</long>
+    <name_sc>美田邨美全楼, 香粉寮街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>003558</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美田邨</name_tc>
+    <name_en>Mei Tin Estate</name_en>
+    <lat>22.376105352091</lat>
+    <long>114.17057998053</long>
+    <name_sc>美田邨</name_sc>
+  </Station>
+</Route>

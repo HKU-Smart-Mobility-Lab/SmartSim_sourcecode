@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_18PO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001177</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>卑路乍灣</name_tc>
+    <name_en>Belcher Bay</name_en>
+    <lat>22.284611882091</lat>
+    <long>114.12845352053</long>
+    <name_sc>卑路乍湾</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002764</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>荷蘭街</name_tc>
+    <name_en>Holland Street</name_en>
+    <lat>22.284460442091</lat>
+    <long>114.13077129053</long>
+    <name_sc>荷兰街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001081</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西祥街, 堅彌地城海旁</name_tc>
+    <name_en>Sai Cheung Street, Kennedy Town Praya</name_en>
+    <lat>22.284984992091</lat>
+    <long>114.13095631053</long>
+    <name_sc>西祥街, 坚弥地城海旁</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001079</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>歌連臣街, 堅彌地城海旁</name_tc>
+    <name_en>Collinson Street, Kennedy Town Praya</name_en>
+    <lat>22.286364162091</lat>
+    <long>114.13202184053</long>
+    <name_sc>歌连臣街, 坚弥地城海旁</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001059</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅尼地城游泳池休憩處, 德輔道西</name_tc>
+    <name_en>Kennedy Town Swimming Pool Sitting-out Area, Des Voeux Road West</name_en>
+    <lat>22.287202282091</lat>
+    <long>114.13257171053</long>
+    <name_sc>坚尼地城游泳池休憩处, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001060</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山道, 德輔道西</name_tc>
+    <name_en>Hill Road, Des Voeux Road West</name_en>
+    <lat>22.287192342091</lat>
+    <long>114.13433789053</long>
+    <name_sc>山道, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001061</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>嘉安街, 德輔道西</name_tc>
+    <name_en>Ka On Street, Des Voeux Road West</name_en>
+    <lat>22.287117792091</lat>
+    <long>114.13734316053</long>
+    <name_sc>嘉安街, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001062</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西區警署, 德輔道西</name_tc>
+    <name_en>Western Police Station, Des Voeux Road West</name_en>
+    <lat>22.287960232091</lat>
+    <long>114.14034970053</long>
+    <name_sc>西区警署, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001063</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>正街, 德輔道西</name_tc>
+    <name_en>Centre Street, Des Voeux Road West</name_en>
+    <lat>22.287991912091</lat>
+    <long>114.14192498053</long>
+    <name_sc>正街, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002678</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中山紀念公園, 干諾道西</name_tc>
+    <name_en>Sun Yat Sen Memorial Park, Connaught Road West</name_en>
+    <lat>22.289040662091</lat>
+    <long>114.14434647053</long>
+    <name_sc>中山纪念公园, 干诺道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002422</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港演藝學院, 告士打道</name_tc>
+    <name_en>The HK Academy for Performing Arts, Gloucester Road</name_en>
+    <lat>22.279624122091</lat>
+    <long>114.16973450053</long>
+    <name_sc>香港演艺学院, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002423</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>入境事務大樓, 告士打道</name_tc>
+    <name_en>Immigration Tower, Gloucester Road</name_en>
+    <lat>22.279435952091</lat>
+    <long>114.17270317053</long>
+    <name_sc>入境事务大楼, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001335</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>銅鑼灣避風塘, 維園道</name_tc>
+    <name_en>Causeway Bay Typhoon Shelter, Victoria Park Road</name_en>
+    <lat>22.284074312091</lat>
+    <long>114.18628546053</long>
+    <name_sc>铜锣湾避风塘, 维园道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001374</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>永興街</name_tc>
+    <name_en>Wing Hing Street</name_en>
+    <lat>22.285345432091</lat>
+    <long>114.19236143053</long>
+    <name_sc>永兴街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001260</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>七海商業中心, 英皇道</name_tc>
+    <name_en>7 Seas Shopping Centre, King's Road</name_en>
+    <lat>22.287742812091</lat>
+    <long>114.19296558053</long>
+    <name_sc>七海商业中心, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001261</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>電廠街, 英皇道</name_tc>
+    <name_en>Tin Chong Street, King's Road</name_en>
+    <lat>22.290056622091</lat>
+    <long>114.19505769053</long>
+    <name_sc>电厂街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001262</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>糖水道, 英皇道</name_tc>
+    <name_en>Tong Shui Road, King's Road</name_en>
+    <lat>22.290808072091</lat>
+    <long>114.19810570053</long>
+    <name_sc>糖水道, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001373</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>琴行街, 英皇道</name_tc>
+    <name_en>Kam Hong Street, King's Road</name_en>
+    <lat>22.291435122091</lat>
+    <long>114.20118525053</long>
+    <name_sc>琴行街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001264</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>港運城, 英皇道</name_tc>
+    <name_en>Island Place, King's Road</name_en>
+    <lat>22.291703622091</lat>
+    <long>114.20248986053</long>
+    <name_sc>港运城, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>002800</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北角 (健康中街)</name_tc>
+    <name_en>North Point (Healthy Street Central)</name_en>
+    <lat>22.291746212091</lat>
+    <long>114.20576562053</long>
+    <name_sc>北角 (健康中街)</name_sc>
+  </Station>
+</Route>

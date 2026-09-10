@@ -1,0 +1,443 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_10I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001249</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北角碼頭</name_tc>
+    <name_en>North Point Ferry Pier</name_en>
+    <lat>22.293287872091</lat>
+    <long>114.20149753053</long>
+    <name_sc>北角码头</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001279</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>琴行街, 英皇道</name_tc>
+    <name_en>Kam Hong Street, King's Road</name_en>
+    <lat>22.291204122091</lat>
+    <long>114.20095851053</long>
+    <name_sc>琴行街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001280</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新都城大廈, 英皇道</name_tc>
+    <name_en>Metropole Building, King's Road</name_en>
+    <lat>22.290876932091</lat>
+    <long>114.19937984053</long>
+    <name_sc>新都城大厦, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001364</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>長康街, 英皇道</name_tc>
+    <name_en>Cheung Hong Street, King's Road</name_en>
+    <lat>22.290176642091</lat>
+    <long>114.19594569053</long>
+    <name_sc>长康街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001283</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>炮台山站, 英皇道</name_tc>
+    <name_en>Fortress Hill Station, King's Road</name_en>
+    <lat>22.288146742091</lat>
+    <long>114.19355472053</long>
+    <name_sc>炮台山站, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001286</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>清風街, 英皇道</name_tc>
+    <name_en>Tsing Fung Street, King's Road</name_en>
+    <lat>22.284713662091</lat>
+    <long>114.19291666053</long>
+    <name_sc>清风街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001214</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>皇仁書院, 高士威道</name_tc>
+    <name_en>Queen's College, Causeway Road</name_en>
+    <lat>22.281286912091</lat>
+    <long>114.19065162053</long>
+    <name_sc>皇仁书院, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001215</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港中央圖書館, 高士威道</name_tc>
+    <name_en>Hong Kong Central Library, Causeway Road</name_en>
+    <lat>22.280082042091</lat>
+    <long>114.18887826053</long>
+    <name_sc>香港中央图书馆, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>002457</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>加路連山道, 禮頓道</name_tc>
+    <name_en>Caroline Hill Road, Leighton Road</name_en>
+    <lat>22.277432082091</lat>
+    <long>114.18577553053</long>
+    <name_sc>加路连山道, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002547</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>體育道, 黃泥涌道</name_tc>
+    <name_en>Sports Road, Wong Nai Chung Road</name_en>
+    <lat>22.276258492091</lat>
+    <long>114.18256067053</long>
+    <name_sc>体育道, 黄泥涌道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>002548</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>樂活道, 黃泥涌道</name_tc>
+    <name_en>Broadwood Road, Wong Nai Chung Road</name_en>
+    <lat>22.274365592091</lat>
+    <long>114.18345343053</long>
+    <name_sc>乐活道, 黄泥涌道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002550</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>跑馬地 (下)</name_tc>
+    <name_en>Happy Valley (Lower)</name_en>
+    <lat>22.270337792091</lat>
+    <long>114.18483108053</long>
+    <name_sc>跑马地 (下)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002552</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>養和醫院, 黃泥涌道</name_tc>
+    <name_en>Hong Kong Sanatorium and Hospital, Wong Nai Chung Road</name_en>
+    <lat>22.270151022091</lat>
+    <long>114.18267105053</long>
+    <name_sc>养和医院, 黄泥涌道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002458</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>紀利華木球會, 禮頓道</name_tc>
+    <name_en>Craigengower Cricket Club, Leighton Road</name_en>
+    <lat>22.276970692091</lat>
+    <long>114.18220985053</long>
+    <name_sc>纪利华木球会, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002558</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>跑馬地馬場, 摩理臣山道</name_tc>
+    <name_en>Happy Valley Racecourse, Morrison Hill Road</name_en>
+    <lat>22.275441072091</lat>
+    <long>114.18030536053</long>
+    <name_sc>跑马地马场, 摩理臣山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002486</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>錫克廟, 皇后大道東</name_tc>
+    <name_en>Khalsa Diwan Sikh Temple, Queen's Road East</name_en>
+    <lat>22.274802192091</lat>
+    <long>114.17851714053</long>
+    <name_sc>锡克庙, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002487</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港華仁書院, 皇后大道東</name_tc>
+    <name_en>Wah Yan College Hong Kong, Queen's Road East</name_en>
+    <lat>22.274833802091</lat>
+    <long>114.17623997053</long>
+    <name_sc>香港华仁书院, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002569</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>胡忠大廈, 皇后大道東</name_tc>
+    <name_en>Wu Chung House, Queen's Road East</name_en>
+    <lat>22.274580512091</lat>
+    <long>114.17250642053</long>
+    <name_sc>胡忠大厦, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002488</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聯發街, 皇后大道東</name_tc>
+    <name_en>Lun Fat Street, Queen's Road East</name_en>
+    <lat>22.276100292091</lat>
+    <long>114.17002156053</long>
+    <name_sc>联发街, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002489</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太古廣場三座, 皇后大道東</name_tc>
+    <name_en>Three Pacific Place, Queen's Road East</name_en>
+    <lat>22.277274142091</lat>
+    <long>114.16820458053</long>
+    <name_sc>太古广场三座, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001140</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太古廣場, 金鐘道</name_tc>
+    <name_en>Pacific Place, Queensway</name_en>
+    <lat>22.278070732091</lat>
+    <long>114.16486695053</long>
+    <name_sc>太古广场, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001142</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中銀大廈, 金鐘道</name_tc>
+    <name_en>Bank of China Tower, Queensway</name_en>
+    <lat>22.279480102091</lat>
+    <long>114.16214434053</long>
+    <name_sc>中银大厦, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001054</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>置地廣場, 德輔道中</name_tc>
+    <name_en>The Landmark, Des Voeux Road Central</name_en>
+    <lat>22.281316152091</lat>
+    <long>114.15825054053</long>
+    <name_sc>置地广场, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001121</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環街市, 域多利皇后街</name_tc>
+    <name_en>Central Market, Queen Victoria Street</name_en>
+    <lat>22.283815052091</lat>
+    <long>114.15559526053</long>
+    <name_sc>中环街市, 域多利皇后街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001125</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>威靈頓街, 皇后大道中</name_tc>
+    <name_en>Wellington Street, Queen's Road Central</name_en>
+    <lat>22.284833042091</lat>
+    <long>114.15330172053</long>
+    <name_sc>威灵顿街, 皇后大道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001126</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>荷李活華庭, 皇后大道中</name_tc>
+    <name_en>Hollywood Terrace, Queen's Road Central</name_en>
+    <lat>22.284443202091</lat>
+    <long>114.15115814053</long>
+    <name_sc>荷李活华庭, 皇后大道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001127</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>上環文娛中心, 皇后大道中</name_tc>
+    <name_en>Sheung Wan Civic Centre, Queen's Road Central</name_en>
+    <lat>22.285970352091</lat>
+    <long>114.14910338053</long>
+    <name_sc>上环文娱中心, 皇后大道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>001134</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>帝后華庭, 皇后大道西</name_tc>
+    <name_en>Queen's Terrace, Queen's Road West</name_en>
+    <lat>22.286525342091</lat>
+    <long>114.14736012053</long>
+    <name_sc>帝后华庭, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>001135</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>修打蘭街, 皇后大道西</name_tc>
+    <name_en>Sutherland Street, Queen's Road West</name_en>
+    <lat>22.286631802091</lat>
+    <long>114.14534782053</long>
+    <name_sc>修打兰街, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>001129</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東邊街, 皇后大道西</name_tc>
+    <name_en>Eastern Street, Queen's Road West</name_en>
+    <lat>22.286847912091</lat>
+    <long>114.14426832053</long>
+    <name_sc>东边街, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>001130</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>正街, 皇后大道西</name_tc>
+    <name_en>Centre Street, Queen's Road West</name_en>
+    <lat>22.286844142091</lat>
+    <long>114.14276129053</long>
+    <name_sc>正街, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>001131</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西邊街, 皇后大道西</name_tc>
+    <name_en>Western Street, Queen's Road West</name_en>
+    <lat>22.286915762091</lat>
+    <long>114.14144558053</long>
+    <name_sc>西边街, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>001132</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>朝光街, 皇后大道西</name_tc>
+    <name_en>Chiu Kwong Street, Queen's Road West</name_en>
+    <lat>22.286757962091</lat>
+    <long>114.13975003053</long>
+    <name_sc>朝光街, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>001133</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>石塘咀市政大廈, 皇后大道西</name_tc>
+    <name_en>Shek Tong Tsui Complex, Queen's Road West</name_en>
+    <lat>22.285969012091</lat>
+    <long>114.13561606053</long>
+    <name_sc>石塘咀市政大厦, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>001128</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>日富里, 皇后大道西</name_tc>
+    <name_en>Yat Fu Lane, Queen's Road West</name_en>
+    <lat>22.286430502091</lat>
+    <long>114.13350308053</long>
+    <name_sc>日富里, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>36</seq>
+    <stop>001002</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西寶城, 卑路乍街</name_tc>
+    <name_en>The Westwood, Belcher's Street</name_en>
+    <lat>22.286057592091</lat>
+    <long>114.13262448053</long>
+    <name_sc>西宝城, 卑路乍街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>37</seq>
+    <stop>001003</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>山市街, 卑路乍街</name_tc>
+    <name_en>Sands Street, Belcher's Street</name_en>
+    <lat>22.283632272091</lat>
+    <long>114.13063421053</long>
+    <name_sc>山市街, 卑路乍街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>38</seq>
+    <stop>001005</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聯邦新樓, 卑路乍街</name_tc>
+    <name_en>Luen Bong Apartment, Belcher's Street</name_en>
+    <lat>22.282463392091</lat>
+    <long>114.12760792053</long>
+    <name_sc>联邦新楼, 卑路乍街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>39</seq>
+    <stop>001164</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>加惠民道, 域多利道</name_tc>
+    <name_en>Ka Wai Man Road, Victoria Road</name_en>
+    <lat>22.282072692091</lat>
+    <long>114.12493465053</long>
+    <name_sc>加惠民道, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>40</seq>
+    <stop>001152</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>堅尼地城</name_tc>
+    <name_en>Kennedy Town</name_en>
+    <lat>22.282034062091</lat>
+    <long>114.12264943053</long>
+    <name_sc>坚尼地城</name_sc>
+  </Station>
+</Route>

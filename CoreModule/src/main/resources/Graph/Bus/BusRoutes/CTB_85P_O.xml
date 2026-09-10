@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_85PO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002777</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富欣花園, 富欣道</name_tc>
+    <name_en>Harmony Garden, Harmony Road</name_en>
+    <lat>22.265009892091</lat>
+    <long>114.24946135053</long>
+    <name_sc>富欣花园, 富欣道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001311</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富景花園, 小西灣道</name_tc>
+    <name_en>Fullview Garden, Siu Sai Wan Road</name_en>
+    <lat>22.262616282091</lat>
+    <long>114.25113785053</long>
+    <name_sc>富景花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001312</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>曉翠街, 小西灣道</name_tc>
+    <name_en>Hiu Tsui Street, Siu Sai Wan Road</name_en>
+    <lat>22.264667222091</lat>
+    <long>114.24796685053</long>
+    <name_sc>晓翠街, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001226</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富城閣, 柴灣道</name_tc>
+    <name_en>Fu Shing Court, Chai Wan Road</name_en>
+    <lat>22.265804172091</lat>
+    <long>114.24535768053</long>
+    <name_sc>富城阁, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001227</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>樂軒臺, 柴灣道</name_tc>
+    <name_en>Lok Hin Terrace, Chai Wan Road</name_en>
+    <lat>22.264883822091</lat>
+    <long>114.24156861053</long>
+    <name_sc>乐轩台, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001228</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>環翠商場, 柴灣道</name_tc>
+    <name_en>Wan Tsui Shopping Centre, Chai Wan Road</name_en>
+    <lat>22.263138192091</lat>
+    <long>114.23878619053</long>
+    <name_sc>环翠商场, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001372</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>張振興伉儷書院, 東區走廊</name_tc>
+    <name_en>Chong Gene Hang College, Island Eastern Corridor</name_en>
+    <lat>22.267973272091</lat>
+    <long>114.23757547053</long>
+    <name_sc>张振兴伉俪书院, 东区走廊</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001282</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新時代廣場, 英皇道</name_tc>
+    <name_en>New Trend Plaza, King's Road</name_en>
+    <lat>22.289909792091</lat>
+    <long>114.19515688053</long>
+    <name_sc>新时代广场, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001245</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖彼得堂, 炮台山道</name_tc>
+    <name_en>St. Peter's Church, Fortress Hill Road</name_en>
+    <lat>22.288371962091</lat>
+    <long>114.19529471053</long>
+    <name_sc>圣彼得堂, 炮台山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001246</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富嘉閣, 炮台山道</name_tc>
+    <name_en>Fu Kar Court, Fortress Hill Road</name_en>
+    <lat>22.287129632091</lat>
+    <long>114.19536100053</long>
+    <name_sc>富嘉阁, 炮台山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001368</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>張祝珊英文中學, 雲景道</name_tc>
+    <name_en>Cheung Chuk Shan College, Cloud View Road</name_en>
+    <lat>22.285712672091</lat>
+    <long>114.19561147053</long>
+    <name_sc>张祝珊英文中学, 云景道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001239</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>雲景道配水庫遊樂場, 雲景道</name_tc>
+    <name_en>Cloud View Road Service Reservoir Playground, Cloud View Road</name_en>
+    <lat>22.284614152091</lat>
+    <long>114.19489288053</long>
+    <name_sc>云景道配水库游乐场, 云景道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001240</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海景台, 雲景道</name_tc>
+    <name_en>Seaview Garden, Cloud View Road</name_en>
+    <lat>22.285153832091</lat>
+    <long>114.19621281053</long>
+    <name_sc>海景台, 云景道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001241</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>恆景園, 雲景道</name_tc>
+    <name_en>Hanking Court, Cloud View Road</name_en>
+    <lat>22.287080422091</lat>
+    <long>114.19704530053</long>
+    <name_sc>恒景园, 云景道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001242</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>雲峰大廈, 雲景道</name_tc>
+    <name_en>Summit Court, Cloud View Road</name_en>
+    <lat>22.287161292091</lat>
+    <long>114.19894215053</long>
+    <name_sc>云峰大厦, 云景道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001211</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>賽西湖大廈, 寶馬山道</name_tc>
+    <name_en>Braemar Hill Mansions, Braemar Hill Road</name_en>
+    <lat>22.285458182091</lat>
+    <long>114.19968480053</long>
+    <name_sc>赛西湖大厦, 宝马山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001250</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>寶馬山</name_tc>
+    <name_en>Braemar Hill</name_en>
+    <lat>22.283570742091</lat>
+    <long>114.19887561053</long>
+    <name_sc>宝马山</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001208</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>豐林閣, 寶馬山道</name_tc>
+    <name_en>Oxford Court, Braemar Hill Road</name_en>
+    <lat>22.285277372091</lat>
+    <long>114.19954957053</long>
+    <name_sc>丰林阁, 宝马山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001209</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>蘇浙公學, 寶馬山道</name_tc>
+    <name_en>Kiangsu-Chekiang College, Braemar Hill Road</name_en>
+    <lat>22.287079392091</lat>
+    <long>114.20121196053</long>
+    <name_sc>苏浙公学, 宝马山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001210</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>豪景, 寶馬山道</name_tc>
+    <name_en>Ho King View, Braemar Hill Road</name_en>
+    <lat>22.287635422091</lat>
+    <long>114.20207163053</long>
+    <name_sc>豪景, 宝马山道</name_sc>
+  </Station>
+</Route>

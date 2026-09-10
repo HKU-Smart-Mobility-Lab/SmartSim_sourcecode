@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_907CO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003322</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大埔頭</name_tc>
+    <name_en>Tai Po Tau</name_en>
+    <lat>22.454753092091</lat>
+    <long>114.16114444053</long>
+    <name_sc>大埔头</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003245</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大埔公眾泳池, 汀太路</name_tc>
+    <name_en>Tai Po Public Swimming Pool, Ting Tai Road</name_en>
+    <lat>22.454717632091</lat>
+    <long>114.16429793053</long>
+    <name_sc>大埔公众泳池, 汀太路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003250</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海寶花園, 安慈路</name_tc>
+    <name_en>Treasure Garden, On Chee Road</name_en>
+    <lat>22.452927262091</lat>
+    <long>114.16632821053</long>
+    <name_sc>海宝花园, 安慈路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002021</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大埔中心</name_tc>
+    <name_en>Tai Po Centre</name_en>
+    <lat>22.452921712091</lat>
+    <long>114.16936829053</long>
+    <name_sc>大埔中心</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>003227</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新興花園, 南運路</name_tc>
+    <name_en>Sun Hing Garden, Nam Wan Road</name_en>
+    <lat>22.452904542091</lat>
+    <long>114.17256034053</long>
+    <name_sc>新兴花园, 南运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003411</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>廣福邨廣智樓, 南運路</name_tc>
+    <name_en>Kwong Chi House Kwong Fuk Estate, Nam Wan Road</name_en>
+    <lat>22.449730032091</lat>
+    <long>114.17192468053</long>
+    <name_sc>广福邨广智楼, 南运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003412</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>廣福球場, 南運路</name_tc>
+    <name_en>Kwong Fuk Football Ground, Nam Wan Road</name_en>
+    <lat>22.447610112091</lat>
+    <long>114.17208086053</long>
+    <name_sc>广福球场, 南运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>002025</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>廣福邨, 大埔公路</name_tc>
+    <name_en>Kwong Fuk Estate, Tai Po Road</name_en>
+    <lat>22.446524302091</lat>
+    <long>114.17352910053</long>
+    <name_sc>广福邨, 大埔公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003409</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港澳碼頭, 干諾道中</name_tc>
+    <name_en>Macau Ferry, Connaught Road Central</name_en>
+    <lat>22.288009492091</lat>
+    <long>114.15024149053</long>
+    <name_sc>港澳码头, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001046</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環街市, 德輔道中</name_tc>
+    <name_en>Central Market, Des Voeux Road Central</name_en>
+    <lat>22.285207892091</lat>
+    <long>114.15517314053</long>
+    <name_sc>中环街市, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001025</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>皇后像廣場, 遮打道</name_tc>
+    <name_en>Statue Square, Chater Road</name_en>
+    <lat>22.281482342091</lat>
+    <long>114.16005494053</long>
+    <name_sc>皇后像广场, 遮打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001137</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>金鐘站, 金鐘道</name_tc>
+    <name_en>Admiralty Station, Queensway</name_en>
+    <lat>22.278348592091</lat>
+    <long>114.16493918053</long>
+    <name_sc>金钟站, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002427</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>軍器廠街, 軒尼詩道</name_tc>
+    <name_en>Arsenal Street, Hennessy Road</name_en>
+    <lat>22.277848662091</lat>
+    <long>114.16894462053</long>
+    <name_sc>军器厂街, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002432</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>菲林明道, 軒尼詩道</name_tc>
+    <name_en>Fleming Road, Hennessy Road</name_en>
+    <lat>22.277753192091</lat>
+    <long>114.17369502053</long>
+    <name_sc>菲林明道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002565</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港會議展覽中心, 菲林明道</name_tc>
+    <name_en>HK Convention &amp; Exhibition Centre, Fleming Road</name_en>
+    <lat>22.281164532091</lat>
+    <long>114.17420326053</long>
+    <name_sc>香港会议展览中心, 菲林明道</name_sc>
+  </Station>
+</Route>

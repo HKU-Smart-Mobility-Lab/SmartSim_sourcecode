@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_B8I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003714</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香園圍口岸</name_tc>
+    <name_en>Heung Yuen Wai Port</name_en>
+    <lat>22.552058932091</lat>
+    <long>114.15381957053</long>
+    <name_sc>香园围口岸</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003726</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大埔舊墟遊樂場, 大埔太和路</name_tc>
+    <name_en>Tai Po Old Market Playground, Tai Po Tai Wo Road</name_en>
+    <lat>22.451326412091</lat>
+    <long>114.16594354053</long>
+    <name_sc>大埔旧墟游乐场, 大埔太和路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002023</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>寶鄉街</name_tc>
+    <name_en>Po Heung Street</name_en>
+    <lat>22.449296332091</lat>
+    <long>114.16697652053</long>
+    <name_sc>宝乡街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002024</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>運頭角里, 廣福道</name_tc>
+    <name_en>Wan Tau Kok Lane, Kwong Fuk Road</name_en>
+    <lat>22.447237712091</lat>
+    <long>114.17006507053</long>
+    <name_sc>运头角里, 广福道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002025</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>廣福邨, 大埔公路</name_tc>
+    <name_en>Kwong Fuk Estate, Tai Po Road</name_en>
+    <lat>22.446524302091</lat>
+    <long>114.17352910053</long>
+    <name_sc>广福邨, 大埔公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003079</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新界鄉議局大樓, 大涌橋路</name_tc>
+    <name_en>Heung Yee Kuk New Territories Building, Tai Chung Kiu Road</name_en>
+    <lat>22.391431672091</lat>
+    <long>114.20631812053</long>
+    <name_sc>新界乡议局大楼, 大涌桥路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001964</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>沙田第一城第 13 座, 大涌橋路</name_tc>
+    <name_en>Block 13 City One Shatin, Tai Chung Kiu Road</name_en>
+    <lat>22.388779982091</lat>
+    <long>114.20217034053</long>
+    <name_sc>沙田第一城第 13 座, 大涌桥路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001965</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富豪花園, 大涌橋路</name_tc>
+    <name_en>Belair Garden, Tai Chung Kiu Road</name_en>
+    <lat>22.384816872091</lat>
+    <long>114.19820585053</long>
+    <name_sc>富豪花园, 大涌桥路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001966</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>麗豪酒店, 大涌橋路</name_tc>
+    <name_en>Regal Riverside Hotel, Tai Chung Kiu Road</name_en>
+    <lat>22.381941562091</lat>
+    <long>114.19542997053</long>
+    <name_sc>丽豪酒店, 大涌桥路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003727</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>乙明邨, 大涌橋路</name_tc>
+    <name_en>Jat Min Chuen, Tai Chung Kiu Road</name_en>
+    <lat>22.377317412091</lat>
+    <long>114.19099026053</long>
+    <name_sc>乙明邨, 大涌桥路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>003728</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>曾大屋, 大涌橋路</name_tc>
+    <name_en>Tsang Tai Uk, Tai Chung Kiu Road</name_en>
+    <lat>22.375518392091</lat>
+    <long>114.18910257053</long>
+    <name_sc>曾大屋, 大涌桥路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001911</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>秦石邨, 車公廟路</name_tc>
+    <name_en>Chun Shek Estate, Che Kung Miu Road</name_en>
+    <lat>22.374290192091</lat>
+    <long>114.18675293053</long>
+    <name_sc>秦石邨, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001912</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>車公廟, 車公廟路</name_tc>
+    <name_en>Che Kung Temple, Che Kung Miu Road</name_en>
+    <lat>22.374391922091</lat>
+    <long>114.18415010053</long>
+    <name_sc>车公庙, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003633</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大圍站</name_tc>
+    <name_en>Tai Wai Station</name_en>
+    <lat>22.373308812091</lat>
+    <long>114.18015964053</long>
+    <name_sc>大围站</name_sc>
+  </Station>
+</Route>

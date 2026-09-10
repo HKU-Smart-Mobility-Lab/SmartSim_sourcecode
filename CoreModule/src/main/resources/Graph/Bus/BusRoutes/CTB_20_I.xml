@@ -1,0 +1,267 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_20I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001603</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>維港灣</name_tc>
+    <name_en>Island Harbourview</name_en>
+    <lat>22.318871332091</lat>
+    <long>114.15882688053</long>
+    <name_sc>维港湾</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001777</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中匯街, 深旺道</name_tc>
+    <name_en>Chung Wui Street, Sham Mong Road</name_en>
+    <lat>22.322569492091</lat>
+    <long>114.15982485053</long>
+    <name_sc>中汇街, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001692</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>奧運站, 深旺道</name_tc>
+    <name_en>Olympic Station, Sham Mong Road</name_en>
+    <lat>22.318588122091</lat>
+    <long>114.16049646053</long>
+    <name_sc>奥运站, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001595</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富貴街, 大角咀道</name_tc>
+    <name_en>Foo Kwai Street, Tai Kok Tsui Road</name_en>
+    <lat>22.318698052091</lat>
+    <long>114.16193982053</long>
+    <name_sc>富贵街, 大角咀道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002877</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海富苑, 海泓道</name_tc>
+    <name_en>Hoi Fu Court, Hoi Wang Road</name_en>
+    <lat>22.316209052091</lat>
+    <long>114.16387004053</long>
+    <name_sc>海富苑, 海泓道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002860</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富榮花園, 海泓道</name_tc>
+    <name_en>Charming Garden, Hoi Wang Road</name_en>
+    <lat>22.313830322091</lat>
+    <long>114.16441699053</long>
+    <name_sc>富荣花园, 海泓道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003513</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>廣東道, 窩打老道</name_tc>
+    <name_en>Canton Road, Waterloo Road</name_en>
+    <lat>22.312660612091</lat>
+    <long>114.16831374053</long>
+    <name_sc>广东道, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003514</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>青年會, 窩打老道</name_tc>
+    <name_en>YMCA, Waterloo Road</name_en>
+    <lat>22.313762942091</lat>
+    <long>114.17178659053</long>
+    <name_sc>青年会, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003515</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>廣華醫院, 窩打老道</name_tc>
+    <name_en>Kwong Wah Hospital, Waterloo Road</name_en>
+    <lat>22.315409062091</lat>
+    <long>114.17300159053</long>
+    <name_sc>广华医院, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003516</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>勝利道, 窩打老道</name_tc>
+    <name_en>Victory Avenue, Waterloo Road</name_en>
+    <lat>22.317929952091</lat>
+    <long>114.17487835053</long>
+    <name_sc>胜利道, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001616</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍維景酒店, 窩打老道</name_tc>
+    <name_en>Metropark Hotel Kowloon, Waterloo Road</name_en>
+    <lat>22.319136922091</lat>
+    <long>114.17577537053</long>
+    <name_sc>九龙维景酒店, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>003517</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中華電力公司, 窩打老道</name_tc>
+    <name_en>CLP Power, Waterloo Road</name_en>
+    <lat>22.320354472091</lat>
+    <long>114.17668538053</long>
+    <name_sc>中华电力公司, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002875</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍醫院主座及西翼大樓, 亞皆老街</name_tc>
+    <name_en>Kowloon Hospital Main Building and West Wing, Argyle Street</name_en>
+    <lat>22.322781462091</lat>
+    <long>114.18052037053</long>
+    <name_sc>九龙医院主座及西翼大楼, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003061</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>醫院管理局大樓, 亞皆老街</name_tc>
+    <name_en>Hospital Authority Building, Argyle Street</name_en>
+    <lat>22.323751152091</lat>
+    <long>114.18276475053</long>
+    <name_sc>医院管理局大楼, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003062</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港眼科醫院, 亞皆老街</name_tc>
+    <name_en>Hong Kong Eye Hospital, Argyle Street</name_en>
+    <lat>22.324667182091</lat>
+    <long>114.18481022053</long>
+    <name_sc>香港眼科医院, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>003406</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>播道醫院, 亞皆老街</name_tc>
+    <name_en>Evangel Hospital, Argyle Street</name_en>
+    <lat>22.325850932091</lat>
+    <long>114.18698313053</long>
+    <name_sc>播道医院, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>003063</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>亞皆老街遊樂場, 亞皆老街</name_tc>
+    <name_en>Argyle Street Playground, Argyle Street</name_en>
+    <lat>22.326992882091</lat>
+    <long>114.18892128053</long>
+    <name_sc>亚皆老街游乐场, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001572</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富豪東方酒店, 太子道東</name_tc>
+    <name_en>Regal Oriental Hotel, Prince Edward Road East</name_en>
+    <lat>22.328494832091</lat>
+    <long>114.19184067053</long>
+    <name_sc>富豪东方酒店, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001573</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>譽港灣, 太子道東</name_tc>
+    <name_en>The Latitude, Prince Edward Road East</name_en>
+    <lat>22.332716012091</lat>
+    <long>114.19630742053</long>
+    <name_sc>誉港湾, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002976</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>景泰街, 太子道東</name_tc>
+    <name_en>King Tai Street, Prince Edward Road East</name_en>
+    <lat>22.334041842091</lat>
+    <long>114.19883754053</long>
+    <name_sc>景泰街, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>003506</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>工業貿易大樓, 協調道</name_tc>
+    <name_en>Trade and Industry Tower, Concorde Road</name_en>
+    <lat>22.332065062091</lat>
+    <long>114.19804771053</long>
+    <name_sc>工业贸易大楼, 协调道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>003370</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>啟德 (啟晴邨)</name_tc>
+    <name_en>Kai Tak (Kai Ching Estate)</name_en>
+    <lat>22.331936732091</lat>
+    <long>114.20380015053</long>
+    <name_sc>启德 (启晴邨)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>003537</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德朗邨, 承啟道</name_tc>
+    <name_en>Tak Long Estate, Shing Kai Road</name_en>
+    <lat>22.329424582091</lat>
+    <long>114.20487963053</long>
+    <name_sc>德朗邨, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>003507</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天寰, 沐安街</name_tc>
+    <name_en>Victoria Skye, Muk On Street</name_en>
+    <lat>22.328876902091</lat>
+    <long>114.20198678053</long>
+    <name_sc>天寰, 沐安街</name_sc>
+  </Station>
+</Route>

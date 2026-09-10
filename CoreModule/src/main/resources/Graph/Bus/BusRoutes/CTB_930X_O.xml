@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_930XO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003340</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>荃灣 (愉景新城)</name_tc>
+    <name_en>Tsuen Wan (Discovery Park)</name_en>
+    <lat>22.377589932091</lat>
+    <long>114.11130005053</long>
+    <name_sc>荃湾 (愉景新城)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003342</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>滿樂大廈, 沙咀道</name_tc>
+    <name_en>Moon Lok Dai Ha, Sha Tsui Road</name_en>
+    <lat>22.372111802091</lat>
+    <long>114.11237003053</long>
+    <name_sc>满乐大厦, 沙咀道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003598</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>如心廣場</name_tc>
+    <name_en>Nina Tower</name_en>
+    <lat>22.368072142091</lat>
+    <long>114.11232162053</long>
+    <name_sc>如心广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001958</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>戴麟趾夫人診療所, 沙咀道</name_tc>
+    <name_en>Lady Trench Polyclinic, Sha Tsui Road</name_en>
+    <lat>22.370408122091</lat>
+    <long>114.11556716053</long>
+    <name_sc>戴麟趾夫人诊疗所, 沙咀道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001959</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>寶石大廈, 沙咀道</name_tc>
+    <name_en>Bo Shek Mansion, Sha Tsui Road</name_en>
+    <lat>22.368976582091</lat>
+    <long>114.11822272053</long>
+    <name_sc>宝石大厦, 沙咀道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003449</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聯仁街</name_tc>
+    <name_en>Luen Yan Street</name_en>
+    <lat>22.367653792091</lat>
+    <long>114.11767798053</long>
+    <name_sc>联仁街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003417</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>馬頭壩道</name_tc>
+    <name_en>Ma Tau Pa Road</name_en>
+    <lat>22.366612592091</lat>
+    <long>114.11531645053</long>
+    <name_sc>马头坝道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003418</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>龍德街, 德士古道</name_tc>
+    <name_en>Lung Tak Street, Texaco Road</name_en>
+    <lat>22.364903462091</lat>
+    <long>114.11536298053</long>
+    <name_sc>龙德街, 德士古道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003253</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西消防街, 干諾道西</name_tc>
+    <name_en>Western Fire Services Street, Connaught Road West</name_en>
+    <lat>22.288829522091</lat>
+    <long>114.14586294053</long>
+    <name_sc>西消防街, 干诺道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001028</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港澳碼頭, 干諾道中</name_tc>
+    <name_en>Macau Ferry, Connaught Road Central</name_en>
+    <lat>22.287714882091</lat>
+    <long>114.15133682053</long>
+    <name_sc>港澳码头, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001029</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海港政府大樓, 統一碼頭道</name_tc>
+    <name_en>Harbour Building, Pier Road</name_en>
+    <lat>22.286703242091</lat>
+    <long>114.15535823053</long>
+    <name_sc>海港政府大楼, 统一码头道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001030</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>怡和大廈, 干諾道中</name_tc>
+    <name_en>Jardine House, Connaught Road Central</name_en>
+    <lat>22.282618792091</lat>
+    <long>114.15929917053</long>
+    <name_sc>怡和大厦, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001137</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>金鐘站, 金鐘道</name_tc>
+    <name_en>Admiralty Station, Queensway</name_en>
+    <lat>22.278348592091</lat>
+    <long>114.16493918053</long>
+    <name_sc>金钟站, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002430</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>盧押道, 軒尼詩道</name_tc>
+    <name_en>Luard Road, Hennessy Road</name_en>
+    <lat>22.277681222091</lat>
+    <long>114.17099800053</long>
+    <name_sc>卢押道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002432</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>菲林明道, 軒尼詩道</name_tc>
+    <name_en>Fleming Road, Hennessy Road</name_en>
+    <lat>22.277753192091</lat>
+    <long>114.17369502053</long>
+    <name_sc>菲林明道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002435</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>杜老誌道, 軒尼詩道</name_tc>
+    <name_en>Tonnochy Road, Hennessy Road</name_en>
+    <lat>22.278720922091</lat>
+    <long>114.17909682053</long>
+    <name_sc>杜老志道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002437</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>灣仔消防局, 軒尼詩道</name_tc>
+    <name_en>Wan Chai Fire Station, Hennessy Road</name_en>
+    <lat>22.279686862091</lat>
+    <long>114.18178779053</long>
+    <name_sc>湾仔消防局, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002555</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>百德新街, 怡和街</name_tc>
+    <name_en>Paterson Street, Yee Wo Street</name_en>
+    <lat>22.279935442091</lat>
+    <long>114.18558549053</long>
+    <name_sc>百德新街, 怡和街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002535</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖保祿醫院, 銅鑼灣道</name_tc>
+    <name_en>St. Paul's Hospital, Tung Lo Wan Road</name_en>
+    <lat>22.278919992091</lat>
+    <long>114.18806171053</long>
+    <name_sc>圣保禄医院, 铜锣湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>002536</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>銅鑼灣 (摩頓台)</name_tc>
+    <name_en>Causeway Bay (Moreton Terrace)</name_en>
+    <lat>22.278739572091</lat>
+    <long>114.18998843053</long>
+    <name_sc>铜锣湾 (摩顿台)</name_sc>
+  </Station>
+</Route>

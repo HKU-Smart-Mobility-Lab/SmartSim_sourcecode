@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_980AO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>003491</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>碩門邨</name_tc>
+    <name_en>Shek Mun Estate</name_en>
+    <lat>22.388459882091</lat>
+    <long>114.20960492053</long>
+    <name_sc>硕门邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>003079</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新界鄉議局大樓, 大涌橋路</name_tc>
+    <name_en>Heung Yee Kuk New Territories Building, Tai Chung Kiu Road</name_en>
+    <lat>22.391431672091</lat>
+    <long>114.20631812053</long>
+    <name_sc>新界乡议局大楼, 大涌桥路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>003080</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>小瀝源路草地滾球場, 小瀝源路</name_tc>
+    <name_en>Siu Lek Yuen Road Bowling Greens, Siu Lek Yuen Road</name_en>
+    <lat>22.388647162091</lat>
+    <long>114.20369146053</long>
+    <name_sc>小沥源路草地滚球场, 小沥源路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>003081</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>小瀝源路遊樂場, 小瀝源路</name_tc>
+    <name_en>Siu Lek Yuen Road Playground, Siu Lek Yuen Road</name_en>
+    <lat>22.386322352091</lat>
+    <long>114.20624953053</long>
+    <name_sc>小沥源路游乐场, 小沥源路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>003082</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>歷奇單車場, 小瀝源路</name_tc>
+    <name_en>Adventure Cycling Area, Siu Lek Yuen Road</name_en>
+    <lat>22.383865382091</lat>
+    <long>114.20898572053</long>
+    <name_sc>历奇单车场, 小沥源路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>003423</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>小瀝源, 小瀝源路</name_tc>
+    <name_en>Siu Lek Yuen, Siu Lek Yuen Road</name_en>
+    <lat>22.383056812091</lat>
+    <long>114.21198481053</long>
+    <name_sc>小沥源, 小沥源路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002082</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>帝堡城, 小瀝源路</name_tc>
+    <name_en>The Castello, Siu Lek Yuen Road</name_en>
+    <lat>22.382946212091</lat>
+    <long>114.21490677053</long>
+    <name_sc>帝堡城, 小沥源路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>003492</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>黃泥頭</name_tc>
+    <name_en>Wong Nai Tau</name_en>
+    <lat>22.382252152091</lat>
+    <long>114.21779488053</long>
+    <name_sc>黄泥头</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002085</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>廣源邨廣榕樓, 廣善街</name_tc>
+    <name_en>Banyan House Kwong Yuen Estate, Kwong Sin Street</name_en>
+    <lat>22.381239502091</lat>
+    <long>114.21371944053</long>
+    <name_sc>广源邨广榕楼, 广善街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002086</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港恒生大學, 廣善街</name_tc>
+    <name_en>The Hang Seng University of Hong Kong, Kwong Sin Street</name_en>
+    <lat>22.380676162091</lat>
+    <long>114.21168117053</long>
+    <name_sc>香港恒生大学, 广善街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002087</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>牛皮沙新村, 牛皮沙街</name_tc>
+    <name_en>Ngau Pei Sha New Village, Ngau Pei Sha Street</name_en>
+    <lat>22.379773232091</lat>
+    <long>114.20932398053</long>
+    <name_sc>牛皮沙新村, 牛皮沙街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>003493</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>多石, 沙田圍路</name_tc>
+    <name_en>To Shek, Sha Tin Wai Road</name_en>
+    <lat>22.378146832091</lat>
+    <long>114.20368505053</long>
+    <name_sc>多石, 沙田围路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001965</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富豪花園, 大涌橋路</name_tc>
+    <name_en>Belair Garden, Tai Chung Kiu Road</name_en>
+    <lat>22.384816872091</lat>
+    <long>114.19820585053</long>
+    <name_sc>富豪花园, 大涌桥路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001966</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>麗豪酒店, 大涌橋路</name_tc>
+    <name_en>Regal Riverside Hotel, Tai Chung Kiu Road</name_en>
+    <lat>22.381941562091</lat>
+    <long>114.19542997053</long>
+    <name_sc>丽豪酒店, 大涌桥路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>003409</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>港澳碼頭, 干諾道中</name_tc>
+    <name_en>Macau Ferry, Connaught Road Central</name_en>
+    <lat>22.288009492091</lat>
+    <long>114.15024149053</long>
+    <name_sc>港澳码头, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001046</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環街市, 德輔道中</name_tc>
+    <name_en>Central Market, Des Voeux Road Central</name_en>
+    <lat>22.285207892091</lat>
+    <long>114.15517314053</long>
+    <name_sc>中环街市, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001025</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>皇后像廣場, 遮打道</name_tc>
+    <name_en>Statue Square, Chater Road</name_en>
+    <lat>22.281482342091</lat>
+    <long>114.16005494053</long>
+    <name_sc>皇后像广场, 遮打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001137</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>金鐘站, 金鐘道</name_tc>
+    <name_en>Admiralty Station, Queensway</name_en>
+    <lat>22.278348592091</lat>
+    <long>114.16493918053</long>
+    <name_sc>金钟站, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>002427</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>軍器廠街, 軒尼詩道</name_tc>
+    <name_en>Arsenal Street, Hennessy Road</name_en>
+    <lat>22.277848662091</lat>
+    <long>114.16894462053</long>
+    <name_sc>军器厂街, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>002432</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>菲林明道, 軒尼詩道</name_tc>
+    <name_en>Fleming Road, Hennessy Road</name_en>
+    <lat>22.277753192091</lat>
+    <long>114.17369502053</long>
+    <name_sc>菲林明道, 轩尼诗道</name_sc>
+  </Station>
+</Route>

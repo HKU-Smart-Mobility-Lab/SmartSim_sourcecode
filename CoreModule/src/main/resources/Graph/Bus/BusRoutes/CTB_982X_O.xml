@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_982XO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003391</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>水泉澳邨</name_tc>
+    <name_en>Shui Chuen O Estate</name_en>
+    <lat>22.374454022091</lat>
+    <long>114.19741724053</long>
+    <name_sc>水泉澳邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003422</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>水泉澳邨月泉樓, 博泉街</name_tc>
+    <name_en>Yuet Chuen House Shui Chuen O Estate, Pok Chuen Street</name_en>
+    <lat>22.372483422091</lat>
+    <long>114.19663910053</long>
+    <name_sc>水泉澳邨月泉楼, 博泉街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002052</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>愉翠苑</name_tc>
+    <name_en>Yu Chui Court</name_en>
+    <lat>22.382175142091</lat>
+    <long>114.20517003053</long>
+    <name_sc>愉翠苑</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>003493</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>多石, 沙田圍路</name_tc>
+    <name_en>To Shek, Sha Tin Wai Road</name_en>
+    <lat>22.378146832091</lat>
+    <long>114.20368505053</long>
+    <name_sc>多石, 沙田围路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001953</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>博康邨, 沙角街</name_tc>
+    <name_en>Pok Hong Estate, Sha Kok Street</name_en>
+    <lat>22.377444342091</lat>
+    <long>114.19523443053</long>
+    <name_sc>博康邨, 沙角街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001954</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>救世軍田家炳學校, 沙角街</name_tc>
+    <name_en>The Salvation Army Tin Ka Ping School, Sha Kok Street</name_en>
+    <lat>22.375474742091</lat>
+    <long>114.19196126053</long>
+    <name_sc>救世军田家炳学校, 沙角街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001911</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>秦石邨, 車公廟路</name_tc>
+    <name_en>Chun Shek Estate, Che Kung Miu Road</name_en>
+    <lat>22.374290192091</lat>
+    <long>114.18675293053</long>
+    <name_sc>秦石邨, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001912</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>車公廟, 車公廟路</name_tc>
+    <name_en>Che Kung Temple, Che Kung Miu Road</name_en>
+    <lat>22.374391922091</lat>
+    <long>114.18415010053</long>
+    <name_sc>车公庙, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003347</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新翠邨新明樓, 車公廟路</name_tc>
+    <name_en>Sun Ming House Sun Chui Estate, Che Kung Miu Road</name_en>
+    <lat>22.372099002091</lat>
+    <long>114.18003496053</long>
+    <name_sc>新翠邨新明楼, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003099</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>田心村, 車公廟路</name_tc>
+    <name_en>Tin Sam Village, Che Kung Miu Road</name_en>
+    <lat>22.370734702091</lat>
+    <long>114.17788754053</long>
+    <name_sc>田心村, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001028</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港澳碼頭, 干諾道中</name_tc>
+    <name_en>Macau Ferry, Connaught Road Central</name_en>
+    <lat>22.287714882091</lat>
+    <long>114.15133682053</long>
+    <name_sc>港澳码头, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001046</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環街市, 德輔道中</name_tc>
+    <name_en>Central Market, Des Voeux Road Central</name_en>
+    <lat>22.285207892091</lat>
+    <long>114.15517314053</long>
+    <name_sc>中环街市, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001025</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>皇后像廣場, 遮打道</name_tc>
+    <name_en>Statue Square, Chater Road</name_en>
+    <lat>22.281482342091</lat>
+    <long>114.16005494053</long>
+    <name_sc>皇后像广场, 遮打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001137</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>金鐘站, 金鐘道</name_tc>
+    <name_en>Admiralty Station, Queensway</name_en>
+    <lat>22.278348592091</lat>
+    <long>114.16493918053</long>
+    <name_sc>金钟站, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002427</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>軍器廠街, 軒尼詩道</name_tc>
+    <name_en>Arsenal Street, Hennessy Road</name_en>
+    <lat>22.277848662091</lat>
+    <long>114.16894462053</long>
+    <name_sc>军器厂街, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002432</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>菲林明道, 軒尼詩道</name_tc>
+    <name_en>Fleming Road, Hennessy Road</name_en>
+    <lat>22.277753192091</lat>
+    <long>114.17369502053</long>
+    <name_sc>菲林明道, 轩尼诗道</name_sc>
+  </Station>
+</Route>

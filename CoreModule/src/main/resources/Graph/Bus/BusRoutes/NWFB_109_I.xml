@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_109I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002994</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>何文田邨</name_tc>
+    <name_en>Ho Man Tin Estate</name_en>
+    <lat>22.317451822091</lat>
+    <long>114.18142469053</long>
+    <name_sc>何文田邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>003055</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>何文田廣場, 常富街</name_tc>
+    <name_en>Homantin Plaza, Sheung Foo Street</name_en>
+    <lat>22.316473202091</lat>
+    <long>114.18159041053</long>
+    <name_sc>何文田广场, 常富街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002721</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>迦密村街, 忠孝街</name_tc>
+    <name_en>Carmel Village Street, Chung Hau Street</name_en>
+    <lat>22.314439832091</lat>
+    <long>114.18061925053</long>
+    <name_sc>迦密村街, 忠孝街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002722</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>俊民苑, 忠孝街</name_tc>
+    <name_en>Chun Man Court, Chung Hau Street</name_en>
+    <lat>22.314417982091</lat>
+    <long>114.17788577053</long>
+    <name_sc>俊民苑, 忠孝街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002723</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>愛民邨</name_tc>
+    <name_en>Oi Man Estate</name_en>
+    <lat>22.312241432091</lat>
+    <long>114.17816807053</long>
+    <name_sc>爱民邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002995</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聖三一堂中學, 忠孝街</name_tc>
+    <name_en>Holy Trinity Church Secondary School, Chung Hau Street</name_en>
+    <lat>22.310311752091</lat>
+    <long>114.17992698053</long>
+    <name_sc>圣三一堂中学, 忠孝街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002996</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>忠孝街</name_tc>
+    <name_en>Chung Hau Street</name_en>
+    <lat>22.311273582091</lat>
+    <long>114.18230000053</long>
+    <name_sc>忠孝街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002997</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>信用街, 佛光街</name_tc>
+    <name_en>Shun Yung Street, Fat Kwong Street</name_en>
+    <lat>22.310391172091</lat>
+    <long>114.18441766053</long>
+    <name_sc>信用街, 佛光街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001415</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>平治街, 漆咸道北</name_tc>
+    <name_en>Ping Chi Street, Chatham Road North</name_en>
+    <lat>22.309564142091</lat>
+    <long>114.18459248053</long>
+    <name_sc>平治街, 漆咸道北</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001537</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海底隧道收費廣場</name_tc>
+    <name_en>Cross Harbour Tunnel Toll Plaza</name_en>
+    <lat>22.302678002091</lat>
+    <long>114.18065137053</long>
+    <name_sc>海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002558</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>跑馬地馬場, 摩理臣山道</name_tc>
+    <name_en>Happy Valley Racecourse, Morrison Hill Road</name_en>
+    <lat>22.275441072091</lat>
+    <long>114.18030536053</long>
+    <name_sc>跑马地马场, 摩理臣山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002487</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港華仁書院, 皇后大道東</name_tc>
+    <name_en>Wah Yan College Hong Kong, Queen's Road East</name_en>
+    <lat>22.274833802091</lat>
+    <long>114.17623997053</long>
+    <name_sc>香港华仁书院, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002569</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>胡忠大廈, 皇后大道東</name_tc>
+    <name_en>Wu Chung House, Queen's Road East</name_en>
+    <lat>22.274580512091</lat>
+    <long>114.17250642053</long>
+    <name_sc>胡忠大厦, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002488</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聯發街, 皇后大道東</name_tc>
+    <name_en>Lun Fat Street, Queen's Road East</name_en>
+    <lat>22.276100292091</lat>
+    <long>114.17002156053</long>
+    <name_sc>联发街, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002489</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太古廣場三座, 皇后大道東</name_tc>
+    <name_en>Three Pacific Place, Queen's Road East</name_en>
+    <lat>22.277274142091</lat>
+    <long>114.16820458053</long>
+    <name_sc>太古广场三座, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001141</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>高等法院, 金鐘道</name_tc>
+    <name_en>High Court, Queensway</name_en>
+    <lat>22.278413762091</lat>
+    <long>114.16387262053</long>
+    <name_sc>高等法院, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001053</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>滙豐總行大廈, 德輔道中</name_tc>
+    <name_en>HSBC Main Building, Des Voeux Road Central</name_en>
+    <lat>22.280739462091</lat>
+    <long>114.15905007053</long>
+    <name_sc>滙丰总行大厦, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001184</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環街市, 德輔道中</name_tc>
+    <name_en>Central Market, Des Voeux Road Central</name_en>
+    <lat>22.284417902091</lat>
+    <long>114.15575187053</long>
+    <name_sc>中环街市, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001027</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環 (港澳碼頭)</name_tc>
+    <name_en>Central (Macau Ferry)</name_en>
+    <lat>22.288274152091</lat>
+    <long>114.15042248053</long>
+    <name_sc>中环 (港澳码头)</name_sc>
+  </Station>
+</Route>

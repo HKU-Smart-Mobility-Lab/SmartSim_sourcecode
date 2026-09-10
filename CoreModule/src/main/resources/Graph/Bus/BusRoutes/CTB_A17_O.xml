@@ -1,0 +1,300 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_A17O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002389</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>深灣</name_tc>
+    <name_en>Sham Wan</name_en>
+    <lat>22.243326112091</lat>
+    <long>114.16413796053</long>
+    <name_sc>深湾</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>002390</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>南朗山道熟食市場, 南朗山道</name_tc>
+    <name_en>Nam Long Shan Road Cooked Food Market, Nam Long Shan Road</name_en>
+    <lat>22.247128452091</lat>
+    <long>114.16638027053</long>
+    <name_sc>南朗山道熟食市场, 南朗山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002383</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>業興街, 黃竹坑道</name_tc>
+    <name_en>Yip Hing Street, Wong Chuk Hang Road</name_en>
+    <lat>22.249540662091</lat>
+    <long>114.16811154053</long>
+    <name_sc>业兴街, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002225</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海洋公園</name_tc>
+    <name_en>Ocean Park</name_en>
+    <lat>22.247576642091</lat>
+    <long>114.17391579053</long>
+    <name_sc>海洋公园</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002221</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹坑老人服務綜合大樓, 南風道</name_tc>
+    <name_en>Wong Chuk Hang Complex for Elderly, Nam Fung Road</name_en>
+    <lat>22.250687422091</lat>
+    <long>114.17442024053</long>
+    <name_sc>黄竹坑老人服务综合大楼, 南风道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002218</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>深水灣道, 南風道</name_tc>
+    <name_en>Deep Water Bay Road, Nam Fung Road</name_en>
+    <lat>22.254161622091</lat>
+    <long>114.18497755053</long>
+    <name_sc>深水湾道, 南风道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002544</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大潭水塘道, 黃泥涌峽道</name_tc>
+    <name_en>Tai Tam Reservoir Road, Wong Nai Chung Gap Road</name_en>
+    <lat>22.257461242091</lat>
+    <long>114.19249610053</long>
+    <name_sc>大潭水塘道, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>002546</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>怡園, 黃泥涌峽道</name_tc>
+    <name_en>Woodland Heights, Wong Nai Chung Gap Road</name_en>
+    <lat>22.263140312091</lat>
+    <long>114.18575988053</long>
+    <name_sc>怡园, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>002960</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>箕璉閣, 藍塘道</name_tc>
+    <name_en>Green Lane Court, Blue Pool Road</name_en>
+    <lat>22.263250132091</lat>
+    <long>114.18936222053</long>
+    <name_sc>箕琏阁, 蓝塘道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002961</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>安慧苑, 藍塘道</name_tc>
+    <name_en>Envoy Garden, Blue Pool Road</name_en>
+    <lat>22.264590142091</lat>
+    <long>114.18874770053</long>
+    <name_sc>安慧苑, 蓝塘道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>002402</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>箕璉坊, 藍塘道</name_tc>
+    <name_en>Green Lane, Blue Pool Road</name_en>
+    <lat>22.265580672091</lat>
+    <long>114.18873205053</long>
+    <name_sc>箕琏坊, 蓝塘道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002492</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>桂芳街, 成和道</name_tc>
+    <name_en>Kwai Fong Street, Sing Woo Road</name_en>
+    <lat>22.266827182091</lat>
+    <long>114.18744416053</long>
+    <name_sc>桂芳街, 成和道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002493</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>山村道, 成和道</name_tc>
+    <name_en>Village Road, Sing Woo Road</name_en>
+    <lat>22.268295142091</lat>
+    <long>114.18647527053</long>
+    <name_sc>山村道, 成和道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002453</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>景光街</name_tc>
+    <name_en>King Kwong Street</name_en>
+    <lat>22.268939962091</lat>
+    <long>114.18483901053</long>
+    <name_sc>景光街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002552</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>養和醫院, 黃泥涌道</name_tc>
+    <name_en>Hong Kong Sanatorium and Hospital, Wong Nai Chung Road</name_en>
+    <lat>22.270151022091</lat>
+    <long>114.18267105053</long>
+    <name_sc>养和医院, 黄泥涌道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002486</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>錫克廟, 皇后大道東</name_tc>
+    <name_en>Khalsa Diwan Sikh Temple, Queen's Road East</name_en>
+    <lat>22.274802192091</lat>
+    <long>114.17851714053</long>
+    <name_sc>锡克庙, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002487</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港華仁書院, 皇后大道東</name_tc>
+    <name_en>Wah Yan College Hong Kong, Queen's Road East</name_en>
+    <lat>22.274833802091</lat>
+    <long>114.17623997053</long>
+    <name_sc>香港华仁书院, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002569</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>胡忠大廈, 皇后大道東</name_tc>
+    <name_en>Wu Chung House, Queen's Road East</name_en>
+    <lat>22.274580512091</lat>
+    <long>114.17250642053</long>
+    <name_sc>胡忠大厦, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002488</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聯發街, 皇后大道東</name_tc>
+    <name_en>Lun Fat Street, Queen's Road East</name_en>
+    <lat>22.276100292091</lat>
+    <long>114.17002156053</long>
+    <name_sc>联发街, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002489</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太古廣場三座, 皇后大道東</name_tc>
+    <name_en>Three Pacific Place, Queen's Road East</name_en>
+    <lat>22.277274142091</lat>
+    <long>114.16820458053</long>
+    <name_sc>太古广场三座, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001140</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太古廣場, 金鐘道</name_tc>
+    <name_en>Pacific Place, Queensway</name_en>
+    <lat>22.278070732091</lat>
+    <long>114.16486695053</long>
+    <name_sc>太古广场, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001034</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>砵典乍街, 干諾道中</name_tc>
+    <name_en>Pottinger Street, Connaught Road Central</name_en>
+    <lat>22.283587582091</lat>
+    <long>114.15730419053</long>
+    <name_sc>砵典乍街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001628</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.305020162091</lat>
+    <long>114.15920401053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001853</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>青嶼幹線巴士轉乘站</name_tc>
+    <name_en>Lantau Link Bus-Bus Interchange</name_en>
+    <lat>22.338232802091</lat>
+    <long>114.04196854053</long>
+    <name_sc>青屿干线巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>003550</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港珠澳大橋旅檢大樓</name_tc>
+    <name_en>HZMB Passenger Clearance Building</name_en>
+    <lat>22.317023822091</lat>
+    <long>113.95084021053</long>
+    <name_sc>港珠澳大桥旅检大楼</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>002714</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場 (1 號客運大樓)</name_tc>
+    <name_en>Airport (Terminal One)</name_en>
+    <lat>22.315439732091</lat>
+    <long>113.93622731053</long>
+    <name_sc>机场 (1 号客运大楼)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001837</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場 (地面運輸中心)</name_tc>
+    <name_en>Airport (Ground Transportation Centre)</name_en>
+    <lat>22.314155382091</lat>
+    <long>113.93690708053</long>
+    <name_sc>机场 (地面运输中心)</name_sc>
+  </Station>
+</Route>

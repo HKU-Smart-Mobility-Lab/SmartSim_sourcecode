@@ -1,0 +1,355 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_14I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002400</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>赤柱炮台, 黃麻角道</name_tc>
+    <name_en>Stanley Fort, Wong Ma Kok Road</name_en>
+    <lat>22.205280632091</lat>
+    <long>114.21435139053</long>
+    <name_sc>赤柱炮台, 黄麻角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002937</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>斜炮頂, 黃麻角道</name_tc>
+    <name_en>Che Pau Teng, Wong Ma Kok Road</name_en>
+    <lat>22.206058122091</lat>
+    <long>114.21397032053</long>
+    <name_sc>斜炮顶, 黄麻角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002579</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富豪海灣, 黃麻角道</name_tc>
+    <name_en>Regalia Bay, Wong Ma Kok Road</name_en>
+    <lat>22.207667162091</lat>
+    <long>114.21351468053</long>
+    <name_sc>富豪海湾, 黄麻角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002385</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聖士提反書院附屬小學, 黃麻角道</name_tc>
+    <name_en>St. Stephen's College Preparatory School, Wong Ma Kok Road</name_en>
+    <lat>22.212419072091</lat>
+    <long>114.21665931053</long>
+    <name_sc>圣士提反书院附属小学, 黄麻角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002360</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鄧肇堅運動場, 黃麻角道</name_tc>
+    <name_en>Tang Shiu Kin Sports Field, Wong Ma Kok Road</name_en>
+    <lat>22.216834092091</lat>
+    <long>114.21384755053</long>
+    <name_sc>邓肇坚运动场, 黄麻角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002303</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港航海學校, 東頭灣道</name_tc>
+    <name_en>Hong Kong Sea School, Tung Tau Wan Road</name_en>
+    <lat>22.218215302091</lat>
+    <long>114.21414073053</long>
+    <name_sc>香港航海学校, 东头湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002304</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聖士提反書院, 東頭灣道</name_tc>
+    <name_en>St. Stephen's College, Tung Tau Wan Road</name_en>
+    <lat>22.216554552091</lat>
+    <long>114.21725399053</long>
+    <name_sc>圣士提反书院, 东头湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002305</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>赤柱監獄, 東頭灣道</name_tc>
+    <name_en>Stanley Prison, Tung Tau Wan Road</name_en>
+    <lat>22.215506742091</lat>
+    <long>114.21766010053</long>
+    <name_sc>赤柱监狱, 东头湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002302</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聖士提反書院, 東頭灣道</name_tc>
+    <name_en>St. Stephen's College, Tung Tau Wan Road</name_en>
+    <lat>22.216536362091</lat>
+    <long>114.21719449053</long>
+    <name_sc>圣士提反书院, 东头湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002275</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>赤柱警署, 赤柱村道</name_tc>
+    <name_en>Stanley Police Station, Stanley Village Road</name_en>
+    <lat>22.218519742091</lat>
+    <long>114.21301176053</long>
+    <name_sc>赤柱警署, 赤柱村道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002378</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>赤柱廣場</name_tc>
+    <name_en>Stanley Plaza</name_en>
+    <lat>22.220223252091</lat>
+    <long>114.20920230053</long>
+    <name_sc>赤柱广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002387</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>馬坑邨駿馬樓, 環角道</name_tc>
+    <name_en>Chun Ma House Ma Hang Estate, Cape Road</name_en>
+    <lat>22.222205242091</lat>
+    <long>114.20584898053</long>
+    <name_sc>马坑邨骏马楼, 环角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002175</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>馬坑邨觀馬樓, 環角道</name_tc>
+    <name_en>Koon Ma House Ma Hang Estate, Cape Road</name_en>
+    <lat>22.220581052091</lat>
+    <long>114.20669370053</long>
+    <name_sc>马坑邨观马楼, 环角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002278</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>赤柱崗道, 赤柱村道</name_tc>
+    <name_en>Stanley Mound Road, Stanley Village Road</name_en>
+    <lat>22.221785752091</lat>
+    <long>114.21114294053</long>
+    <name_sc>赤柱岗道, 赤柱村道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002279</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>赤柱灘道, 赤柱村道</name_tc>
+    <name_en>Stanley Beach Road, Stanley Village Road</name_en>
+    <lat>22.224033782091</lat>
+    <long>114.21335388053</long>
+    <name_sc>赤柱滩道, 赤柱村道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002282</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>輝百苑, 大潭道</name_tc>
+    <name_en>Faber Villa, Tai Tam Road</name_en>
+    <lat>22.225645112091</lat>
+    <long>114.21572025053</long>
+    <name_sc>辉百苑, 大潭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>002283</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>曼克頓花園, 大潭道</name_tc>
+    <name_en>The Manhattan, Tai Tam Road</name_en>
+    <lat>22.228602102091</lat>
+    <long>114.21770422053</long>
+    <name_sc>曼克顿花园, 大潭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>002286</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>龜背灣, 大潭道</name_tc>
+    <name_en>Turtle Cove, Tai Tam Road</name_en>
+    <lat>22.235610432091</lat>
+    <long>114.22277786053</long>
+    <name_sc>龟背湾, 大潭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>002287</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大潭郊野公園, 大潭道</name_tc>
+    <name_en>Tai Tam Country Park, Tai Tam Road</name_en>
+    <lat>22.240152462091</lat>
+    <long>114.22134076053</long>
+    <name_sc>大潭郊野公园, 大潭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>002288</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大潭水塘 (南), 大潭道</name_tc>
+    <name_en>Tai Tam Reservoir (South), Tai Tam Road</name_en>
+    <lat>22.242812552091</lat>
+    <long>114.22192341053</long>
+    <name_sc>大潭水塘 (南), 大潭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>002293</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大潭水塘 (北), 大潭道</name_tc>
+    <name_en>Tai Tam Reservoir (North), Tai Tam Road</name_en>
+    <lat>22.246545802091</lat>
+    <long>114.22117045053</long>
+    <name_sc>大潭水塘 (北), 大潭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>002289</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>石澳道, 大潭道</name_tc>
+    <name_en>Shek O Road, Tai Tam Road</name_en>
+    <lat>22.256907952091</lat>
+    <long>114.22807111053</long>
+    <name_sc>石澳道, 大潭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>001321</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>女童軍訓練中心, 大潭道</name_tc>
+    <name_en>Girl Guides Cecilia Mar Venture House, Tai Tam Road</name_en>
+    <lat>22.263971382091</lat>
+    <long>114.23059713053</long>
+    <name_sc>女童军训练中心, 大潭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>001322</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山翠苑, 大潭道</name_tc>
+    <name_en>Shan Tsui Court, Tai Tam Road</name_en>
+    <lat>22.269012232091</lat>
+    <long>114.23272045053</long>
+    <name_sc>山翠苑, 大潭道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>001232</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>筲箕灣東官立中學, 柴灣道</name_tc>
+    <name_en>Shau Kei Wan East Government Secondary School, Chai Wan Road</name_en>
+    <lat>22.272471812091</lat>
+    <long>114.23263770053</long>
+    <name_sc>筲箕湾东官立中学, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>26</seq>
+    <stop>001233</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>阿公岩道, 柴灣道</name_tc>
+    <name_en>A Kung Ngam Road, Chai Wan Road</name_en>
+    <lat>22.274719782091</lat>
+    <long>114.23085406053</long>
+    <name_sc>阿公岩道, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>27</seq>
+    <stop>001300</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南安里, 筲箕灣道</name_tc>
+    <name_en>Nam On Lane, Shau Kei Wan Road</name_en>
+    <lat>22.277420312091</lat>
+    <long>114.22717089053</long>
+    <name_sc>南安里, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>28</seq>
+    <stop>001301</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新成街, 筲箕灣道</name_tc>
+    <name_en>Sun Sing Street, Shau Kei Wan Road</name_en>
+    <lat>22.278724872091</lat>
+    <long>114.22622512053</long>
+    <name_sc>新成街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>29</seq>
+    <stop>001302</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海晏街, 筲箕灣道</name_tc>
+    <name_en>Hoi An Street, Shau Kei Wan Road</name_en>
+    <lat>22.280716692091</lat>
+    <long>114.22345551053</long>
+    <name_sc>海晏街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>30</seq>
+    <stop>001303</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西灣河文娛中心, 筲箕灣道</name_tc>
+    <name_en>Sai Wan Ho Civic Centre, Shau Kei Wan Road</name_en>
+    <lat>22.281794772091</lat>
+    <long>114.22202073053</long>
+    <name_sc>西湾河文娱中心, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>31</seq>
+    <stop>001313</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太康樓, 太康街</name_tc>
+    <name_en>Tai Hong House, Tai Hong Street</name_en>
+    <lat>22.283340892091</lat>
+    <long>114.22177946053</long>
+    <name_sc>太康楼, 太康街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>32</seq>
+    <stop>003155</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西灣河 (嘉亨灣)</name_tc>
+    <name_en>Sai Wan Ho (Grand Promenade)</name_en>
+    <lat>22.284739002091</lat>
+    <long>114.22425488053</long>
+    <name_sc>西湾河 (嘉亨湾)</name_sc>
+  </Station>
+</Route>

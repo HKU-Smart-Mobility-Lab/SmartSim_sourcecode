@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_797MI" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002921</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大赤沙消防局, 駿日街</name_tc>
+    <name_en>Tai Chik Sha Fire Station, Chun Yat Street</name_en>
+    <lat>22.289449782091</lat>
+    <long>114.27314272053</long>
+    <name_sc>大赤沙消防局, 骏日街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002922</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>駿日街</name_tc>
+    <name_en>Chun Yat Street</name_en>
+    <lat>22.286971392091</lat>
+    <long>114.27149158053</long>
+    <name_sc>骏日街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002923</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳工業邨</name_tc>
+    <name_en>Tseung Kwan O Industrial Estate</name_en>
+    <lat>22.283136342091</lat>
+    <long>114.27035346053</long>
+    <name_sc>将军澳工业邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002924</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>駿宏街</name_tc>
+    <name_en>Chun Wang Street</name_en>
+    <lat>22.282010352091</lat>
+    <long>114.27278649053</long>
+    <name_sc>骏宏街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>003298</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>駿昌街, 環保大道</name_tc>
+    <name_en>Chun Cheong Street, Wan Po Road</name_en>
+    <lat>22.288384572091</lat>
+    <long>114.27464860053</long>
+    <name_sc>骏昌街, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002928</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>日出康城領都, 環保大道</name_tc>
+    <name_en>Le Prestige LOHAS Park, Wan Po Road</name_en>
+    <lat>22.294212732091</lat>
+    <long>114.27339453053</long>
+    <name_sc>日出康城领都, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002929</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>日出康城首都, 環保大道</name_tc>
+    <name_en>The Capitol LOHAS Park, Wan Po Road</name_en>
+    <lat>22.296755222091</lat>
+    <long>114.27266472053</long>
+    <name_sc>日出康城首都, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>003751</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>消防及救護學院, 百勝角路</name_tc>
+    <name_en>Fire and Ambulance Services Academy, Pak Shing Kok Road</name_en>
+    <lat>22.305581072091</lat>
+    <long>114.27472740053</long>
+    <name_sc>消防及救护学院, 百胜角路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002930</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>百勝角, 環保大道</name_tc>
+    <name_en>Pak Shing Kok, Wan Po Road</name_en>
+    <lat>22.303469562091</lat>
+    <long>114.27138882053</long>
+    <name_sc>百胜角, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>003161</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>清水灣半島, 環保大道</name_tc>
+    <name_en>Oscar by the Sea, Wan Po Road</name_en>
+    <lat>22.307916562091</lat>
+    <long>114.26788629053</long>
+    <name_sc>清水湾半岛, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002918</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳站</name_tc>
+    <name_en>Tseung Kwan O Station</name_en>
+    <lat>22.308567362091</lat>
+    <long>114.26004574053</long>
+    <name_sc>将军澳站</name_sc>
+  </Station>
+</Route>

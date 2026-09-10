@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_B7O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003720</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>上水 (寶運路)</name_tc>
+    <name_en>Sheung Shui (Po Wan Road)</name_en>
+    <lat>22.506995082091</lat>
+    <long>114.12359107053</long>
+    <name_sc>上水 (宝运路)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003721</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>鳳南路花園, 馬會道</name_tc>
+    <name_en>Fung Nam Road Garden, Jockey Club Road</name_en>
+    <lat>22.507238272091</lat>
+    <long>114.12786327053</long>
+    <name_sc>凤南路花园, 马会道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003722</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北區運動場, 馬會道</name_tc>
+    <name_en>North District Sports Ground, Jockey Club Road</name_en>
+    <lat>22.504685522091</lat>
+    <long>114.13023850053</long>
+    <name_sc>北区运动场, 马会道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>003723</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>心誠中學, 馬會道</name_tc>
+    <name_en>Fanling Lutheran Secondary School, Jockey Club Road</name_en>
+    <lat>22.498753682091</lat>
+    <long>114.13744174053</long>
+    <name_sc>心诚中学, 马会道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>003724</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>粉嶺站, 粉嶺車站路</name_tc>
+    <name_en>Fanling Station, Fanling Station Road</name_en>
+    <lat>22.491602482091</lat>
+    <long>114.14028961053</long>
+    <name_sc>粉岭站, 粉岭车站路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003725</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>塘坑, 馬會道</name_tc>
+    <name_en>Tong Hang, Jockey Club Road</name_en>
+    <lat>22.490407122091</lat>
+    <long>114.14610550053</long>
+    <name_sc>塘坑, 马会道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003714</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香園圍口岸</name_tc>
+    <name_en>Heung Yuen Wai Port</name_en>
+    <lat>22.552058932091</lat>
+    <long>114.15381957053</long>
+    <name_sc>香园围口岸</name_sc>
+  </Station>
+</Route>

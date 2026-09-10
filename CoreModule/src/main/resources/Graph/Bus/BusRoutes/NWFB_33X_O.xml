@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_33XO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002392</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>數碼港</name_tc>
+    <name_en>Cyberport</name_en>
+    <lat>22.261996412091</lat>
+    <long>114.13067455053</long>
+    <name_sc>数码港</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002393</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>數碼港三座, 數碼港道</name_tc>
+    <name_en>Cyberport 3, Cyberport Road</name_en>
+    <lat>22.259657562091</lat>
+    <long>114.13261742053</long>
+    <name_sc>数码港三座, 数码港道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002394</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>貝沙灣, 數碼港道</name_tc>
+    <name_en>Residence Bel-Air, Cyberport Road</name_en>
+    <lat>22.256625312091</lat>
+    <long>114.13276861053</long>
+    <name_sc>贝沙湾, 数码港道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002697</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>貝沙灣南灣, 數碼港道</name_tc>
+    <name_en>Bel-Air on the Peak, Cyberport Road</name_en>
+    <lat>22.255283702091</lat>
+    <long>114.13365031053</long>
+    <name_sc>贝沙湾南湾, 数码港道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002317</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>域多利道分區電力站, 域多利道</name_tc>
+    <name_en>Victoria Road Zone Sub-station, Victoria Road</name_en>
+    <lat>22.256137482091</lat>
+    <long>114.13533141053</long>
+    <name_sc>域多利道分区电力站, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002680</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華翠街</name_tc>
+    <name_en>Wah Chui Street</name_en>
+    <lat>22.255138602091</lat>
+    <long>114.13607730053</long>
+    <name_sc>华翠街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002339</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華富邨華生樓, 華富道</name_tc>
+    <name_en>Wah Sang House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.252877362091</lat>
+    <long>114.13596269053</long>
+    <name_sc>华富邨华生楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002340</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華富邨華泰樓, 華富道</name_tc>
+    <name_en>Wah Tai House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.251814702091</lat>
+    <long>114.13621962053</long>
+    <name_sc>华富邨华泰楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002342</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華富邨華安樓, 華富道</name_tc>
+    <name_en>Wah On House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.251818402091</lat>
+    <long>114.13866375053</long>
+    <name_sc>华富邨华安楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002226</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>余振強紀念第二中學, 薄扶林道</name_tc>
+    <name_en>Yu Chun Keung Memorial College No.2, Pok Fu Lam Road</name_en>
+    <lat>22.256090272091</lat>
+    <long>114.13753478053</long>
+    <name_sc>余振强纪念第二中学, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002183</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>置富徑, 置富道</name_tc>
+    <name_en>Chi Fu Close, Chi Fu Road</name_en>
+    <lat>22.255735372091</lat>
+    <long>114.13843539053</long>
+    <name_sc>置富径, 置富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002184</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>置富花園 1- 7 座, 置富道</name_tc>
+    <name_en>Block 1- 7 Chi Fu Fa Yuen, Chi Fu Road</name_en>
+    <lat>22.255954222091</lat>
+    <long>114.13974633053</long>
+    <name_sc>置富花园 1- 7 座, 置富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002185</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>置富南區廣場, 置富道</name_tc>
+    <name_en>Chi Fu Landmark, Chi Fu Road</name_en>
+    <lat>22.257587032091</lat>
+    <long>114.13938413053</long>
+    <name_sc>置富南区广场, 置富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002187</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>置富花園網球場, 置富道</name_tc>
+    <name_en>Chi Fu Fa Yuen Tennis Court, Chi Fu Road</name_en>
+    <lat>22.259081792091</lat>
+    <long>114.13754534053</long>
+    <name_sc>置富花园网球场, 置富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002227</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>薄扶林村, 薄扶林道</name_tc>
+    <name_en>Pok Fu Lam Village, Pok Fu Lam Road</name_en>
+    <lat>22.260643072091</lat>
+    <long>114.13612199053</long>
+    <name_sc>薄扶林村, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002231</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>瑪麗醫院, 薄扶林道</name_tc>
+    <name_en>Queen Mary Hospital, Pok Fu Lam Road</name_en>
+    <lat>22.269072732091</lat>
+    <long>114.13063329053</long>
+    <name_sc>玛丽医院, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001111</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蒲飛路, 薄扶林道</name_tc>
+    <name_en>Pokfield Road, Pok Fu Lam Road</name_en>
+    <lat>22.282022522091</lat>
+    <long>114.13223321053</long>
+    <name_sc>蒲飞路, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001112</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>何東夫人堂, 薄扶林道</name_tc>
+    <name_en>Lady Ho Tung Hall, Pok Fu Lam Road</name_en>
+    <lat>22.283611332091</lat>
+    <long>114.13295982053</long>
+    <name_sc>何东夫人堂, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001113</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港大學百周年校園, 薄扶林道</name_tc>
+    <name_en>HKU Centennial Campus, Pok Fu Lam Road</name_en>
+    <lat>22.284286232091</lat>
+    <long>114.13491292053</long>
+    <name_sc>香港大学百周年校园, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001255</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>渣華道市政大廈, 渣華道</name_tc>
+    <name_en>Java Road Complex, Java Road</name_en>
+    <lat>22.292203912091</lat>
+    <long>114.19948901053</long>
+    <name_sc>渣华道市政大厦, 渣华道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>001257</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>電照街, 渣華道</name_tc>
+    <name_en>Tin Chiu Street, Java Road</name_en>
+    <lat>22.292829302091</lat>
+    <long>114.20250688053</long>
+    <name_sc>电照街, 渣华道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>001265</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>健康村, 英皇道</name_tc>
+    <name_en>Healthy Village, King's Road</name_en>
+    <lat>22.292089592091</lat>
+    <long>114.20652344053</long>
+    <name_sc>健康村, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>002677</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>模範邨, 英皇道</name_tc>
+    <name_en>Model Housing Estate, King's Road</name_en>
+    <lat>22.291670382091</lat>
+    <long>114.20785144053</long>
+    <name_sc>模范邨, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>001267</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北角官立小學, 英皇道</name_tc>
+    <name_en>North Point Government Primary School, King's Road</name_en>
+    <lat>22.288825782091</lat>
+    <long>114.20986716053</long>
+    <name_sc>北角官立小学, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>001268</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新威園, 英皇道</name_tc>
+    <name_en>Sunway Gardens, King's Road</name_en>
+    <lat>22.285544382091</lat>
+    <long>114.21133814053</long>
+    <name_sc>新威园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>26</seq>
+    <stop>001269</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>惠安苑, 英皇道</name_tc>
+    <name_en>Westlands Gardens, King's Road</name_en>
+    <lat>22.284763112091</lat>
+    <long>114.21319278053</long>
+    <name_sc>惠安苑, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>27</seq>
+    <stop>001270</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太古城中心, 英皇道</name_tc>
+    <name_en>Cityplaza, King's Road</name_en>
+    <lat>22.285287892091</lat>
+    <long>114.21758355053</long>
+    <name_sc>太古城中心, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>28</seq>
+    <stop>001313</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太康樓, 太康街</name_tc>
+    <name_en>Tai Hong House, Tai Hong Street</name_en>
+    <lat>22.283340892091</lat>
+    <long>114.22177946053</long>
+    <name_sc>太康楼, 太康街</name_sc>
+  </Station>
+</Route>

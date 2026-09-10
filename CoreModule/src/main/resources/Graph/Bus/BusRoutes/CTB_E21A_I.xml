@@ -1,0 +1,388 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_E21AI" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001870</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>逸東邨</name_tc>
+    <name_en>Yat Tung Estate</name_en>
+    <lat>22.282151552091</lat>
+    <long>113.93563099053</long>
+    <name_sc>逸东邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001873</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北大嶼山醫院, 松仁路</name_tc>
+    <name_en>North Lantau Hospital, Chung Yan Road</name_en>
+    <lat>22.281766192091</lat>
+    <long>113.93885738053</long>
+    <name_sc>北大屿山医院, 松仁路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003566</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>滿東邨滿和樓, 裕東路</name_tc>
+    <name_en>Mun Wo House Mun Tung Estate, Yu Tung Road</name_en>
+    <lat>22.278489682091</lat>
+    <long>113.93261685053</long>
+    <name_sc>满东邨满和楼, 裕东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>003567</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>逸東邨福逸樓, 裕東路</name_tc>
+    <name_en>Fuk Yat House Yat Tung Estate, Yu Tung Road</name_en>
+    <lat>22.278840262091</lat>
+    <long>113.93311479053</long>
+    <name_sc>逸东邨福逸楼, 裕东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>003568</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>逸東邨雍逸樓, 裕東路</name_tc>
+    <name_en>Yung Yat House Yat Tung Estate, Yu Tung Road</name_en>
+    <lat>22.279709982091</lat>
+    <long>113.93713059053</long>
+    <name_sc>逸东邨雍逸楼, 裕东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001856</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東涌消防局, 順東路</name_tc>
+    <name_en>Tung Chung Fire Station, Shun Tung Road</name_en>
+    <lat>22.286159532091</lat>
+    <long>113.94102948053</long>
+    <name_sc>东涌消防局, 顺东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001855</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東堤灣畔, 順東路</name_tc>
+    <name_en>Tung Chung Crescent, Shun Tung Road</name_en>
+    <lat>22.287329312091</lat>
+    <long>113.93922233053</long>
+    <name_sc>东堤湾畔, 顺东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001875</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東涌發展碼頭</name_tc>
+    <name_en>Tung Chung Development Pier</name_en>
+    <lat>22.293753002091</lat>
+    <long>113.94056897053</long>
+    <name_sc>东涌发展码头</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001876</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海堤灣畔, 惠東路</name_tc>
+    <name_en>Seaview Crescent, Wai Tung Road</name_en>
+    <lat>22.292666082091</lat>
+    <long>113.94342698053</long>
+    <name_sc>海堤湾畔, 惠东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001878</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>藍天海岸, 文東路</name_tc>
+    <name_en>Coastal Skyline, Man Tung Road</name_en>
+    <lat>22.290875862091</lat>
+    <long>113.94592407053</long>
+    <name_sc>蓝天海岸, 文东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001880</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>映灣園二期, 文東路</name_tc>
+    <name_en>Caribbean Coast Phase 2, Man Tung Road</name_en>
+    <lat>22.291896912091</lat>
+    <long>113.95009960053</long>
+    <name_sc>映湾园二期, 文东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001882</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>映灣園一期, 文東路</name_tc>
+    <name_en>Caribbean Coast Phase 1, Man Tung Road</name_en>
+    <lat>22.293375402091</lat>
+    <long>113.95181383053</long>
+    <name_sc>映湾园一期, 文东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003452</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>昇薈, 迎東路</name_tc>
+    <name_en>The Visionary, Ying Tung Road</name_en>
+    <lat>22.295825692091</lat>
+    <long>113.95194844053</long>
+    <name_sc>昇荟, 迎东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003453</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>迎東邨</name_tc>
+    <name_en>Ying Tung Estate</name_en>
+    <lat>22.297217432091</lat>
+    <long>113.95343539053</long>
+    <name_sc>迎东邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003443</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>迎禧路</name_tc>
+    <name_en>Ying Hei Road</name_en>
+    <lat>22.294402432091</lat>
+    <long>113.95045893053</long>
+    <name_sc>迎禧路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001854</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>青嶼幹線巴士轉乘站</name_tc>
+    <name_en>Lantau Link Bus-Bus Interchange</name_en>
+    <lat>22.339339292091</lat>
+    <long>114.04211697053</long>
+    <name_sc>青屿干线巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002032</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葵涌交匯處, 葵涌道</name_tc>
+    <name_en>Kwai Chung Interchange, Kwai Chung Road</name_en>
+    <lat>22.339966322091</lat>
+    <long>114.13238725053</long>
+    <name_sc>葵涌交汇处, 葵涌道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001435</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>美孚, 長沙灣道</name_tc>
+    <name_en>Mei Foo, Cheung Sha Wan Road</name_en>
+    <lat>22.337474962091</lat>
+    <long>114.14038907053</long>
+    <name_sc>美孚, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001436</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>荔枝角站, 長沙灣道</name_tc>
+    <name_en>Lai Chi Kok Station, Cheung Sha Wan Road</name_en>
+    <lat>22.337482972091</lat>
+    <long>114.14837354053</long>
+    <name_sc>荔枝角站, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001437</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>昌華街, 長沙灣道</name_tc>
+    <name_en>Cheung Wah Street, Cheung Sha Wan Road</name_en>
+    <lat>22.338601292091</lat>
+    <long>114.15198567053</long>
+    <name_sc>昌华街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001438</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>長沙灣站, 長沙灣道</name_tc>
+    <name_en>Cheung Sha Wan Station, Cheung Sha Wan Road</name_en>
+    <lat>22.335872122091</lat>
+    <long>114.15580727053</long>
+    <name_sc>长沙湾站, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001442</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>怡閣苑, 長沙灣道</name_tc>
+    <name_en>Yee Kok Court, Cheung Sha Wan Road</name_en>
+    <lat>22.332844652091</lat>
+    <long>114.15969853053</long>
+    <name_sc>怡阁苑, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001802</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>欽州街, 長沙灣道</name_tc>
+    <name_en>Yen Chow Street, Cheung Sha Wan Road</name_en>
+    <lat>22.331232942091</lat>
+    <long>114.16177790053</long>
+    <name_sc>钦州街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001445</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>深水埗站, 長沙灣道</name_tc>
+    <name_en>Sham Shui Po Station, Cheung Sha Wan Road</name_en>
+    <lat>22.330131342091</lat>
+    <long>114.16319624053</long>
+    <name_sc>深水埗站, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001446</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹街, 長沙灣道</name_tc>
+    <name_en>Wong Chuk Street, Cheung Sha Wan Road</name_en>
+    <lat>22.328880872091</lat>
+    <long>114.16481636053</long>
+    <name_sc>黄竹街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001770</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>旺角警署, 彌敦道</name_tc>
+    <name_en>Mong Kok Police Station, Nathan Road</name_en>
+    <lat>22.324568192091</lat>
+    <long>114.16836400053</long>
+    <name_sc>旺角警署, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>002849</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西洋菜南街</name_tc>
+    <name_en>Sai Yeung Choi Street South</name_en>
+    <lat>22.320571512091</lat>
+    <long>114.16975671053</long>
+    <name_sc>西洋菜南街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>002717</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>嘉道理道, 亞皆老街</name_tc>
+    <name_en>Kadoorie Avenue, Argyle Street</name_en>
+    <lat>22.320311822091</lat>
+    <long>114.17432683053</long>
+    <name_sc>嘉道理道, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>002718</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中華電力公司, 亞皆老街</name_tc>
+    <name_en>CLP Power, Argyle Street</name_en>
+    <lat>22.320606122091</lat>
+    <long>114.17577330053</long>
+    <name_sc>中华电力公司, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>001626</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>萬基大廈, 窩打老道</name_tc>
+    <name_en>Man Kee Mansion, Waterloo Road</name_en>
+    <lat>22.320013062091</lat>
+    <long>114.17668017053</long>
+    <name_sc>万基大厦, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>002719</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>培正中學, 培正道</name_tc>
+    <name_en>Pui Ching Middle School, Pui Ching Road</name_en>
+    <lat>22.318136222091</lat>
+    <long>114.17641017053</long>
+    <name_sc>培正中学, 培正道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>002720</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>何文田廣場, 佛光街</name_tc>
+    <name_en>Homantin Plaza, Fat Kwong Street</name_en>
+    <lat>22.315553692091</lat>
+    <long>114.18151944053</long>
+    <name_sc>何文田广场, 佛光街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>002721</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>迦密村街, 忠孝街</name_tc>
+    <name_en>Carmel Village Street, Chung Hau Street</name_en>
+    <lat>22.314439832091</lat>
+    <long>114.18061925053</long>
+    <name_sc>迦密村街, 忠孝街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>002722</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>俊民苑, 忠孝街</name_tc>
+    <name_en>Chun Man Court, Chung Hau Street</name_en>
+    <lat>22.314417982091</lat>
+    <long>114.17788577053</long>
+    <name_sc>俊民苑, 忠孝街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>002723</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>愛民邨</name_tc>
+    <name_en>Oi Man Estate</name_en>
+    <lat>22.312241432091</lat>
+    <long>114.17816807053</long>
+    <name_sc>爱民邨</name_sc>
+  </Station>
+</Route>

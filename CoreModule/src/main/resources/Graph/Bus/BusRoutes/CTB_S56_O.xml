@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_S56O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001860</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東涌站</name_tc>
+    <name_en>Tung Chung Station</name_en>
+    <lat>22.289530742091</lat>
+    <long>113.94050290053</long>
+    <name_sc>东涌站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001875</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東涌發展碼頭</name_tc>
+    <name_en>Tung Chung Development Pier</name_en>
+    <lat>22.293753002091</lat>
+    <long>113.94056897053</long>
+    <name_sc>东涌发展码头</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001876</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海堤灣畔, 惠東路</name_tc>
+    <name_en>Seaview Crescent, Wai Tung Road</name_en>
+    <lat>22.292666082091</lat>
+    <long>113.94342698053</long>
+    <name_sc>海堤湾畔, 惠东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001878</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>藍天海岸, 文東路</name_tc>
+    <name_en>Coastal Skyline, Man Tung Road</name_en>
+    <lat>22.290875862091</lat>
+    <long>113.94592407053</long>
+    <name_sc>蓝天海岸, 文东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001880</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>映灣園二期, 文東路</name_tc>
+    <name_en>Caribbean Coast Phase 2, Man Tung Road</name_en>
+    <lat>22.291896912091</lat>
+    <long>113.95009960053</long>
+    <name_sc>映湾园二期, 文东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001882</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>映灣園一期, 文東路</name_tc>
+    <name_en>Caribbean Coast Phase 1, Man Tung Road</name_en>
+    <lat>22.293375402091</lat>
+    <long>113.95181383053</long>
+    <name_sc>映湾园一期, 文东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003452</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>昇薈, 迎東路</name_tc>
+    <name_en>The Visionary, Ying Tung Road</name_en>
+    <lat>22.295825692091</lat>
+    <long>113.95194844053</long>
+    <name_sc>昇荟, 迎东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003453</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>迎東邨</name_tc>
+    <name_en>Ying Tung Estate</name_en>
+    <lat>22.297217432091</lat>
+    <long>113.95343539053</long>
+    <name_sc>迎东邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003454</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>昇薈, 迎東路</name_tc>
+    <name_en>The Visionary, Ying Tung Road</name_en>
+    <lat>22.295579862091</lat>
+    <long>113.95211156053</long>
+    <name_sc>昇荟, 迎东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003443</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>迎禧路</name_tc>
+    <name_en>Ying Hei Road</name_en>
+    <lat>22.294402432091</lat>
+    <long>113.95045893053</long>
+    <name_sc>迎禧路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001846</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>飛機燃料庫, 觀景路</name_tc>
+    <name_en>Aviation Fuel Tank Farm, Scenic Road</name_en>
+    <lat>22.293374192091</lat>
+    <long>113.93210167053</long>
+    <name_sc>飞机燃料库, 观景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002657</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>國泰城 (東), 東岸路</name_tc>
+    <name_en>Cathay Pacific City (East), East Coast Road</name_en>
+    <lat>22.298727102091</lat>
+    <long>113.93468702053</long>
+    <name_sc>国泰城 (东), 东岸路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001832</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>二號檢查閘, 暢連路</name_tc>
+    <name_en>Gate House No.2, Cheong Lin Road</name_en>
+    <lat>22.310769292091</lat>
+    <long>113.93645407053</long>
+    <name_sc>二号检查闸, 畅连路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001833</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>一號客運大樓, 暢達路</name_tc>
+    <name_en>Terminal 1, Cheong Tat Road</name_en>
+    <lat>22.313054432091</lat>
+    <long>113.93705021053</long>
+    <name_sc>一号客运大楼, 畅达路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003395</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>一號客運大樓, 暢達路</name_tc>
+    <name_en>Terminal 1, Cheong Tat Road</name_en>
+    <lat>22.314692162091</lat>
+    <long>113.93649556053</long>
+    <name_sc>一号客运大楼, 畅达路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001834</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>暢達路</name_tc>
+    <name_en>Cheong Tat Road</name_en>
+    <lat>22.316924932091</lat>
+    <long>113.93566252053</long>
+    <name_sc>畅达路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001836</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富豪機場酒店,  暢達路</name_tc>
+    <name_en>Regal Airport Hotel, Cheong Tat Road</name_en>
+    <lat>22.319353342091</lat>
+    <long>113.93396777053</long>
+    <name_sc>富豪机场酒店,  畅达路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001847</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>飛機燃料庫, 觀景路</name_tc>
+    <name_en>Aviation Fuel Tank Farm, Scenic Road</name_en>
+    <lat>22.293103912091</lat>
+    <long>113.93217964053</long>
+    <name_sc>飞机燃料库, 观景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001860</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東涌站</name_tc>
+    <name_en>Tung Chung Station</name_en>
+    <lat>22.289530742091</lat>
+    <long>113.94050290053</long>
+    <name_sc>东涌站</name_sc>
+  </Station>
+</Route>

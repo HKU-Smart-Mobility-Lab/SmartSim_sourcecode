@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_45">
+  <Station>
+    <seq>1</seq>
+    <stopId>105</stopId>
+    <stopName_c>東涌港鐵站</stopName_c>
+    <stopName_s>东涌港铁站</stopName_s>
+    <stopName_e>Tung Chung MTR Station</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28961300</lat>
+    <lng>113.94021000</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>81</stopId>
+    <stopName_c>裕東苑</stopName_c>
+    <stopName_s>裕东苑</stopName_s>
+    <stopName_e>Yu Tung Court</stopName_e>
+    <stopLocation_c>順東路</stopLocation_c>
+    <stopLocation_s>顺东路</stopLocation_s>
+    <stopLocation_e>Shun Tung Road</stopLocation_e>
+    <lat>22.28607700</lat>
+    <lng>113.94160300</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>185</stopId>
+    <stopName_c>北大嶼山醫院(北行), 逸東邨美逸樓</stopName_c>
+    <stopName_s>北大屿山医院(北行), 逸东邨美逸楼</stopName_s>
+    <stopName_e>North Lantau Hospital (North Bound), Mei Yat House Yat Tung Estate</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.28129500</lat>
+    <lng>113.93882200</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>88</stopId>
+    <stopName_c>逸東邨居逸樓</stopName_c>
+    <stopName_s>逸东邨居逸楼</stopName_s>
+    <stopName_e>Kui Yat House, Yat Tung Estate</stopName_e>
+    <stopLocation_c>逸東街</stopLocation_c>
+    <stopLocation_s>逸东街</stopLocation_s>
+    <stopLocation_e>Yat Tung Street</stopLocation_e>
+    <lat>22.28236900</lat>
+    <lng>113.93657600</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>89</stopId>
+    <stopName_c>逸東邨</stopName_c>
+    <stopName_s>逸东邨</stopName_s>
+    <stopName_e>Yat Tung Estate</stopName_e>
+    <stopLocation_c>逸東街</stopLocation_c>
+    <stopLocation_s>逸东街</stopLocation_s>
+    <stopLocation_e>Yat Tung Street</stopLocation_e>
+    <lat>22.28205300</lat>
+    <lng>113.93586200</lng>
+  </Station>
+</Route>

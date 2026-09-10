@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_962CI" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001365</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新威園, 英皇道</name_tc>
+    <name_en>Sunway Gardens, King's Road</name_en>
+    <lat>22.285529212091</lat>
+    <long>114.21108139053</long>
+    <name_sc>新威园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003251</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北角官立小學, 英皇道</name_tc>
+    <name_en>North Point Government Primary School, King's Road</name_en>
+    <lat>22.288852392091</lat>
+    <long>114.20966772053</long>
+    <name_sc>北角官立小学, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001275</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>模範邨, 英皇道</name_tc>
+    <name_en>Model Housing Estate, King's Road</name_en>
+    <lat>22.291544482091</lat>
+    <long>114.20766679053</long>
+    <name_sc>模范邨, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001276</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>健康村, 英皇道</name_tc>
+    <name_en>Healthy Village, King's Road</name_en>
+    <lat>22.291912702091</lat>
+    <long>114.20634072053</long>
+    <name_sc>健康村, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001277</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>健威花園, 英皇道</name_tc>
+    <name_en>Healthy Gardens, King's Road</name_en>
+    <lat>22.291810122091</lat>
+    <long>114.20389006053</long>
+    <name_sc>健威花园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001279</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>琴行街, 英皇道</name_tc>
+    <name_en>Kam Hong Street, King's Road</name_en>
+    <lat>22.291204122091</lat>
+    <long>114.20095851053</long>
+    <name_sc>琴行街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001034</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>砵典乍街, 干諾道中</name_tc>
+    <name_en>Pottinger Street, Connaught Road Central</name_en>
+    <lat>22.283587582091</lat>
+    <long>114.15730419053</long>
+    <name_sc>砵典乍街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001628</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.305020162091</lat>
+    <long>114.15920401053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>002602</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>屯門官立中學, 屯興路</name_tc>
+    <name_en>Tuen Mun Government Secondary School, Tuen Hing Road</name_en>
+    <lat>22.390588082091</lat>
+    <long>113.97876309053</long>
+    <name_sc>屯门官立中学, 屯兴路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002041</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>恒順園, 青山公路</name_tc>
+    <name_en>Handsome Court, Castle Peak Road</name_en>
+    <lat>22.387779752091</lat>
+    <long>113.98070791053</long>
+    <name_sc>恒顺园, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>002031</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>恒豐園, 青山公路</name_tc>
+    <name_en>Harvest Garden, Castle Peak Road</name_en>
+    <lat>22.385143202091</lat>
+    <long>113.98101312053</long>
+    <name_sc>恒丰园, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001923</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>恒福花園, 海榮路</name_tc>
+    <name_en>Hanford Garden, Hoi Wing Road</name_en>
+    <lat>22.382707842091</lat>
+    <long>113.97628885053</long>
+    <name_sc>恒福花园, 海荣路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002035</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>屯門中央廣場, 海榮路</name_tc>
+    <name_en>Tuen Mun Central Square, Hoi Wing Road</name_en>
+    <lat>22.380858742091</lat>
+    <long>113.97201259053</long>
+    <name_sc>屯门中央广场, 海荣路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002013</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>湖景邨湖翠樓, 湖景路</name_tc>
+    <name_en>Wu Tsui House Wu King Estate, Wu King Road</name_en>
+    <lat>22.376449362091</lat>
+    <long>113.96640318053</long>
+    <name_sc>湖景邨湖翠楼, 湖景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002014</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>兆禧苑, 湖景路</name_tc>
+    <name_en>Siu Hei Court, Wu King Road</name_en>
+    <lat>22.374573632091</lat>
+    <long>113.96585984053</long>
+    <name_sc>兆禧苑, 湖景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002010</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>美樂花園, 湖翠路</name_tc>
+    <name_en>Melody Garden, Wu Chui Road</name_en>
+    <lat>22.375683882091</lat>
+    <long>113.96071665053</long>
+    <name_sc>美乐花园, 湖翠路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001934</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>兆山苑, 龍門路</name_tc>
+    <name_en>Siu Shan Court, Lung Mun Road</name_en>
+    <lat>22.378286152091</lat>
+    <long>113.96189048053</long>
+    <name_sc>兆山苑, 龙门路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001938</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新屯門中心, 龍門路</name_tc>
+    <name_en>Sun Tuen Mun Centre, Lung Mun Road</name_en>
+    <lat>22.382207632091</lat>
+    <long>113.96361226053</long>
+    <name_sc>新屯门中心, 龙门路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001939</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>龍門居</name_tc>
+    <name_en>Lung Mun Oasis</name_en>
+    <lat>22.385291022091</lat>
+    <long>113.96614866053</long>
+    <name_sc>龙门居</name_sc>
+  </Station>
+</Route>

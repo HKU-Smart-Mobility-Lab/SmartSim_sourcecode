@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_933I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001315</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港島民生書院, 太安街</name_tc>
+    <name_en>Munsang College (Hong Kong Island), Tai On Street</name_en>
+    <lat>22.283046192091</lat>
+    <long>114.22329985053</long>
+    <name_sc>港岛民生书院, 太安街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001367</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太富街, 筲箕灣道</name_tc>
+    <name_en>Tai Foo Street, Shau Kei Wan Road</name_en>
+    <lat>22.283156802091</lat>
+    <long>114.22094909053</long>
+    <name_sc>太富街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001288</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>康怡廣場, 康山道</name_tc>
+    <name_en>Kornhill Plaza, Kornhill Road</name_en>
+    <lat>22.284499762091</lat>
+    <long>114.21671745053</long>
+    <name_sc>康怡广场, 康山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001365</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新威園, 英皇道</name_tc>
+    <name_en>Sunway Gardens, King's Road</name_en>
+    <lat>22.285529212091</lat>
+    <long>114.21108139053</long>
+    <name_sc>新威园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>003251</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北角官立小學, 英皇道</name_tc>
+    <name_en>North Point Government Primary School, King's Road</name_en>
+    <lat>22.288852392091</lat>
+    <long>114.20966772053</long>
+    <name_sc>北角官立小学, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001275</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>模範邨, 英皇道</name_tc>
+    <name_en>Model Housing Estate, King's Road</name_en>
+    <lat>22.291544482091</lat>
+    <long>114.20766679053</long>
+    <name_sc>模范邨, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001276</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>健康村, 英皇道</name_tc>
+    <name_en>Healthy Village, King's Road</name_en>
+    <lat>22.291912702091</lat>
+    <long>114.20634072053</long>
+    <name_sc>健康村, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001277</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>健威花園, 英皇道</name_tc>
+    <name_en>Healthy Gardens, King's Road</name_en>
+    <lat>22.291810122091</lat>
+    <long>114.20389006053</long>
+    <name_sc>健威花园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001279</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>琴行街, 英皇道</name_tc>
+    <name_en>Kam Hong Street, King's Road</name_en>
+    <lat>22.291204122091</lat>
+    <long>114.20095851053</long>
+    <name_sc>琴行街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001033</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>皇后像廣場, 干諾道中</name_tc>
+    <name_en>Statue Square, Connaught Road Central</name_en>
+    <lat>22.281992192091</lat>
+    <long>114.16003822053</long>
+    <name_sc>皇后像广场, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001034</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>砵典乍街, 干諾道中</name_tc>
+    <name_en>Pottinger Street, Connaught Road Central</name_en>
+    <lat>22.283587582091</lat>
+    <long>114.15730419053</long>
+    <name_sc>砵典乍街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001628</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.305020162091</lat>
+    <long>114.15920401053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003419</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>龍德街, 德士古道</name_tc>
+    <name_en>Lung Tak Street, Texaco Road</name_en>
+    <lat>22.364933962091</lat>
+    <long>114.11515520053</long>
+    <name_sc>龙德街, 德士古道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003448</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聯仁街</name_tc>
+    <name_en>Luen Yan Street</name_en>
+    <lat>22.367867772091</lat>
+    <long>114.11784184053</long>
+    <name_sc>联仁街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001956</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>寶石大廈, 沙咀道</name_tc>
+    <name_en>Bo Shek Mansion, Sha Tsui Road</name_en>
+    <lat>22.368900362091</lat>
+    <long>114.11800009053</long>
+    <name_sc>宝石大厦, 沙咀道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001957</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>戴麟趾夫人診療所, 沙咀道</name_tc>
+    <name_en>Lady Trench Polyclinic, Sha Tsui Road</name_en>
+    <lat>22.370364432091</lat>
+    <long>114.11537611053</long>
+    <name_sc>戴麟趾夫人诊疗所, 沙咀道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001969</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>荃灣西站</name_tc>
+    <name_en>Tsuen Wan West Station</name_en>
+    <lat>22.367694422091</lat>
+    <long>114.11093076053</long>
+    <name_sc>荃湾西站</name_sc>
+  </Station>
+</Route>

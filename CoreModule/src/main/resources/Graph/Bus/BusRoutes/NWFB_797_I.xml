@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_797I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>003710</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>彩虹邨紅萼樓, 龍翔道</name_tc>
+    <name_en>Hung Ngok House Choi Hung Estate, Lung Cheung Road</name_en>
+    <lat>22.336943232091</lat>
+    <long>114.20627815053</long>
+    <name_sc>彩虹邨红萼楼, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001695</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鑽石山站, 龍翔道</name_tc>
+    <name_en>Diamond Hill Station, Lung Cheung Road</name_en>
+    <lat>22.339272392091</lat>
+    <long>114.20228739053</long>
+    <name_sc>钻石山站, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>003711</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>啟鑽苑啟湖閣, 彩虹道</name_tc>
+    <name_en>Kai Wu House Kai Chuen Court, Choi Hung Road</name_en>
+    <lat>22.338891462091</lat>
+    <long>114.20015307053</long>
+    <name_sc>启钻苑启湖阁, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>003284</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新蒲崗</name_tc>
+    <name_en>San Po Kong</name_en>
+    <lat>22.337631892091</lat>
+    <long>114.20138077053</long>
+    <name_sc>新蒲岗</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>003712</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大有街</name_tc>
+    <name_en>Tai Yau Street</name_en>
+    <lat>22.337420552091</lat>
+    <long>114.19824270053</long>
+    <name_sc>大有街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>003713</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>爵祿街</name_tc>
+    <name_en>Tseuk Luk Street</name_en>
+    <lat>22.335351332091</lat>
+    <long>114.19743282053</long>
+    <name_sc>爵禄街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002976</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>景泰街, 太子道東</name_tc>
+    <name_en>King Tai Street, Prince Edward Road East</name_en>
+    <lat>22.334041842091</lat>
+    <long>114.19883754053</long>
+    <name_sc>景泰街, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001829</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>彩虹邨, 太子道東</name_tc>
+    <name_en>Choi Hung Estate, Prince Edward Road East</name_en>
+    <lat>22.335344522091</lat>
+    <long>114.20407525053</long>
+    <name_sc>彩虹邨, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001503</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>坪石邨, 太子道東</name_tc>
+    <name_en>Ping Shek Estate, Prince Edward Road East</name_en>
+    <lat>22.333081342091</lat>
+    <long>114.20723458053</long>
+    <name_sc>坪石邨, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001773</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>臨華街, 宏照道</name_tc>
+    <name_en>Lam Wah Street, Wang Chiu Road</name_en>
+    <lat>22.323544232091</lat>
+    <long>114.20888965053</long>
+    <name_sc>临华街, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001655</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>常悅道</name_tc>
+    <name_en>Sheung Yuet Road</name_en>
+    <lat>22.321528602091</lat>
+    <long>114.20793837053</long>
+    <name_sc>常悅道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>003592</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>順業街, 偉業街</name_tc>
+    <name_en>Shun Yip Street, Wai Yip Street</name_en>
+    <lat>22.316020722091</lat>
+    <long>114.21504782053</long>
+    <name_sc>顺业街, 伟业街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>003593</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>勵業街, 偉業街</name_tc>
+    <name_en>Lai Yip Street, Wai Yip Street</name_en>
+    <lat>22.314822142091</lat>
+    <long>114.21636114053</long>
+    <name_sc>励业街, 伟业街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>003594</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>巧明街, 偉業街</name_tc>
+    <name_en>How Ming Street, Wai Yip Street</name_en>
+    <lat>22.311967172091</lat>
+    <long>114.21956168053</long>
+    <name_sc>巧明街, 伟业街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>003595</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳隧道巴士轉乘站</name_tc>
+    <name_en>Tseung Kwan O Tunnel Bus-Bus Interchange</name_en>
+    <lat>22.315689052091</lat>
+    <long>114.24021817053</long>
+    <name_sc>将军澳隧道巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>003160</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蓬萊路, 環保大道</name_tc>
+    <name_en>Pung Loi Road, Wan Po Road</name_en>
+    <lat>22.308323742091</lat>
+    <long>114.26794468053</long>
+    <name_sc>蓬莱路, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>003225</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>百勝角, 環保大道</name_tc>
+    <name_en>Pak Shing Kok, Wan Po Road</name_en>
+    <lat>22.301638722091</lat>
+    <long>114.27241311053</long>
+    <name_sc>百胜角, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>002919</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>峻瀅, 環保大道</name_tc>
+    <name_en>The Beaumount, Wan Po Road</name_en>
+    <lat>22.297406192091</lat>
+    <long>114.27252052053</long>
+    <name_sc>峻滢, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>002920</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>MEGA Plus 數據中心, 環保大道</name_tc>
+    <name_en>MEGA Plus Data Centre, Wan Po Road</name_en>
+    <lat>22.294319422091</lat>
+    <long>114.27362115053</long>
+    <name_sc>MEGA Plus 数据中心, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>002921</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大赤沙消防局, 駿日街</name_tc>
+    <name_en>Tai Chik Sha Fire Station, Chun Yat Street</name_en>
+    <lat>22.289449782091</lat>
+    <long>114.27314272053</long>
+    <name_sc>大赤沙消防局, 骏日街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>002922</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>駿日街</name_tc>
+    <name_en>Chun Yat Street</name_en>
+    <lat>22.286971392091</lat>
+    <long>114.27149158053</long>
+    <name_sc>骏日街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>002923</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳工業邨</name_tc>
+    <name_en>Tseung Kwan O Industrial Estate</name_en>
+    <lat>22.283136342091</lat>
+    <long>114.27035346053</long>
+    <name_sc>将军澳工业邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>002928</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>日出康城領都, 環保大道</name_tc>
+    <name_en>Le Prestige LOHAS Park, Wan Po Road</name_en>
+    <lat>22.294212732091</lat>
+    <long>114.27339453053</long>
+    <name_sc>日出康城领都, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>002929</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>日出康城首都, 環保大道</name_tc>
+    <name_en>The Capitol LOHAS Park, Wan Po Road</name_en>
+    <lat>22.296755222091</lat>
+    <long>114.27266472053</long>
+    <name_sc>日出康城首都, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>003329</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>日出康城</name_tc>
+    <name_en>LOHAS Park</name_en>
+    <lat>22.295872872091</lat>
+    <long>114.26836001053</long>
+    <name_sc>日出康城</name_sc>
+  </Station>
+</Route>

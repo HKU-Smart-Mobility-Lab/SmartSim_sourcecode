@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_29">
+  <Station>
+    <seq>1</seq>
+    <stopId>104</stopId>
+    <stopName_c>逸東邨雍逸樓</stopName_c>
+    <stopName_s>逸东邨雍逸楼</stopName_s>
+    <stopName_e>Yung Yat House, Yat Tung Estate</stopName_e>
+    <stopLocation_c>裕東路</stopLocation_c>
+    <stopLocation_s>裕东路</stopLocation_s>
+    <stopLocation_e>Yu Tung Road</stopLocation_e>
+    <lat>22.27959200</lat>
+    <lng>113.93671200</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>185</stopId>
+    <stopName_c>北大嶼山醫院(北行), 逸東邨美逸樓</stopName_c>
+    <stopName_s>北大屿山医院(北行), 逸东邨美逸楼</stopName_s>
+    <stopName_e>North Lantau Hospital (North Bound), Mei Yat House Yat Tung Estate</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.28129500</lat>
+    <lng>113.93882200</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>76</stopId>
+    <stopName_c>北大嶼山醫院(南行)</stopName_c>
+    <stopName_s>北大屿山医院(南行)</stopName_s>
+    <stopName_e>North Lantau Hospital (South Bound)</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.28186100</lat>
+    <lng>113.93880300</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>77</stopId>
+    <stopName_c>東涌消防局</stopName_c>
+    <stopName_s>东涌消防局</stopName_s>
+    <stopName_e>Tung Chung Fire Station</stopName_e>
+    <stopLocation_c>順東路</stopLocation_c>
+    <stopLocation_s>顺东路</stopLocation_s>
+    <stopLocation_e>Shun Tung Road</stopLocation_e>
+    <lat>22.28603000</lat>
+    <lng>113.94105700</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>78</stopId>
+    <stopName_c>東涌纜車站</stopName_c>
+    <stopName_s>东涌缆车站</stopName_s>
+    <stopName_e>Tung Chung Cable Car Terminal</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28930100</lat>
+    <lng>113.93873300</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>105</stopId>
+    <stopName_c>東涌港鐵站</stopName_c>
+    <stopName_s>东涌港铁站</stopName_s>
+    <stopName_e>Tung Chung MTR Station</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28961300</lat>
+    <lng>113.94021000</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>80</stopId>
+    <stopName_c>富東廣場</stopName_c>
+    <stopName_s>富东广场</stopName_s>
+    <stopName_e>Fu Tung Plaza</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28887000</lat>
+    <lng>113.94210500</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>81</stopId>
+    <stopName_c>裕東苑</stopName_c>
+    <stopName_s>裕东苑</stopName_s>
+    <stopName_e>Yu Tung Court</stopName_e>
+    <stopLocation_c>順東路</stopLocation_c>
+    <stopLocation_s>顺东路</stopLocation_s>
+    <stopLocation_e>Shun Tung Road</stopLocation_e>
+    <lat>22.28607700</lat>
+    <lng>113.94160300</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>101</stopId>
+    <stopName_c>松逸街</stopName_c>
+    <stopName_s>松逸街</stopName_s>
+    <stopName_e>Chung Yat Street</stopName_e>
+    <stopLocation_c>松逸街</stopLocation_c>
+    <stopLocation_s>松逸街</stopLocation_s>
+    <stopLocation_e>Chung Yat Street</stopLocation_e>
+    <lat>22.27616400</lat>
+    <lng>113.93182300</lng>
+  </Station>
+  <Station>
+    <seq>10</seq>
+    <stopId>102</stopId>
+    <stopName_c>松滿路</stopName_c>
+    <stopName_s>松满路</stopName_s>
+    <stopName_e>Chung Mun Road</stopName_e>
+    <stopLocation_c>松滿路</stopLocation_c>
+    <stopLocation_s>松满路</stopLocation_s>
+    <stopLocation_e>Chung Mun Road</stopLocation_e>
+    <lat>22.27720100</lat>
+    <lng>113.93170000</lng>
+  </Station>
+  <Station>
+    <seq>11</seq>
+    <stopId>103</stopId>
+    <stopName_c>逸東邨福逸樓</stopName_c>
+    <stopName_s>逸东邨福逸楼</stopName_s>
+    <stopName_e>Fuk Yat House, Yat Tung Estate</stopName_e>
+    <stopLocation_c>裕東路</stopLocation_c>
+    <stopLocation_s>裕东路</stopLocation_s>
+    <stopLocation_e>Yu Tung Road</stopLocation_e>
+    <lat>22.27921600</lat>
+    <lng>113.93465100</lng>
+  </Station>
+  <Station>
+    <seq>12</seq>
+    <stopId>306</stopId>
+    <stopName_c>逸東邨雍逸樓</stopName_c>
+    <stopName_s>逸东邨雍逸楼</stopName_s>
+    <stopName_e>Yung Yat House, Yat Tung Estate</stopName_e>
+    <stopLocation_c>裕東路</stopLocation_c>
+    <stopLocation_s>裕东路</stopLocation_s>
+    <stopLocation_e>Yu Tung Road</stopLocation_e>
+    <lat>22.27974400</lat>
+    <lng>113.93699500</lng>
+  </Station>
+</Route>

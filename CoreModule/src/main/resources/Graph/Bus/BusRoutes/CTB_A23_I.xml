@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_A23I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001837</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場 (地面運輸中心)</name_tc>
+    <name_en>Airport (Ground Transportation Centre)</name_en>
+    <lat>22.314155382091</lat>
+    <long>113.93690708053</long>
+    <name_sc>机场 (地面运输中心)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003540</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港珠澳大橋香港口岸</name_tc>
+    <name_en>Hong Kong Port of Hong Kong-Zhuhai-Macao Bridge</name_en>
+    <lat>22.316366922091</lat>
+    <long>113.95088219053</long>
+    <name_sc>港珠澳大桥香港口岸</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001854</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>青嶼幹線巴士轉乘站</name_tc>
+    <name_en>Lantau Link Bus-Bus Interchange</name_en>
+    <lat>22.339339292091</lat>
+    <long>114.04211697053</long>
+    <name_sc>青屿干线巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002862</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>柯士甸站, 佐敦道</name_tc>
+    <name_en>Austin Station, Jordan Road</name_en>
+    <lat>22.306182772091</lat>
+    <long>114.16629719053</long>
+    <name_sc>柯士甸站, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001483</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>上海街, 佐敦道</name_tc>
+    <name_en>Shanghai Street, Jordan Road</name_en>
+    <lat>22.305642122091</lat>
+    <long>114.16884751053</long>
+    <name_sc>上海街, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001484</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>志和街, 佐敦道</name_tc>
+    <name_en>Chi Wo Street, Jordan Road</name_en>
+    <lat>22.305855102091</lat>
+    <long>114.17250225053</long>
+    <name_sc>志和街, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001691</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>衛理道, 加士居道</name_tc>
+    <name_en>Wylie Road, Gascoigne Road</name_en>
+    <lat>22.306771802091</lat>
+    <long>114.17585079053</long>
+    <name_sc>卫理道, 加士居道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001805</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機利士南路</name_tc>
+    <name_en>Gillies Avenue South</name_en>
+    <lat>22.307153962091</lat>
+    <long>114.18463828053</long>
+    <name_sc>机利士南路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001806</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>紅磡南道</name_tc>
+    <name_en>Hung Hom South Road</name_en>
+    <lat>22.305341232091</lat>
+    <long>114.18523770053</long>
+    <name_sc>红磡南道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001807</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>民泰街, 紅磡道</name_tc>
+    <name_en>Man Tai Street, Hung Hom Road</name_en>
+    <lat>22.306396192091</lat>
+    <long>114.18927691053</long>
+    <name_sc>民泰街, 红磡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001478</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>紅磡邨, 紅磡道</name_tc>
+    <name_en>Hung Hom Estate, Hung Hom Road</name_en>
+    <lat>22.307995742091</lat>
+    <long>114.19008253053</long>
+    <name_sc>红磡邨, 红磡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001397</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>崇潔街, 庇利街</name_tc>
+    <name_en>Sung Kit Street, Bailey Street</name_en>
+    <lat>22.312225692091</lat>
+    <long>114.18895106053</long>
+    <name_sc>崇洁街, 庇利街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002985</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>石塘街, 馬頭圍道</name_tc>
+    <name_en>Shek Tong Street, Ma Tau Wai Road</name_en>
+    <lat>22.314076192091</lat>
+    <long>114.18751886053</long>
+    <name_sc>石塘街, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002986</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>浙江街, 土瓜灣道</name_tc>
+    <name_en>Chi Kiang Street, To Kwa Wan Road</name_en>
+    <lat>22.316112382091</lat>
+    <long>114.18932158053</long>
+    <name_sc>浙江街, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003326</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>上鄉道, 土瓜灣道</name_tc>
+    <name_en>Sheung Heung Road, To Kwa Wan Road</name_en>
+    <lat>22.317352642091</lat>
+    <long>114.19050002053</long>
+    <name_sc>上乡道, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>003580</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>美華工業中心, 土瓜灣道</name_tc>
+    <name_en>Merit Industrial Centre, To Kwa Wan Road</name_en>
+    <lat>22.318981002091</lat>
+    <long>114.19201691053</long>
+    <name_sc>美华工业中心, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>003369</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德朗邨, 承啟道</name_tc>
+    <name_en>Tak Long Estate, Shing Kai Road</name_en>
+    <lat>22.330536462091</lat>
+    <long>114.20469159053</long>
+    <name_sc>德朗邨, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>003505</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>沐虹街, 承啟道</name_tc>
+    <name_en>Muk Hung Street, Shing Kai Road</name_en>
+    <lat>22.332201092091</lat>
+    <long>114.20465053053</long>
+    <name_sc>沐虹街, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001452</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>四美街, 彩虹道</name_tc>
+    <name_en>Sze Mei Street, Choi Hung Road</name_en>
+    <lat>22.338128872091</lat>
+    <long>114.20174977053</long>
+    <name_sc>四美街, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001709</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>真鐸學校, 斧山道</name_tc>
+    <name_en>Chun Tok School, Hammer Hill Road</name_en>
+    <lat>22.339652462091</lat>
+    <long>114.20713892053</long>
+    <name_sc>真铎学校, 斧山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001710</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>宏景花園, 蒲崗村道</name_tc>
+    <name_en>Grand View Garden, Po Kong Village Road</name_en>
+    <lat>22.342339532091</lat>
+    <long>114.20795619053</long>
+    <name_sc>宏景花园, 蒲岗村道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>003033</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德愛中學, 慈雲山道</name_tc>
+    <name_en>Tak Oi Secondary School, Tsz Wan Shan Road</name_en>
+    <lat>22.347603602091</lat>
+    <long>114.20413403053</long>
+    <name_sc>德爱中学, 慈云山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001711</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>慈民邨, 慈雲山道</name_tc>
+    <name_en>Tsz Man Estate, Tsz Wan Shan Road</name_en>
+    <lat>22.348680882091</lat>
+    <long>114.20245965053</long>
+    <name_sc>慈民邨, 慈云山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001712</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>慈安苑, 惠華街</name_tc>
+    <name_en>Tsz On Court, Wai Wah Street</name_en>
+    <lat>22.348715682091</lat>
+    <long>114.20121263053</long>
+    <name_sc>慈安苑, 惠华街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001757</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>慈雲山 (北)</name_tc>
+    <name_en>Tsz Wan Shan (North)</name_en>
+    <lat>22.351141972091</lat>
+    <long>114.19806638053</long>
+    <name_sc>慈云山 (北)</name_sc>
+  </Station>
+</Route>

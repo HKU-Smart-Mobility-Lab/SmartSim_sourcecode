@@ -1,0 +1,267 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_795XI" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002836</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蘇屋邨</name_tc>
+    <name_en>So Uk Estate</name_en>
+    <lat>22.340784972091</lat>
+    <long>114.15881631053</long>
+    <name_sc>苏屋邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002845</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蘇屋邨杜鵑樓, 保安道</name_tc>
+    <name_en>Azalea House So Uk Estate, Po On Road</name_en>
+    <lat>22.339571922091</lat>
+    <long>114.15663301053</long>
+    <name_sc>苏屋邨杜鹃楼, 保安道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>003134</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>元州街, 興華街</name_tc>
+    <name_en>Un Chau Street, Hing Wah Street</name_en>
+    <lat>22.338864122091</lat>
+    <long>114.15504483053</long>
+    <name_sc>元州街, 兴华街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002846</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>興華街, 長沙灣道</name_tc>
+    <name_en>Hing Wah Street, Cheung Sha Wan Road</name_en>
+    <lat>22.337607882091</lat>
+    <long>114.15319636053</long>
+    <name_sc>兴华街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001433</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長沙灣廣場, 長沙灣道</name_tc>
+    <name_en>Cheung Sha Wan Plaza, Cheung Sha Wan Road</name_en>
+    <lat>22.337286912091</lat>
+    <long>114.14845969053</long>
+    <name_sc>长沙湾广场, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001517</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美孚, 荔枝角道</name_tc>
+    <name_en>Mei Foo, Lai Chi Kok Road</name_en>
+    <lat>22.336503572091</lat>
+    <long>114.14114285053</long>
+    <name_sc>美孚, 荔枝角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001515</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>旺角維景酒店, 荔枝角道</name_tc>
+    <name_en>Metropark Hotel Mongkok, Lai Chi Kok Road</name_en>
+    <lat>22.323052712091</lat>
+    <long>114.16775280053</long>
+    <name_sc>旺角维景酒店, 荔枝角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001775</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>旺角中心, 彌敦道</name_tc>
+    <name_en>Argyle Centre, Nathan Road</name_en>
+    <lat>22.319681842091</lat>
+    <long>114.16936520053</long>
+    <name_sc>旺角中心, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001560</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山東街, 彌敦道</name_tc>
+    <name_en>Shantung Street, Nathan Road</name_en>
+    <lat>22.317136402091</lat>
+    <long>114.16988485053</long>
+    <name_sc>山东街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001562</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>登打士街, 彌敦道</name_tc>
+    <name_en>Dundas Street, Nathan Road</name_en>
+    <lat>22.314748642091</lat>
+    <long>114.17037382053</long>
+    <name_sc>登打士街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001564</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>文明里, 彌敦道</name_tc>
+    <name_en>Man Ming Lane, Nathan Road</name_en>
+    <lat>22.312210192091</lat>
+    <long>114.17088450053</long>
+    <name_sc>文明里, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001471</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>勞資審裁處, 加士居道</name_tc>
+    <name_en>Labour Tribunal, Gascoigne Road</name_en>
+    <lat>22.308028422091</lat>
+    <long>114.17252808053</long>
+    <name_sc>劳资审裁处, 加士居道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001691</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>衛理道, 加士居道</name_tc>
+    <name_en>Wylie Road, Gascoigne Road</name_en>
+    <lat>22.306771802091</lat>
+    <long>114.17585079053</long>
+    <name_sc>卫理道, 加士居道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001412</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山谷道, 漆咸道北</name_tc>
+    <name_en>Valley Road, Chatham Road North</name_en>
+    <lat>22.309305192091</lat>
+    <long>114.18379162053</long>
+    <name_sc>山谷道, 漆咸道北</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>003365</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>九龍灣國際展貿中心, 啟福道</name_tc>
+    <name_en>KITEC, Kai Fuk Road</name_en>
+    <lat>22.322713872091</lat>
+    <long>114.20383420053</long>
+    <name_sc>九龙湾国际展贸中心, 启福道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>003595</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳隧道巴士轉乘站</name_tc>
+    <name_en>Tseung Kwan O Tunnel Bus-Bus Interchange</name_en>
+    <lat>22.315689052091</lat>
+    <long>114.24021817053</long>
+    <name_sc>将军澳隧道巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>002917</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>調景嶺站</name_tc>
+    <name_en>Tiu Keng Leng Station</name_en>
+    <lat>22.304894682091</lat>
+    <long>114.25161911053</long>
+    <name_sc>调景岭站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001821</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>健明邨, 景嶺路</name_tc>
+    <name_en>Kin Ming Estate, King Ling Road</name_en>
+    <lat>22.306625192091</lat>
+    <long>114.25182331053</long>
+    <name_sc>健明邨, 景岭路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001778</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>唐明苑, 唐明街</name_tc>
+    <name_en>Tong Ming Court, Tong Ming Street</name_en>
+    <lat>22.310249752091</lat>
+    <long>114.25772815053</long>
+    <name_sc>唐明苑, 唐明街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>002906</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>唐明街公園, 唐明街</name_tc>
+    <name_en>Tong Ming Street Park, Tong Ming Street</name_en>
+    <lat>22.310702812091</lat>
+    <long>114.25902390053</long>
+    <name_sc>唐明街公园, 唐明街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>002933</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>佛教志蓮小學, 唐俊街</name_tc>
+    <name_en>Chi Lin Buddhist Primary School, Tong Chun Street</name_en>
+    <lat>22.309853582091</lat>
+    <long>114.26052688053</long>
+    <name_sc>佛教志莲小学, 唐俊街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>003477</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寶盈花園, 唐俊街</name_tc>
+    <name_en>Bauhinia Garden, Tong Chun Street</name_en>
+    <lat>22.306173672091</lat>
+    <long>114.26157118053</long>
+    <name_sc>宝盈花园, 唐俊街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>003473</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>播道書院, 至善街</name_tc>
+    <name_en>Evangel College, Chi Shin Street</name_en>
+    <lat>22.304918592091</lat>
+    <long>114.26303172053</long>
+    <name_sc>播道书院, 至善街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>002931</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>清水灣半島</name_tc>
+    <name_en>Oscar By The Sea</name_en>
+    <lat>22.308858532091</lat>
+    <long>114.26646605053</long>
+    <name_sc>清水湾半岛</name_sc>
+  </Station>
+</Route>

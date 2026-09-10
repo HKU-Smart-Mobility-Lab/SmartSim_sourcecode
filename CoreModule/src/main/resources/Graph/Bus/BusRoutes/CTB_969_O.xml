@@ -1,0 +1,388 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_969O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002666</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天恩邨</name_tc>
+    <name_en>Tin Yan Estate</name_en>
+    <lat>22.462359052091</lat>
+    <long>113.99635121053</long>
+    <name_sc>天恩邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>002073</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天悅邨, 天華路</name_tc>
+    <name_en>Tin Yuet Estate, Tin Wah Road</name_en>
+    <lat>22.462029782091</lat>
+    <long>113.99946467053</long>
+    <name_sc>天悅邨, 天华路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002002</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>嘉湖山莊 (樂湖居)</name_tc>
+    <name_en>Kingswood Villas (Locwood Court)</name_en>
+    <lat>22.451577952091</lat>
+    <long>114.00142385053</long>
+    <name_sc>嘉湖山庄 (乐湖居)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002060</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天耀邨</name_tc>
+    <name_en>Tin Yiu Estate</name_en>
+    <lat>22.450369342091</lat>
+    <long>114.00300100053</long>
+    <name_sc>天耀邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002003</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天水圍市中心</name_tc>
+    <name_en>Tin Shui Wai Town Centre</name_en>
+    <lat>22.458893972091</lat>
+    <long>114.00192243053</long>
+    <name_sc>天水围市中心</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002059</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天晴邨晴彩樓, 天華路</name_tc>
+    <name_en>Ching Choi House Tin Ching Estate, Tin Wah Road</name_en>
+    <lat>22.462215262091</lat>
+    <long>114.00287362053</long>
+    <name_sc>天晴邨晴彩楼, 天华路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002076</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天晴邨晴雲樓, 天葵路</name_tc>
+    <name_en>Ching Wan House Tin Ching Estate, Tin Kwai Road</name_en>
+    <lat>22.463392772091</lat>
+    <long>114.00390133053</long>
+    <name_sc>天晴邨晴云楼, 天葵路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>002074</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天富苑能富閣, 天秀路</name_tc>
+    <name_en>Nang Fu House Tin Fu Court, Tin Sau Road</name_en>
+    <lat>22.465319142091</lat>
+    <long>114.00005304053</long>
+    <name_sc>天富苑能富阁, 天秀路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>002075</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天澤邨, 天瑞路</name_tc>
+    <name_en>Tin Chak Estate, Tin Shui Road</name_en>
+    <lat>22.468084792091</lat>
+    <long>113.99914061053</long>
+    <name_sc>天泽邨, 天瑞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002622</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港濕地公園, 濕地公園路</name_tc>
+    <name_en>Hong Kong Wetland Park, Wetland Park Road</name_en>
+    <lat>22.469698272091</lat>
+    <long>114.00276472053</long>
+    <name_sc>香港湿地公园, 湿地公园路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>003773</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>慧景軒, 天葵路</name_tc>
+    <name_en>Vianni Cove, Tin Kwai Road</name_en>
+    <lat>22.465783282091</lat>
+    <long>114.00507718053</long>
+    <name_sc>慧景轩, 天葵路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002667</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港青年協會李兆基書院, 天葵路</name_tc>
+    <name_en>HKFYG Lee Shau Kee College, Tin Kwai Road</name_en>
+    <lat>22.462870402091</lat>
+    <long>114.00405298053</long>
+    <name_sc>香港青年协会李兆基书院, 天葵路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001989</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>嘉湖山莊美湖居, 天葵路</name_tc>
+    <name_en>Maywood Court Kingswood Villas, Tin Kwai Road</name_en>
+    <lat>22.459617252091</lat>
+    <long>114.00542070053</long>
+    <name_sc>嘉湖山庄美湖居, 天葵路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002030</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>嘉湖山莊景湖居, 天城路</name_tc>
+    <name_en>Kenswood Court Kingswood Villas, Tin Shing Road</name_en>
+    <lat>22.457399692091</lat>
+    <long>114.00556500053</long>
+    <name_sc>嘉湖山庄景湖居, 天城路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002036</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>輕鐵銀座站, 天恩路</name_tc>
+    <name_en>LR Ginza Stop, Tin Yan Road</name_en>
+    <lat>22.458186962091</lat>
+    <long>114.00378932053</long>
+    <name_sc>轻铁银座站, 天恩路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001996</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>嘉湖山莊翠湖居, 天榮路</name_tc>
+    <name_en>Chestwood Court Kingswood Villas, Tin Wing Road</name_en>
+    <lat>22.459509232091</lat>
+    <long>113.99984302053</long>
+    <name_sc>嘉湖山庄翠湖居, 天荣路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001991</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天瑞邨, 天瑞路</name_tc>
+    <name_en>Tin Shui Estate, Tin Shui Road</name_en>
+    <lat>22.456389052091</lat>
+    <long>113.99942977053</long>
+    <name_sc>天瑞邨, 天瑞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001992</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天水圍公園, 天瑞路</name_tc>
+    <name_en>Tin Shui Wai Park, Tin Shui Road</name_en>
+    <lat>22.454526502091</lat>
+    <long>114.00295133053</long>
+    <name_sc>天水围公园, 天瑞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001998</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天耀邨耀盛樓, 天湖路</name_tc>
+    <name_en>Yiu Shing House Tin Yiu Estate, Tin Wu Road</name_en>
+    <lat>22.452288962091</lat>
+    <long>114.00221005053</long>
+    <name_sc>天耀邨耀盛楼, 天湖路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002001</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天耀邨耀民樓, 天耀路</name_tc>
+    <name_en>Yiu Man House Tin Yiu Estate, Tin Yiu Road</name_en>
+    <lat>22.449808912091</lat>
+    <long>114.00296780053</long>
+    <name_sc>天耀邨耀民楼, 天耀路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>002153</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天祐苑, 天福路</name_tc>
+    <name_en>Tin Yau Court, Tin Fuk Road</name_en>
+    <lat>22.450265462091</lat>
+    <long>114.00608368053</long>
+    <name_sc>天祐苑, 天福路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001973</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大欖隧道收費廣場</name_tc>
+    <name_en>Tai Lam Tunnel Toll Plaza</name_en>
+    <lat>22.420811642091</lat>
+    <long>114.06438367053</long>
+    <name_sc>大榄隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>003253</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西消防街, 干諾道西</name_tc>
+    <name_en>Western Fire Services Street, Connaught Road West</name_en>
+    <lat>22.288829522091</lat>
+    <long>114.14586294053</long>
+    <name_sc>西消防街, 干诺道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001028</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港澳碼頭, 干諾道中</name_tc>
+    <name_en>Macau Ferry, Connaught Road Central</name_en>
+    <lat>22.287714882091</lat>
+    <long>114.15133682053</long>
+    <name_sc>港澳码头, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001029</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海港政府大樓, 統一碼頭道</name_tc>
+    <name_en>Harbour Building, Pier Road</name_en>
+    <lat>22.286703242091</lat>
+    <long>114.15535823053</long>
+    <name_sc>海港政府大楼, 统一码头道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001030</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>怡和大廈, 干諾道中</name_tc>
+    <name_en>Jardine House, Connaught Road Central</name_en>
+    <lat>22.282618792091</lat>
+    <long>114.15929917053</long>
+    <name_sc>怡和大厦, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>001174</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>力寶中心, 紅棉路</name_tc>
+    <name_en>Lippo Centre, Cotton Tree Drive</name_en>
+    <lat>22.279675002091</lat>
+    <long>114.16307119053</long>
+    <name_sc>力宝中心, 红棉路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>002427</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>軍器廠街, 軒尼詩道</name_tc>
+    <name_en>Arsenal Street, Hennessy Road</name_en>
+    <lat>22.277848662091</lat>
+    <long>114.16894462053</long>
+    <name_sc>军器厂街, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>002432</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>菲林明道, 軒尼詩道</name_tc>
+    <name_en>Fleming Road, Hennessy Road</name_en>
+    <lat>22.277753192091</lat>
+    <long>114.17369502053</long>
+    <name_sc>菲林明道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>002435</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>杜老誌道, 軒尼詩道</name_tc>
+    <name_en>Tonnochy Road, Hennessy Road</name_en>
+    <lat>22.278720922091</lat>
+    <long>114.17909682053</long>
+    <name_sc>杜老志道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>002437</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>灣仔消防局, 軒尼詩道</name_tc>
+    <name_en>Wan Chai Fire Station, Hennessy Road</name_en>
+    <lat>22.279686862091</lat>
+    <long>114.18178779053</long>
+    <name_sc>湾仔消防局, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>002574</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>百德新街, 怡和街</name_tc>
+    <name_en>Paterson Street, Yee Wo Street</name_en>
+    <lat>22.279778702091</lat>
+    <long>114.18607065053</long>
+    <name_sc>百德新街, 怡和街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>002535</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖保祿醫院, 銅鑼灣道</name_tc>
+    <name_en>St. Paul's Hospital, Tung Lo Wan Road</name_en>
+    <lat>22.278919992091</lat>
+    <long>114.18806171053</long>
+    <name_sc>圣保禄医院, 铜锣湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>002536</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>銅鑼灣 (摩頓台)</name_tc>
+    <name_en>Causeway Bay (Moreton Terrace)</name_en>
+    <lat>22.278739572091</lat>
+    <long>114.18998843053</long>
+    <name_sc>铜锣湾 (摩顿台)</name_sc>
+  </Station>
+</Route>

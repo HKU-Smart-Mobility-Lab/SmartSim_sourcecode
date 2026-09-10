@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_56AI" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003660</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>皇后山邨</name_tc>
+    <name_en>Queen's Hill Estate</name_en>
+    <lat>22.504072232091</lat>
+    <long>114.15651954053</long>
+    <name_sc>皇后山邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003661</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>山麗苑, 龍馬路</name_tc>
+    <name_en>Shan Lai Court, Lung Ma Road</name_en>
+    <lat>22.503583652091</lat>
+    <long>114.16081143053</long>
+    <name_sc>山丽苑, 龙马路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003779</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>樂和街, 沙頭角公路</name_tc>
+    <name_en>Lok Wo Street, Sha Tau Kok Road</name_en>
+    <lat>22.496865642091</lat>
+    <long>114.14269452053</long>
+    <name_sc>乐和街, 沙头角公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>003717</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>粉嶺法院大樓, 馬會道</name_tc>
+    <name_en>Fanling Law Courts Building, Jockey Club Road</name_en>
+    <lat>22.495671702091</lat>
+    <long>114.13969862053</long>
+    <name_sc>粉岭法院大楼, 马会道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>003718</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北區公園北門, 馬會道</name_tc>
+    <name_en>North District Park North Gate, Jockey Club Road</name_en>
+    <lat>22.499635992091</lat>
+    <long>114.13498851053</long>
+    <name_sc>北区公园北门, 马会道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003766</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天平邨</name_tc>
+    <name_en>Tin Ping Estate</name_en>
+    <lat>22.503659882091</lat>
+    <long>114.13375798053</long>
+    <name_sc>天平邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003719</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天平邨天怡樓, 龍琛路</name_tc>
+    <name_en>Tin Yee House Tin Ping Estate, Lung Sum Avenue</name_en>
+    <lat>22.505134052091</lat>
+    <long>114.13145244053</long>
+    <name_sc>天平邨天怡楼, 龙琛路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003768</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>龍豐花園, 龍琛路</name_tc>
+    <name_en>Lung Fung Garden, Lung Sum Avenue</name_en>
+    <lat>22.503083362091</lat>
+    <long>114.12940387053</long>
+    <name_sc>龙丰花园, 龙琛路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003378</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>上水站, 新運路</name_tc>
+    <name_en>Sheung Shui Station, San Wan Road</name_en>
+    <lat>22.501968352091</lat>
+    <long>114.12748401053</long>
+    <name_sc>上水站, 新运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003769</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>掃管埔村, 新運路</name_tc>
+    <name_en>So Kwun Po Village, San Wan Road</name_en>
+    <lat>22.499579912091</lat>
+    <long>114.13056420053</long>
+    <name_sc>扫管埔村, 新运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>003351</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>五柳路, 青麟路</name_tc>
+    <name_en>Ng Lau Road, Tsing Lun Road</name_en>
+    <lat>22.415444592091</lat>
+    <long>113.97967649053</long>
+    <name_sc>五柳路, 青麟路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>003209</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>欣田邨, 青麟路</name_tc>
+    <name_en>Yan Tin Estate, Tsing Lun Road</name_en>
+    <lat>22.414752742091</lat>
+    <long>113.97739414053</long>
+    <name_sc>欣田邨, 青麟路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003760</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>菁田邨</name_tc>
+    <name_en>Ching Tin Estate</name_en>
+    <lat>22.412914412091</lat>
+    <long>113.97240998053</long>
+    <name_sc>菁田邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003767</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>塘亨路, 欣寶路</name_tc>
+    <name_en>Tong Hang Road, Yan Po Road</name_en>
+    <lat>22.411996442091</lat>
+    <long>113.97034985053</long>
+    <name_sc>塘亨路, 欣宝路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003752</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>和田邨</name_tc>
+    <name_en>Wo Tin Estate</name_en>
+    <lat>22.412549252091</lat>
+    <long>113.96862576053</long>
+    <name_sc>和田邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>003753</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>塘亨路, 欣寶路</name_tc>
+    <name_en>Tong Hang Road, Yan Po Road</name_en>
+    <lat>22.412257952091</lat>
+    <long>113.97055056053</long>
+    <name_sc>塘亨路, 欣宝路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>003760</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>菁田邨</name_tc>
+    <name_en>Ching Tin Estate</name_en>
+    <lat>22.412914412091</lat>
+    <long>113.97240998053</long>
+    <name_sc>菁田邨</name_sc>
+  </Station>
+</Route>

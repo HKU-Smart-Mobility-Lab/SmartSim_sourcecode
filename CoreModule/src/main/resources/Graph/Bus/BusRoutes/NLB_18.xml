@@ -1,0 +1,375 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_18">
+  <Station>
+    <seq>1</seq>
+    <stopId>240</stopId>
+    <stopName_c>水口村(東)</stopName_c>
+    <stopName_s>水口村(东)</stopName_s>
+    <stopName_e>Shui Hau Village (East)</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22184100</lat>
+    <lng>113.91576300</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>241</stopId>
+    <stopName_c>下橫壟</stopName_c>
+    <stopName_s>下横垄</stopName_s>
+    <stopName_e>Lower Wan Lung</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22205000</lat>
+    <lng>113.91923400</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>242</stopId>
+    <stopName_c>上橫壟</stopName_c>
+    <stopName_s>上横垄</stopName_s>
+    <stopName_e>Upper Wan Lung</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22435800</lat>
+    <lng>113.92107700</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>243</stopId>
+    <stopName_c>南大嶼山海底電纜站</stopName_c>
+    <stopName_s>南大屿山海底电缆站</stopName_s>
+    <stopName_e>South Lantau Sea Cable Station</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22588300</lat>
+    <lng>113.92718000</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>244</stopId>
+    <stopName_c>麻埔坪道口</stopName_c>
+    <stopName_s>麻埔坪道口</stopName_s>
+    <stopName_e>Ma Po Ping Road Junction</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22658300</lat>
+    <lng>113.93007700</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>245</stopId>
+    <stopName_c>塘福村</stopName_c>
+    <stopName_s>塘福村</stopName_s>
+    <stopName_e>Tong Fuk Village</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22776300</lat>
+    <lng>113.93239700</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>246</stopId>
+    <stopName_c>塘福海灘</stopName_c>
+    <stopName_s>塘福海滩</stopName_s>
+    <stopName_e>Tong Fuk Beach</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22894100</lat>
+    <lng>113.93594400</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>247</stopId>
+    <stopName_c>上長沙海灘</stopName_c>
+    <stopName_s>上长沙海滩</stopName_s>
+    <stopName_e>Upper Cheung Sha Beach</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23132900</lat>
+    <lng>113.94176600</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>248</stopId>
+    <stopName_c>長沙大橋</stopName_c>
+    <stopName_s>长沙大桥</stopName_s>
+    <stopName_e>Cheung Sha Bridge</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23397900</lat>
+    <lng>113.94736600</lng>
+  </Station>
+  <Station>
+    <seq>10</seq>
+    <stopId>249</stopId>
+    <stopName_c>蝶崗</stopName_c>
+    <stopName_s>蝶岗</stopName_s>
+    <stopName_e>Butterfly Crest</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23506200</lat>
+    <lng>113.94929800</lng>
+  </Station>
+  <Station>
+    <seq>11</seq>
+    <stopId>250</stopId>
+    <stopName_c>麗濱別墅</stopName_c>
+    <stopName_s>丽滨别墅</stopName_s>
+    <stopName_e>Leyburn Villas</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23647200</lat>
+    <lng>113.95142400</lng>
+  </Station>
+  <Station>
+    <seq>12</seq>
+    <stopId>251</stopId>
+    <stopName_c>長沙消防局</stopName_c>
+    <stopName_s>长沙消防局</stopName_s>
+    <stopName_e>Cheung Sha Fire Station</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23680300</lat>
+    <lng>113.95543400</lng>
+  </Station>
+  <Station>
+    <seq>13</seq>
+    <stopId>252</stopId>
+    <stopName_c>長沙下村</stopName_c>
+    <stopName_s>长沙下村</stopName_s>
+    <stopName_e>Cheung Sha Ha Tsuen</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23496500</lat>
+    <lng>113.95717000</lng>
+  </Station>
+  <Station>
+    <seq>14</seq>
+    <stopId>253</stopId>
+    <stopName_c>長沙警署</stopName_c>
+    <stopName_s>长沙警署</stopName_s>
+    <stopName_e>Cheung Sha Police Headquarters</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23396400</lat>
+    <lng>113.96017400</lng>
+  </Station>
+  <Station>
+    <seq>15</seq>
+    <stopId>254</stopId>
+    <stopName_c>長沙上村</stopName_c>
+    <stopName_s>长沙上村</stopName_s>
+    <stopName_e>Cheung Sha Sheung Tsuen</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23533000</lat>
+    <lng>113.96154700</lng>
+  </Station>
+  <Station>
+    <seq>16</seq>
+    <stopId>255</stopId>
+    <stopName_c>散石灣迴旋處</stopName_c>
+    <stopName_s>散石湾回旋处</stopName_s>
+    <stopName_e>San Shek Wan Roundabout</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23672700</lat>
+    <lng>113.96242400</lng>
+  </Station>
+  <Station>
+    <seq>17</seq>
+    <stopId>179</stopId>
+    <stopName_c>東涌道</stopName_c>
+    <stopName_s>东涌道</stopName_s>
+    <stopName_e>Tung Chung Road</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23791800</lat>
+    <lng>113.96292000</lng>
+  </Station>
+  <Station>
+    <seq>18</seq>
+    <stopId>64</stopId>
+    <stopName_c>長沙引水道</stopName_c>
+    <stopName_s>长沙引水道</stopName_s>
+    <stopName_e>Cheung Sha Catchwater</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.23981400</lat>
+    <lng>113.95721600</lng>
+  </Station>
+  <Station>
+    <seq>19</seq>
+    <stopId>65</stopId>
+    <stopName_c>伯公坳</stopName_c>
+    <stopName_s>伯公坳</stopName_s>
+    <stopName_e>Pak Kung Au</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.24805400</lat>
+    <lng>113.94313900</lng>
+  </Station>
+  <Station>
+    <seq>20</seq>
+    <stopId>66</stopId>
+    <stopName_c>東涌坳管理站</stopName_c>
+    <stopName_s>东涌坳管理站</stopName_s>
+    <stopName_e>Tung Chung Au Management Centre</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.26400600</lat>
+    <lng>113.93715500</lng>
+  </Station>
+  <Station>
+    <seq>21</seq>
+    <stopId>67</stopId>
+    <stopName_c>十八區墳場</stopName_c>
+    <stopName_s>十八区坟场</stopName_s>
+    <stopName_e>Cemetery Area No. 18</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.26546600</lat>
+    <lng>113.93646300</lng>
+  </Station>
+  <Station>
+    <seq>22</seq>
+    <stopId>68</stopId>
+    <stopName_c>石門甲道</stopName_c>
+    <stopName_s>石门甲道</stopName_s>
+    <stopName_e>Shek Mun Kap Road</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.26991800</lat>
+    <lng>113.93424300</lng>
+  </Station>
+  <Station>
+    <seq>23</seq>
+    <stopId>69</stopId>
+    <stopName_c>龍井頭</stopName_c>
+    <stopName_s>龙井头</stopName_s>
+    <stopName_e>Lung Tseng Tau</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.27597500</lat>
+    <lng>113.93337700</lng>
+  </Station>
+  <Station>
+    <seq>24</seq>
+    <stopId>70</stopId>
+    <stopName_c>黃家圍</stopName_c>
+    <stopName_s>黄家围</stopName_s>
+    <stopName_e>Wong Ka Wai</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.27716200</lat>
+    <lng>113.93381200</lng>
+  </Station>
+  <Station>
+    <seq>25</seq>
+    <stopId>71</stopId>
+    <stopName_c>下嶺皮</stopName_c>
+    <stopName_s>下岭皮</stopName_s>
+    <stopName_e>Ha Ling Pei</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.27873100</lat>
+    <lng>113.93547500</lng>
+  </Station>
+  <Station>
+    <seq>26</seq>
+    <stopId>72</stopId>
+    <stopName_c>上嶺皮</stopName_c>
+    <stopName_s>上岭皮</stopName_s>
+    <stopName_e>Sheung Ling Pei</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.27891200</lat>
+    <lng>113.93685600</lng>
+  </Station>
+  <Station>
+    <seq>27</seq>
+    <stopId>73</stopId>
+    <stopName_c>東涌鄉事委員會</stopName_c>
+    <stopName_s>东涌乡事委员会</stopName_s>
+    <stopName_e>Tung Chung Rural Committee Office</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.27913800</lat>
+    <lng>113.93929900</lng>
+  </Station>
+  <Station>
+    <seq>28</seq>
+    <stopId>74</stopId>
+    <stopName_c>馬灣新村</stopName_c>
+    <stopName_s>马湾新村</stopName_s>
+    <stopName_e>Ma Wan Sun Tsuen</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.27986500</lat>
+    <lng>113.94024300</lng>
+  </Station>
+  <Station>
+    <seq>29</seq>
+    <stopId>77</stopId>
+    <stopName_c>東涌消防局</stopName_c>
+    <stopName_s>东涌消防局</stopName_s>
+    <stopName_e>Tung Chung Fire Station</stopName_e>
+    <stopLocation_c>順東路</stopLocation_c>
+    <stopLocation_s>顺东路</stopLocation_s>
+    <stopLocation_e>Shun Tung Road</stopLocation_e>
+    <lat>22.28603000</lat>
+    <lng>113.94105700</lng>
+  </Station>
+  <Station>
+    <seq>30</seq>
+    <stopId>78</stopId>
+    <stopName_c>東涌纜車站</stopName_c>
+    <stopName_s>东涌缆车站</stopName_s>
+    <stopName_e>Tung Chung Cable Car Terminal</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28930100</lat>
+    <lng>113.93873300</lng>
+  </Station>
+  <Station>
+    <seq>31</seq>
+    <stopId>79</stopId>
+    <stopName_c>東涌站巴士總站</stopName_c>
+    <stopName_s>东涌站巴士总站</stopName_s>
+    <stopName_e>Tung Chung Station Bus Terminus</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28986200</lat>
+    <lng>113.93961600</lng>
+  </Station>
+</Route>

@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_B3AI" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003208</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>深圳灣口岸</name_tc>
+    <name_en>Shenzhen Bay Port</name_en>
+    <lat>22.501662252091</lat>
+    <long>113.94518812053</long>
+    <name_sc>深圳湾口岸</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003262</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富泰邨, 青山公路</name_tc>
+    <name_en>Fu Tai Estate, Castle Peak Road</name_en>
+    <lat>22.412485842091</lat>
+    <long>113.98237946053</long>
+    <name_sc>富泰邨, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003351</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>五柳路, 青麟路</name_tc>
+    <name_en>Ng Lau Road, Tsing Lun Road</name_en>
+    <lat>22.415444592091</lat>
+    <long>113.97967649053</long>
+    <name_sc>五柳路, 青麟路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>003209</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>欣田邨, 青麟路</name_tc>
+    <name_en>Yan Tin Estate, Tsing Lun Road</name_en>
+    <lat>22.414752742091</lat>
+    <long>113.97739414053</long>
+    <name_sc>欣田邨, 青麟路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>003210</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>兆康苑兆賢閣, 青麟路</name_tc>
+    <name_en>Siu Yin House Siu Hong Court, Tsing Lun Road</name_en>
+    <lat>22.410168172091</lat>
+    <long>113.97649585053</long>
+    <name_sc>兆康苑兆贤阁, 青麟路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003211</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>屯門醫院, 青麟路</name_tc>
+    <name_en>Tuen Mun Hospital, Tsing Lun Road</name_en>
+    <lat>22.408502142091</lat>
+    <long>113.97545383053</long>
+    <name_sc>屯门医院, 青麟路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003263</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>寶怡花園, 震寰路</name_tc>
+    <name_en>Blossom Garden, Tsun Wen Road</name_en>
+    <lat>22.408364952091</lat>
+    <long>113.96884146053</long>
+    <name_sc>宝怡花园, 震寰路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003264</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>盈豐園, 鳴琴路</name_tc>
+    <name_en>Goodrich Garden, Ming Kum Road</name_en>
+    <lat>22.408007952091</lat>
+    <long>113.96727244053</long>
+    <name_sc>盈丰园, 鸣琴路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003265</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>良景邨, 田景路</name_tc>
+    <name_en>Leung King Estate, Tin King Road</name_en>
+    <lat>22.406512322091</lat>
+    <long>113.96380049053</long>
+    <name_sc>良景邨, 田景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003266</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>田景邨田裕樓, 田景路</name_tc>
+    <name_en>Tin Yue House Tin King Estate, Tin King Road</name_en>
+    <lat>22.405457462091</lat>
+    <long>113.96448834053</long>
+    <name_sc>田景邨田裕楼, 田景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>003267</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>建生邨樂生樓, 青田路</name_tc>
+    <name_en>Lok Sang House Kin Sang Estate, Tsing Tin Road</name_en>
+    <lat>22.405113002091</lat>
+    <long>113.96885044053</long>
+    <name_sc>建生邨乐生楼, 青田路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>003213</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大興體育館, 震寰路</name_tc>
+    <name_en>Tai Hing Sports Centre, Tsun Wen Road</name_en>
+    <lat>22.403734312091</lat>
+    <long>113.97280093053</long>
+    <name_sc>大兴体育馆, 震寰路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003214</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>翠林花園, 石排頭路</name_tc>
+    <name_en>Greenland Garden, Shek Pai Tau Road</name_en>
+    <lat>22.401075732091</lat>
+    <long>113.97196176053</long>
+    <name_sc>翠林花园, 石排头路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003201</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>山景邨景麗樓, 石排頭路</name_tc>
+    <name_en>King Lai House Shan King Estate, Shek Pai Tau Road</name_en>
+    <lat>22.400959102091</lat>
+    <long>113.96645689053</long>
+    <name_sc>山景邨景丽楼, 石排头路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003349</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>山景邨 (景樂樓)</name_tc>
+    <name_en>Shan King Estate (King Lok House)</name_en>
+    <lat>22.398102222091</lat>
+    <long>113.96574720053</long>
+    <name_sc>山景邨 (景乐楼)</name_sc>
+  </Station>
+</Route>

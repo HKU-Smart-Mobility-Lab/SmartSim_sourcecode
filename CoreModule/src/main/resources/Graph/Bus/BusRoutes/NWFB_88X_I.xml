@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_88XI" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001177</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>卑路乍灣</name_tc>
+    <name_en>Belcher Bay</name_en>
+    <lat>22.284611882091</lat>
+    <long>114.12845352053</long>
+    <name_sc>卑路乍湾</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001005</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聯邦新樓, 卑路乍街</name_tc>
+    <name_en>Luen Bong Apartment, Belcher's Street</name_en>
+    <lat>22.282463392091</lat>
+    <long>114.12760792053</long>
+    <name_sc>联邦新楼, 卑路乍街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001022</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>爹核士街, 吉席街</name_tc>
+    <name_en>Davis Street, Catchick Street</name_en>
+    <lat>22.283220932091</lat>
+    <long>114.12755609053</long>
+    <name_sc>爹核士街, 吉席街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001081</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西祥街, 堅彌地城海旁</name_tc>
+    <name_en>Sai Cheung Street, Kennedy Town Praya</name_en>
+    <lat>22.284984992091</lat>
+    <long>114.13095631053</long>
+    <name_sc>西祥街, 坚弥地城海旁</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001079</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>歌連臣街, 堅彌地城海旁</name_tc>
+    <name_en>Collinson Street, Kennedy Town Praya</name_en>
+    <lat>22.286364162091</lat>
+    <long>114.13202184053</long>
+    <name_sc>歌连臣街, 坚弥地城海旁</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001059</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅尼地城游泳池休憩處, 德輔道西</name_tc>
+    <name_en>Kennedy Town Swimming Pool Sitting-out Area, Des Voeux Road West</name_en>
+    <lat>22.287202282091</lat>
+    <long>114.13257171053</long>
+    <name_sc>坚尼地城游泳池休憩处, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001060</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山道, 德輔道西</name_tc>
+    <name_en>Hill Road, Des Voeux Road West</name_en>
+    <lat>22.287192342091</lat>
+    <long>114.13433789053</long>
+    <name_sc>山道, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001061</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>嘉安街, 德輔道西</name_tc>
+    <name_en>Ka On Street, Des Voeux Road West</name_en>
+    <lat>22.287117792091</lat>
+    <long>114.13734316053</long>
+    <name_sc>嘉安街, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002678</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中山紀念公園, 干諾道西</name_tc>
+    <name_en>Sun Yat Sen Memorial Park, Connaught Road West</name_en>
+    <lat>22.289040662091</lat>
+    <long>114.14434647053</long>
+    <name_sc>中山纪念公园, 干诺道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001027</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環 (港澳碼頭)</name_tc>
+    <name_en>Central (Macau Ferry)</name_en>
+    <lat>22.288274152091</lat>
+    <long>114.15042248053</long>
+    <name_sc>中环 (港澳码头)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001044</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>林士街, 德輔道中</name_tc>
+    <name_en>Rumsey Street, Des Voeux Road Central</name_en>
+    <lat>22.286050072091</lat>
+    <long>114.15372775053</long>
+    <name_sc>林士街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001371</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>張振興伉儷書院, 東區走廊</name_tc>
+    <name_en>Chong Gene Hang College, Island Eastern Corridor</name_en>
+    <lat>22.267284472091</lat>
+    <long>114.23771063053</long>
+    <name_sc>张振兴伉俪书院, 东区走廊</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001223</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>宏德居, 柴灣道</name_tc>
+    <name_en>Walton Estate, Chai Wan Road</name_en>
+    <lat>22.263850992091</lat>
+    <long>114.23989662053</long>
+    <name_sc>宏德居, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001224</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>漁灣邨, 柴灣道</name_tc>
+    <name_en>Yue Wan Estate, Chai Wan Road</name_en>
+    <lat>22.265262802091</lat>
+    <long>114.24180700053</long>
+    <name_sc>渔湾邨, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001225</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>常安街, 柴灣道</name_tc>
+    <name_en>Sheung On Street, Chai Wan Road</name_en>
+    <lat>22.265964212091</lat>
+    <long>114.24531836053</long>
+    <name_sc>常安街, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001362</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富欣花園, 小西灣道</name_tc>
+    <name_en>Harmony Garden, Siu Sai Wan Road</name_en>
+    <lat>22.264655872091</lat>
+    <long>114.24820799053</long>
+    <name_sc>富欣花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001369</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富怡花園, 小西灣道</name_tc>
+    <name_en>Cheerful Garden, Siu Sai Wan Road</name_en>
+    <lat>22.262476132091</lat>
+    <long>114.25029280053</long>
+    <name_sc>富怡花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001370</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富景花園, 小西灣道</name_tc>
+    <name_en>Fullview Garden, Siu Sai Wan Road</name_en>
+    <lat>22.263506162091</lat>
+    <long>114.25180554053</long>
+    <name_sc>富景花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001382</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>小西灣 (藍灣半島)</name_tc>
+    <name_en>Siu Sai Wan (Island Resort)</name_en>
+    <lat>22.266350942091</lat>
+    <long>114.25095264053</long>
+    <name_sc>小西湾 (蓝湾半岛)</name_sc>
+  </Station>
+</Route>

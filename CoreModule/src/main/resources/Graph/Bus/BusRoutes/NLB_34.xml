@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_34">
+  <Station>
+    <seq>1</seq>
+    <stopId>152</stopId>
+    <stopName_c>深圳灣口岸</stopName_c>
+    <stopName_s>深圳湾口岸</stopName_s>
+    <stopName_e>Shenzhen Bay Port</stopName_e>
+    <stopLocation_c>深圳灣口岸</stopLocation_c>
+    <stopLocation_s>深圳湾口岸</stopLocation_s>
+    <stopLocation_e>Shenzhen Bay Port</stopLocation_e>
+    <lat>22.49743300</lat>
+    <lng>113.95050900</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>170</stopId>
+    <stopName_c>天盛苑</stopName_c>
+    <stopName_s>天盛苑</stopName_s>
+    <stopName_e>Tin Shing Court</stopName_e>
+    <stopLocation_c>屏廈路</stopLocation_c>
+    <stopLocation_s>屏厦路</stopLocation_s>
+    <stopLocation_e>Ping Ha Road</stopLocation_e>
+    <lat>22.44698800</lat>
+    <lng>114.00279400</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>171</stopId>
+    <stopName_c>天水圍警署</stopName_c>
+    <stopName_s>天水围警署</stopName_s>
+    <stopName_e>Tin Shui Wai Police Station</stopName_e>
+    <stopLocation_c>天耀路</stopLocation_c>
+    <stopLocation_s>天耀路</stopLocation_s>
+    <stopLocation_e>Tin Yiu Road</stopLocation_e>
+    <lat>22.45017100</lat>
+    <lng>114.00250400</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>172</stopId>
+    <stopName_c>嘉湖山莊賞湖居</stopName_c>
+    <stopName_s>嘉湖山庄赏湖居</stopName_s>
+    <stopName_e>Sherwood Court, Kingswood Villas</stopName_e>
+    <stopLocation_c>天湖路</stopLocation_c>
+    <stopLocation_s>天湖路</stopLocation_s>
+    <stopLocation_e>Tin Wu Road</stopLocation_e>
+    <lat>22.45255000</lat>
+    <lng>114.00216900</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>167</stopId>
+    <stopName_c>天水圍公園</stopName_c>
+    <stopName_s>天水围公园</stopName_s>
+    <stopName_e>Tin Shui Wai Park</stopName_e>
+    <stopLocation_c>天瑞路</stopLocation_c>
+    <stopLocation_s>天瑞路</stopLocation_s>
+    <stopLocation_e>Tin Shui Road</stopLocation_e>
+    <lat>22.45455700</lat>
+    <lng>114.00254300</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>166</stopId>
+    <stopName_c>天瑞邨</stopName_c>
+    <stopName_s>天瑞邨</stopName_s>
+    <stopName_e>Tin Shui Estate</stopName_e>
+    <stopLocation_c>天瑞路</stopLocation_c>
+    <stopLocation_s>天瑞路</stopLocation_s>
+    <stopLocation_e>Tin Shui Road</stopLocation_e>
+    <lat>22.45699400</lat>
+    <lng>113.99885700</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>173</stopId>
+    <stopName_c>天頌苑</stopName_c>
+    <stopName_s>天颂苑</stopName_s>
+    <stopName_e>Tin Chung Court</stopName_e>
+    <stopLocation_c>天榮路</stopLocation_c>
+    <stopLocation_s>天荣路</stopLocation_s>
+    <stopLocation_e>Tin Wing Road</stopLocation_e>
+    <lat>22.45986400</lat>
+    <lng>114.00007900</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>174</stopId>
+    <stopName_c>嘉湖山莊麗湖居</stopName_c>
+    <stopName_s>嘉湖山庄丽湖居</stopName_s>
+    <stopName_e>Lynwood Court, Kingswood Villas</stopName_e>
+    <stopLocation_c>天城路</stopLocation_c>
+    <stopLocation_s>天城路</stopLocation_s>
+    <stopLocation_e>Tin Shing Road</stopLocation_e>
+    <lat>22.45893400</lat>
+    <lng>114.00359200</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>175</stopId>
+    <stopName_c>嘉湖山莊景湖居</stopName_c>
+    <stopName_s>嘉湖山庄景湖居</stopName_s>
+    <stopName_e>Kenswood Court, Kingswood Villas</stopName_e>
+    <stopLocation_c>天城路</stopLocation_c>
+    <stopLocation_s>天城路</stopLocation_s>
+    <stopLocation_e>Tin Shing Road</stopLocation_e>
+    <lat>22.45736400</lat>
+    <lng>114.00579700</lng>
+  </Station>
+  <Station>
+    <seq>10</seq>
+    <stopId>162</stopId>
+    <stopName_c>天水圍 (天慈邨)</stopName_c>
+    <stopName_s>天水围 (天慈邨)</stopName_s>
+    <stopName_e>Tin Shui Wai (Tin Tsz Estate)</stopName_e>
+    <stopLocation_c>天喜街</stopLocation_c>
+    <stopLocation_s>天喜街</stopLocation_s>
+    <stopLocation_e>Tin Hei Street</stopLocation_e>
+    <lat>22.45353600</lat>
+    <lng>114.00711100</lng>
+  </Station>
+</Route>

@@ -1,0 +1,333 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_792MI" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002109</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西貢</name_tc>
+    <name_en>Sai Kung</name_en>
+    <lat>22.382282832091</lat>
+    <long>114.27373034053</long>
+    <name_sc>西贡</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002135</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西貢大會堂, 普通道</name_tc>
+    <name_en>Sai Kung Town Hall, Po Tung Road</name_en>
+    <lat>22.382716192091</lat>
+    <long>114.27102432053</long>
+    <name_sc>西贡大会堂, 普通道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002136</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>翠塘花園, 西貢公路</name_tc>
+    <name_en>Lakeside Garden, Hiram's Highway</name_en>
+    <lat>22.380841262091</lat>
+    <long>114.26892301053</long>
+    <name_sc>翠塘花园, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002137</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>菠蘿輋, 西貢公路</name_tc>
+    <name_en>Po Lo Che, Hiram's Highway</name_en>
+    <lat>22.378570522091</lat>
+    <long>114.26558856053</long>
+    <name_sc>菠萝輋, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002138</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北港, 西貢公路</name_tc>
+    <name_en>Pak Kong, Hiram's Highway</name_en>
+    <lat>22.375019182091</lat>
+    <long>114.26166016053</long>
+    <name_sc>北港, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002139</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大涌口, 西貢公路</name_tc>
+    <name_en>Tai Chung Hau, Hiram's Highway</name_en>
+    <lat>22.371752922091</lat>
+    <long>114.25996260053</long>
+    <name_sc>大涌口, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002140</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>白沙臺, 西貢公路</name_tc>
+    <name_en>Habitat, Hiram's Highway</name_en>
+    <lat>22.367535132091</lat>
+    <long>114.26008151053</long>
+    <name_sc>白沙台, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002141</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>白沙灣, 西貢公路</name_tc>
+    <name_en>Pak Sha Wan, Hiram's Highway</name_en>
+    <lat>22.364648942091</lat>
+    <long>114.25934300053</long>
+    <name_sc>白沙湾, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002142</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>漁民新村, 西貢公路</name_tc>
+    <name_en>Fisherman Village, Hiram's Highway</name_en>
+    <lat>22.361835712091</lat>
+    <long>114.25695576053</long>
+    <name_sc>渔民新村, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002143</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北圍, 西貢公路</name_tc>
+    <name_en>Pak Wai, Hiram's Highway</name_en>
+    <lat>22.359800062091</lat>
+    <long>114.25261634053</long>
+    <name_sc>北围, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002144</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>匡湖居, 西貢公路</name_tc>
+    <name_en>Marina Cove, Hiram's Highway</name_en>
+    <lat>22.357039202091</lat>
+    <long>114.25187397053</long>
+    <name_sc>匡湖居, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>003276</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南邊圍, 西貢公路</name_tc>
+    <name_en>Nam Pin Wai, Hiram's Highway</name_en>
+    <lat>22.354350962091</lat>
+    <long>114.25064434053</long>
+    <name_sc>南边围, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>003131</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>響鐘村, 西貢公路</name_tc>
+    <name_en>Heung Chung Village, Hiram's Highway</name_en>
+    <lat>22.351899762091</lat>
+    <long>114.25146968053</long>
+    <name_sc>响钟村, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002145</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>窩美, 西貢公路</name_tc>
+    <name_en>Wo Mei, Hiram's Highway</name_en>
+    <lat>22.351207622091</lat>
+    <long>114.25243351053</long>
+    <name_sc>窝美, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002146</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南圍, 西貢公路</name_tc>
+    <name_en>Nam Wai, Hiram's Highway</name_en>
+    <lat>22.351838892091</lat>
+    <long>114.25321288053</long>
+    <name_sc>南围, 西贡公路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002147</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大埔仔坳, 清水灣道</name_tc>
+    <name_en>Tai Po Tsai Kau, Clear Water Bay Road</name_en>
+    <lat>22.340556672091</lat>
+    <long>114.25843562053</long>
+    <name_sc>大埔仔坳, 清水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>003130</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港科技大學, 大學道</name_tc>
+    <name_en>HK University of Science and Technology, University Road</name_en>
+    <lat>22.338591932091</lat>
+    <long>114.26202701053</long>
+    <name_sc>香港科技大学, 大学道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>002148</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大埔仔村, 清水灣道</name_tc>
+    <name_en>Tai Po Tsai Village, Clear Water Bay Road</name_en>
+    <lat>22.336441682091</lat>
+    <long>114.25940555053</long>
+    <name_sc>大埔仔村, 清水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>002149</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>銀影路, 清水灣道</name_tc>
+    <name_en>Ngan Ying Road, Clear Water Bay Road</name_en>
+    <lat>22.330347172091</lat>
+    <long>114.26273279053</long>
+    <name_sc>银影路, 清水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>002150</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>水邊村, 坑口道</name_tc>
+    <name_en>Shui Bin Tsuen, Hang Hau Road</name_en>
+    <lat>22.321480452091</lat>
+    <long>114.26903120053</long>
+    <name_sc>水边村, 坑口道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>002151</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>半見村, 坑口道</name_tc>
+    <name_en>Boon Kin Village, Hang Hau Road</name_en>
+    <lat>22.316904372091</lat>
+    <long>114.27069797053</long>
+    <name_sc>半见村, 坑口道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>002910</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>明德邨, 寶寧路</name_tc>
+    <name_en>Ming Tak Estate, Po Ning Road</name_en>
+    <lat>22.317519292091</lat>
+    <long>114.26881290053</long>
+    <name_sc>明德邨, 宝宁路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>001737</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>厚德邨, 寶寧路</name_tc>
+    <name_en>Hau Tak Estate, Po Ning Road</name_en>
+    <lat>22.319202182091</lat>
+    <long>114.26406339053</long>
+    <name_sc>厚德邨, 宝宁路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>002905</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳游泳池, 寶順路</name_tc>
+    <name_en>Tseung Kwan O Swimming Pool, Po Shun Road</name_en>
+    <lat>22.316981742091</lat>
+    <long>114.26113476053</long>
+    <name_sc>将军澳游泳池, 宝顺路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>001764</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>調景嶺站, 景嶺路</name_tc>
+    <name_en>Tiu Keng Leng Station, King Ling Road</name_en>
+    <lat>22.305291742091</lat>
+    <long>114.25292725053</long>
+    <name_sc>调景岭站, 景岭路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>26</seq>
+    <stop>002906</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>唐明街公園, 唐明街</name_tc>
+    <name_en>Tong Ming Street Park, Tong Ming Street</name_en>
+    <lat>22.310702812091</lat>
+    <long>114.25902390053</long>
+    <name_sc>唐明街公园, 唐明街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>27</seq>
+    <stop>001728</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>尚德邨尚智樓, 唐明街</name_tc>
+    <name_en>Sheung Chi House Sheung Tak Estate, Tong Ming Street</name_en>
+    <lat>22.311288322091</lat>
+    <long>114.26075763053</long>
+    <name_sc>尚德邨尚智楼, 唐明街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>28</seq>
+    <stop>003159</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳運動場, 寶康路</name_tc>
+    <name_en>Tseung Kwan O Sports Ground, Po Hong Road</name_en>
+    <lat>22.310158322091</lat>
+    <long>114.26320030053</long>
+    <name_sc>将军澳运动场, 宝康路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>29</seq>
+    <stop>001818</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寶盈花園, 寶邑路</name_tc>
+    <name_en>Bauhinia Garden, Po Yap Road</name_en>
+    <lat>22.307711102091</lat>
+    <long>114.26217901053</long>
+    <name_sc>宝盈花园, 宝邑路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>30</seq>
+    <stop>002918</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳站</name_tc>
+    <name_en>Tseung Kwan O Station</name_en>
+    <lat>22.308567362091</lat>
+    <long>114.26004574053</long>
+    <name_sc>将军澳站</name_sc>
+  </Station>
+</Route>

@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_95O" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002956</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鴨脷洲 (利景街)</name_tc>
+    <name_en>Ap Lei Chau (Lee King Street)</name_en>
+    <lat>22.238094992091</lat>
+    <long>114.15319133053</long>
+    <name_sc>鸭脷洲 (利景街)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002203</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>利景街, 利南道</name_tc>
+    <name_en>Lee King Street, Lee Nam Road</name_en>
+    <lat>22.238357942091</lat>
+    <long>114.15239993053</long>
+    <name_sc>利景街, 利南道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002205</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>污水處理廠, 利南道</name_tc>
+    <name_en>Sewage Treatment Plant, Lee Nam Road</name_en>
+    <lat>22.239641852091</lat>
+    <long>114.14975594053</long>
+    <name_sc>污水处理厂, 利南道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002204</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡南路, 利南道</name_tc>
+    <name_en>Yi Nam Road, Lee Nam Road</name_en>
+    <lat>22.241250482091</lat>
+    <long>114.14836660053</long>
+    <name_sc>怡南路, 利南道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002166</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鴨脷洲邨</name_tc>
+    <name_en>Ap Lei Chau Estate</name_en>
+    <lat>22.244376802091</lat>
+    <long>114.15097708053</long>
+    <name_sc>鸭脷洲邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002172</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>利枝道, 鴨脷洲橋道</name_tc>
+    <name_en>Lee Chi Road, Ap Lei Chau Bridge Road</name_en>
+    <lat>22.243305822091</lat>
+    <long>114.15525315053</long>
+    <name_sc>利枝道, 鸭脷洲桥道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002173</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鴨脷洲徑, 鴨脷洲橋道</name_tc>
+    <name_en>Ap Lei Chau Drive, Ap Lei Chau Bridge Road</name_en>
+    <lat>22.243626692091</lat>
+    <long>114.15653776053</long>
+    <name_sc>鸭脷洲径, 鸭脷洲桥道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002160</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>逸港居, 香港仔海傍道</name_tc>
+    <name_en>Ocean Court, Aberdeen Praya Road</name_en>
+    <lat>22.247488362091</lat>
+    <long>114.15902634053</long>
+    <name_sc>逸港居, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002161</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港仔海濱公園, 香港仔海傍道</name_tc>
+    <name_en>Aberdeen Promenade, Aberdeen Praya Road</name_en>
+    <lat>22.246983922091</lat>
+    <long>114.15584999053</long>
+    <name_sc>香港仔海滨公园, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002164</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>崇文街, 香港仔水塘道</name_tc>
+    <name_en>Tsung Man Street, Aberdeen Reservoir Road</name_en>
+    <lat>22.249666202091</lat>
+    <long>114.15592867053</long>
+    <name_sc>崇文街, 香港仔水塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002165</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>漁光村白沙樓, 香港仔水塘道</name_tc>
+    <name_en>Pak Sha Lau Yue Kwong Chuen, Aberdeen Reservoir Road</name_en>
+    <lat>22.251493752091</lat>
+    <long>114.15661982053</long>
+    <name_sc>渔光村白沙楼, 香港仔水塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002365</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>漁光村海鷗樓, 漁光道</name_tc>
+    <name_en>Hoy Au Lau Yue Kwong Chuen, Yue Kwong Road</name_en>
+    <lat>22.251929752091</lat>
+    <long>114.15786263053</long>
+    <name_sc>渔光村海鸥楼, 渔光道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002366</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>扶康會康復中心, 漁光道</name_tc>
+    <name_en>Fu Hong Society Rehabilitation Centre, Yue Kwong Road</name_en>
+    <lat>22.249937652091</lat>
+    <long>114.15891285053</long>
+    <name_sc>扶康会康复中心, 渔光道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002367</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>石排灣邨, 漁光道</name_tc>
+    <name_en>Shek Pai Wan Estate, Yue Kwong Road</name_en>
+    <lat>22.248231762091</lat>
+    <long>114.15774788053</long>
+    <name_sc>石排湾邨, 渔光道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002368</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>漁暉苑日暉閣, 漁光道</name_tc>
+    <name_en>Yat Fai House Yue Fai Court, Yue Kwong Road</name_en>
+    <lat>22.248786452091</lat>
+    <long>114.15676886053</long>
+    <name_sc>渔晖苑日晖阁, 渔光道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002938</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>漁暉苑景暉閣, 漁光道</name_tc>
+    <name_en>King Fai House Yue Fai Court, Yue Kwong Road</name_en>
+    <lat>22.250061482091</lat>
+    <long>114.15715298053</long>
+    <name_sc>渔晖苑景晖阁, 渔光道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>002215</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>洛陽街</name_tc>
+    <name_en>Lok Yeung Street</name_en>
+    <lat>22.249225372091</lat>
+    <long>114.15530381053</long>
+    <name_sc>洛阳街</name_sc>
+  </Station>
+</Route>

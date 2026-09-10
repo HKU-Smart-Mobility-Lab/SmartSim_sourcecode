@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_1MI" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002543</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>黃泥涌水塘公園, 黃泥涌峽道</name_tc>
+    <name_en>Wong Nai Chung Reservoir Park, Wong Nai Chung Gap Road</name_en>
+    <lat>22.257475342091</lat>
+    <long>114.19318927053</long>
+    <name_sc>黄泥涌水塘公园, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002544</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大潭水塘道, 黃泥涌峽道</name_tc>
+    <name_en>Tai Tam Reservoir Road, Wong Nai Chung Gap Road</name_en>
+    <lat>22.257461242091</lat>
+    <long>114.19249610053</long>
+    <name_sc>大潭水塘道, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002545</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港網球中心, 黃泥涌峽道</name_tc>
+    <name_en>Hong Kong Tennis Centre, Wong Nai Chung Gap Road</name_en>
+    <lat>22.259090472091</lat>
+    <long>114.19230905053</long>
+    <name_sc>香港网球中心, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002546</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡園, 黃泥涌峽道</name_tc>
+    <name_en>Woodland Heights, Wong Nai Chung Gap Road</name_en>
+    <lat>22.263140312091</lat>
+    <long>114.18575988053</long>
+    <name_sc>怡园, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002960</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>箕璉閣, 藍塘道</name_tc>
+    <name_en>Green Lane Court, Blue Pool Road</name_en>
+    <lat>22.263250132091</lat>
+    <long>114.18936222053</long>
+    <name_sc>箕琏阁, 蓝塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002961</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>安慧苑, 藍塘道</name_tc>
+    <name_en>Envoy Garden, Blue Pool Road</name_en>
+    <lat>22.264590142091</lat>
+    <long>114.18874770053</long>
+    <name_sc>安慧苑, 蓝塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002402</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>箕璉坊, 藍塘道</name_tc>
+    <name_en>Green Lane, Blue Pool Road</name_en>
+    <lat>22.265580672091</lat>
+    <long>114.18873205053</long>
+    <name_sc>箕琏坊, 蓝塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002492</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>桂芳街, 成和道</name_tc>
+    <name_en>Kwai Fong Street, Sing Woo Road</name_en>
+    <lat>22.266827182091</lat>
+    <long>114.18744416053</long>
+    <name_sc>桂芳街, 成和道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002493</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山村道, 成和道</name_tc>
+    <name_en>Village Road, Sing Woo Road</name_en>
+    <lat>22.268295142091</lat>
+    <long>114.18647527053</long>
+    <name_sc>山村道, 成和道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002453</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>景光街</name_tc>
+    <name_en>King Kwong Street</name_en>
+    <lat>22.268939962091</lat>
+    <long>114.18483901053</long>
+    <name_sc>景光街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002552</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>養和醫院, 黃泥涌道</name_tc>
+    <name_en>Hong Kong Sanatorium and Hospital, Wong Nai Chung Road</name_en>
+    <lat>22.270151022091</lat>
+    <long>114.18267105053</long>
+    <name_sc>养和医院, 黄泥涌道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002553</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>跑馬地馬場, 黃泥涌道</name_tc>
+    <name_en>Happy Valley Racecourse, Wong Nai Chung Road</name_en>
+    <lat>22.271341142091</lat>
+    <long>114.18075706053</long>
+    <name_sc>跑马地马场, 黄泥涌道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002467</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>立德里, 摩理臣山道</name_tc>
+    <name_en>Lap Tak Lane, Morrison Hill Road</name_en>
+    <lat>22.276064312091</lat>
+    <long>114.18020849053</long>
+    <name_sc>立德里, 摩理臣山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002566</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>利景酒店, 灣仔道</name_tc>
+    <name_en>The Charterhouse, Wan Chai Road</name_en>
+    <lat>22.277832632091</lat>
+    <long>114.17916549053</long>
+    <name_sc>利景酒店, 湾仔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002537</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>普樂里, 灣仔道</name_tc>
+    <name_en>Bullock Lane, Wan Chai Road</name_en>
+    <lat>22.276798792091</lat>
+    <long>114.17597252053</long>
+    <name_sc>普乐里, 湾仔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>003415</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>會展站</name_tc>
+    <name_en>Exhibition Centre Station</name_en>
+    <lat>22.281692412091</lat>
+    <long>114.17584606053</long>
+    <name_sc>会展站</name_sc>
+  </Station>
+</Route>

@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_98">
+  <Station>
+    <seq>1</seq>
+    <stopId>181</stopId>
+    <stopName_c>塘福</stopName_c>
+    <stopName_s>塘福</stopName_s>
+    <stopName_e>Tong Fuk</stopName_e>
+    <stopLocation_c>塘福</stopLocation_c>
+    <stopLocation_s>塘福</stopLocation_s>
+    <stopLocation_e>Tong Fuk</stopLocation_e>
+    <lat>22.22761600</lat>
+    <lng>113.93228900</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>246</stopId>
+    <stopName_c>塘福海灘</stopName_c>
+    <stopName_s>塘福海滩</stopName_s>
+    <stopName_e>Tong Fuk Beach</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22894100</lat>
+    <lng>113.93594400</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>247</stopId>
+    <stopName_c>上長沙海灘</stopName_c>
+    <stopName_s>上长沙海滩</stopName_s>
+    <stopName_e>Upper Cheung Sha Beach</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23132900</lat>
+    <lng>113.94176600</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>252</stopId>
+    <stopName_c>長沙下村</stopName_c>
+    <stopName_s>长沙下村</stopName_s>
+    <stopName_e>Cheung Sha Ha Tsuen</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23496500</lat>
+    <lng>113.95717000</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>65</stopId>
+    <stopName_c>伯公坳</stopName_c>
+    <stopName_s>伯公坳</stopName_s>
+    <stopName_e>Pak Kung Au</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.24805400</lat>
+    <lng>113.94313900</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>77</stopId>
+    <stopName_c>東涌消防局</stopName_c>
+    <stopName_s>东涌消防局</stopName_s>
+    <stopName_e>Tung Chung Fire Station</stopName_e>
+    <stopLocation_c>順東路</stopLocation_c>
+    <stopLocation_s>顺东路</stopLocation_s>
+    <stopLocation_e>Shun Tung Road</stopLocation_e>
+    <lat>22.28603000</lat>
+    <lng>113.94105700</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>321</stopId>
+    <stopName_c>東涌纜車站</stopName_c>
+    <stopName_s>东涌缆车站</stopName_s>
+    <stopName_e>Tung Chung Cable Car Terminal</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28930100</lat>
+    <lng>113.93873300</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>79</stopId>
+    <stopName_c>東涌站巴士總站</stopName_c>
+    <stopName_s>东涌站巴士总站</stopName_s>
+    <stopName_e>Tung Chung Station Bus Terminus</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28986200</lat>
+    <lng>113.93961600</lng>
+  </Station>
+</Route>

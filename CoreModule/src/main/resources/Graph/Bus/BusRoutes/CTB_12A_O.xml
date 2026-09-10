@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_12AO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001157</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>金鐘 (添馬街)</name_tc>
+    <name_en>Admiralty (Tamar Street)</name_en>
+    <lat>22.279161072091</lat>
+    <long>114.16399066053</long>
+    <name_sc>金钟 (添马街)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001041</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港公園, 紅棉路</name_tc>
+    <name_en>Hong Kong Park, Cotton Tree Drive</name_en>
+    <lat>22.277664742091</lat>
+    <long>114.16044539053</long>
+    <name_sc>香港公园, 红棉路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001085</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>女青年會, 麥當勞道</name_tc>
+    <name_en>YWCA, MacDonnell Road</name_en>
+    <lat>22.275806862091</lat>
+    <long>114.15609299053</long>
+    <name_sc>女青年会, 麦当劳道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001086</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>纜車徑, 麥當勞道</name_tc>
+    <name_en>Tramway Path, MacDonnell Road</name_en>
+    <lat>22.275547472091</lat>
+    <long>114.15731072053</long>
+    <name_sc>缆车径, 麦当劳道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001087</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖保羅男女中學, 麥當勞道</name_tc>
+    <name_en>St. Paul's Co-educational College, MacDonnell Road</name_en>
+    <lat>22.275489902091</lat>
+    <long>114.15810184053</long>
+    <name_sc>圣保罗男女中学, 麦当劳道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001088</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>龍景樓, 麥當勞道</name_tc>
+    <name_en>Dragon View, MacDonnell Road</name_en>
+    <lat>22.275341822091</lat>
+    <long>114.15902156053</long>
+    <name_sc>龙景楼, 麦当劳道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001089</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>外交部駐港特派員公署, 麥當勞道</name_tc>
+    <name_en>Office of The PRC Ministry of Foreign Affairs, MacDonnell Road</name_en>
+    <lat>22.275401042091</lat>
+    <long>114.16118587053</long>
+    <name_sc>外交部驻港特派员公署, 麦当劳道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>002592</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港公園, 堅尼地道</name_tc>
+    <name_en>Hong Kong Park, Kennedy Road</name_en>
+    <lat>22.276056952091</lat>
+    <long>114.16054945053</long>
+    <name_sc>香港公园, 坚尼地道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001077</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖若瑟書院, 堅尼地道</name_tc>
+    <name_en>St. Joseph's College, Kennedy Road</name_en>
+    <lat>22.276268212091</lat>
+    <long>114.15883771053</long>
+    <name_sc>圣若瑟书院, 坚尼地道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001078</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>堅麗閣, 堅尼地道</name_tc>
+    <name_en>Kennedy Heights, Kennedy Road</name_en>
+    <lat>22.276481502091</lat>
+    <long>114.15748729053</long>
+    <name_sc>坚丽阁, 坚尼地道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001073</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖約翰座堂, 花園道</name_tc>
+    <name_en>St. John's Cathedral, Garden Road</name_en>
+    <lat>22.278373862091</lat>
+    <long>114.15978086053</long>
+    <name_sc>圣约翰座堂, 花园道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001122</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>滙豐總行大廈, 皇后大道中</name_tc>
+    <name_en>HSBC Main Building, Queen's Road Central</name_en>
+    <lat>22.279919512091</lat>
+    <long>114.15903769053</long>
+    <name_sc>滙丰总行大厦, 皇后大道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001106</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>畢打街</name_tc>
+    <name_en>Pedder Street</name_en>
+    <lat>22.281823852091</lat>
+    <long>114.15738082053</long>
+    <name_sc>毕打街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001030</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>怡和大廈, 干諾道中</name_tc>
+    <name_en>Jardine House, Connaught Road Central</name_en>
+    <lat>22.282618792091</lat>
+    <long>114.15929917053</long>
+    <name_sc>怡和大厦, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001024</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>遮打大廈, 遮打道</name_tc>
+    <name_en>Chater House, Chater Road</name_en>
+    <lat>22.281877032091</lat>
+    <long>114.15841707053</long>
+    <name_sc>遮打大厦, 遮打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001025</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>皇后像廣場, 遮打道</name_tc>
+    <name_en>Statue Square, Chater Road</name_en>
+    <lat>22.281482342091</lat>
+    <long>114.16005494053</long>
+    <name_sc>皇后像广场, 遮打道</name_sc>
+  </Station>
+</Route>

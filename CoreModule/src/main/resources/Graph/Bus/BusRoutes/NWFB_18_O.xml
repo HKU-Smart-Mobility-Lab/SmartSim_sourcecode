@@ -1,0 +1,256 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_18O" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002800</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北角 (健康中街)</name_tc>
+    <name_en>North Point (Healthy Street Central)</name_en>
+    <lat>22.291746212091</lat>
+    <long>114.20576562053</long>
+    <name_sc>北角 (健康中街)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001277</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>健威花園, 英皇道</name_tc>
+    <name_en>Healthy Gardens, King's Road</name_en>
+    <lat>22.291810122091</lat>
+    <long>114.20389006053</long>
+    <name_sc>健威花园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001279</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>琴行街, 英皇道</name_tc>
+    <name_en>Kam Hong Street, King's Road</name_en>
+    <lat>22.291204122091</lat>
+    <long>114.20095851053</long>
+    <name_sc>琴行街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001280</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新都城大廈, 英皇道</name_tc>
+    <name_en>Metropole Building, King's Road</name_en>
+    <lat>22.290876932091</lat>
+    <long>114.19937984053</long>
+    <name_sc>新都城大厦, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001364</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長康街, 英皇道</name_tc>
+    <name_en>Cheung Hong Street, King's Road</name_en>
+    <lat>22.290176642091</lat>
+    <long>114.19594569053</long>
+    <name_sc>长康街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001283</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>炮台山站, 英皇道</name_tc>
+    <name_en>Fortress Hill Station, King's Road</name_en>
+    <lat>22.288146742091</lat>
+    <long>114.19355472053</long>
+    <name_sc>炮台山站, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001285</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>清風街天橋, 英皇道</name_tc>
+    <name_en>Tsing Fung Street flyover, King's Road</name_en>
+    <lat>22.286174722091</lat>
+    <long>114.19303544053</long>
+    <name_sc>清风街天桥, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002568</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>百德新街, 告士打道</name_tc>
+    <name_en>Paterson Street, Gloucester Road</name_en>
+    <lat>22.282502402091</lat>
+    <long>114.18503389053</long>
+    <name_sc>百德新街, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002424</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>灣景中心大廈, 港灣道</name_tc>
+    <name_en>Causeway Centre, Harbour Road</name_en>
+    <lat>22.280746782091</lat>
+    <long>114.17625590053</long>
+    <name_sc>湾景中心大厦, 港湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002964</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港會議展覽中心, 港灣道</name_tc>
+    <name_en>HK Convention &amp; Exhibition Centre, Harbour Road</name_en>
+    <lat>22.280558592091</lat>
+    <long>114.17348404053</long>
+    <name_sc>香港会议展览中心, 港湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002965</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>瑞安中心, 港灣道</name_tc>
+    <name_en>Shui On Centre, Harbour Road</name_en>
+    <lat>22.280427602091</lat>
+    <long>114.17131058053</long>
+    <name_sc>瑞安中心, 港湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001033</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>皇后像廣場, 干諾道中</name_tc>
+    <name_en>Statue Square, Connaught Road Central</name_en>
+    <lat>22.281992192091</lat>
+    <long>114.16003822053</long>
+    <name_sc>皇后像广场, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001034</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>砵典乍街, 干諾道中</name_tc>
+    <name_en>Pottinger Street, Connaught Road Central</name_en>
+    <lat>22.283587582091</lat>
+    <long>114.15730419053</long>
+    <name_sc>砵典乍街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001036</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>租庇利街, 干諾道中</name_tc>
+    <name_en>Jubilee Street, Connaught Road Central</name_en>
+    <lat>22.285203642091</lat>
+    <long>114.15604393053</long>
+    <name_sc>租庇利街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001185</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>永和街, 干諾道中</name_tc>
+    <name_en>Wing Wo Street, Connaught Road Central</name_en>
+    <lat>22.285954582091</lat>
+    <long>114.15497687053</long>
+    <name_sc>永和街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001038</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>永安中心, 干諾道中</name_tc>
+    <name_en>Wing On Centre, Connaught Road Central</name_en>
+    <lat>22.286883032091</lat>
+    <long>114.15318275053</long>
+    <name_sc>永安中心, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001191</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>高樂花園, 干諾道西</name_tc>
+    <name_en>Connaught Garden, Connaught Road West</name_en>
+    <lat>22.288542812091</lat>
+    <long>114.14171663053</long>
+    <name_sc>高乐花园, 干诺道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001070</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山道, 德輔道西</name_tc>
+    <name_en>Hill Road, Des Voeux Road West</name_en>
+    <lat>22.286627542091</lat>
+    <long>114.13607459053</long>
+    <name_sc>山道, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001183</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西祥街</name_tc>
+    <name_en>Sai Cheung Street</name_en>
+    <lat>22.285065892091</lat>
+    <long>114.13168092053</long>
+    <name_sc>西祥街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001003</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山市街, 卑路乍街</name_tc>
+    <name_en>Sands Street, Belcher's Street</name_en>
+    <lat>22.283632272091</lat>
+    <long>114.13063421053</long>
+    <name_sc>山市街, 卑路乍街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>001004</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北街, 卑路乍街</name_tc>
+    <name_en>North Street, Belcher's Street</name_en>
+    <lat>22.282646942091</lat>
+    <long>114.12866820053</long>
+    <name_sc>北街, 卑路乍街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>002590</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>加多近街</name_tc>
+    <name_en>Cadogan Street</name_en>
+    <lat>22.282790252091</lat>
+    <long>114.12590822053</long>
+    <name_sc>加多近街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>001177</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>卑路乍灣</name_tc>
+    <name_en>Belcher Bay</name_en>
+    <lat>22.284611882091</lat>
+    <long>114.12845352053</long>
+    <name_sc>卑路乍湾</name_sc>
+  </Station>
+</Route>

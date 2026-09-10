@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_702BO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>003428</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>白田 (北)</name_tc>
+    <name_en>Pak Tin (North)</name_en>
+    <lat>22.336440972091</lat>
+    <long>114.16829083053</long>
+    <name_sc>白田 (北)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002826</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>白田邨第 9 座, 白雲街</name_tc>
+    <name_en>Block 9 Pak Tin Estate, Pak Wan Street</name_en>
+    <lat>22.336905632091</lat>
+    <long>114.16561953053</long>
+    <name_sc>白田邨第 9 座, 白云街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002825</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>白田邨</name_tc>
+    <name_en>Pak Tin Estate</name_en>
+    <lat>22.336271232091</lat>
+    <long>114.16594467053</long>
+    <name_sc>白田邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002827</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>白田邨麗田樓, 偉倫街</name_tc>
+    <name_en>Lai Tin House Pak Tin Estate, Wai Lun Street</name_en>
+    <lat>22.335019812091</lat>
+    <long>114.16727682053</long>
+    <name_sc>白田邨丽田楼, 伟伦街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002829</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聖方濟愛德小學, 南昌街</name_tc>
+    <name_en>St. Francis of Assisi's Caritas School, Nam Cheong Street</name_en>
+    <lat>22.333337732091</lat>
+    <long>114.16703647053</long>
+    <name_sc>圣方济爱德小学, 南昌街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>003191</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>石硤尾商場, 南昌街</name_tc>
+    <name_en>Shek Kip Mei Commercial Centre, Nam Cheong Street</name_en>
+    <lat>22.332314562091</lat>
+    <long>114.16611713053</long>
+    <name_sc>石硖尾商场, 南昌街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002869</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北河街, 元州街</name_tc>
+    <name_en>Pei Ho Street, Un Chau Street</name_en>
+    <lat>22.331446102091</lat>
+    <long>114.16427998053</long>
+    <name_sc>北河街, 元州街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002815</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>福榮街, 欽州街</name_tc>
+    <name_en>Fuk Wing Street, Yen Chow Street</name_en>
+    <lat>22.332772872091</lat>
+    <long>114.16201740053</long>
+    <name_sc>福荣街, 钦州街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002884</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大南街, 欽州街</name_tc>
+    <name_en>Tai Nan Street, Yen Chow Street</name_en>
+    <lat>22.330220342091</lat>
+    <long>114.15972173053</long>
+    <name_sc>大南街, 钦州街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001639</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>通州街公園, 欽州街</name_tc>
+    <name_en>Tung Chau Street Park, Yen Chow Street</name_en>
+    <lat>22.327888652091</lat>
+    <long>114.15764465053</long>
+    <name_sc>通州街公园, 钦州街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002593</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富昌邨, 深旺道</name_tc>
+    <name_en>Fu Cheong Estate, Sham Mong Road</name_en>
+    <lat>22.327516752091</lat>
+    <long>114.15422057053</long>
+    <name_sc>富昌邨, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002882</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東京街西, 深旺道</name_tc>
+    <name_en>Tonkin Street West, Sham Mong Road</name_en>
+    <lat>22.329508852091</lat>
+    <long>114.15174904053</long>
+    <name_sc>东京街西, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>003222</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海麗邨, 深旺道</name_tc>
+    <name_en>Hoi Lai Estate, Sham Mong Road</name_en>
+    <lat>22.332368662091</lat>
+    <long>114.14758125053</long>
+    <name_sc>海丽邨, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002890</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>泓景臺, 深盛路</name_tc>
+    <name_en>Banyan Garden, Sham Shing Road</name_en>
+    <lat>22.333776402091</lat>
+    <long>114.14831424053</long>
+    <name_sc>泓景台, 深盛路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>003228</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>碧海藍天, 興華街西</name_tc>
+    <name_en>AquaMarine, Hing Wah Street West</name_en>
+    <lat>22.332980562091</lat>
+    <long>114.14973728053</long>
+    <name_sc>碧海蓝天, 兴华街西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>003546</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新巴西九龍車廠, 興華街西</name_tc>
+    <name_en>New World First Bus West Kowloon Depot, Hing Wah Street West</name_en>
+    <lat>22.329684762091</lat>
+    <long>114.14503902053</long>
+    <name_sc>新巴西九龙车厂, 兴华街西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>003544</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海盈邨</name_tc>
+    <name_en>Hoi Ying Estate</name_en>
+    <lat>22.327585382091</lat>
+    <long>114.14885613053</long>
+    <name_sc>海盈邨</name_sc>
+  </Station>
+</Route>

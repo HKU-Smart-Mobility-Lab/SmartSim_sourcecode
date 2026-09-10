@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_N72I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001252</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>鰂魚涌 (海澤街)</name_tc>
+    <name_en>Quarry Bay (Hoi Chak Street)</name_en>
+    <lat>22.290802852091</lat>
+    <long>114.21012317053</long>
+    <name_sc>鲗鱼涌 (海泽街)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001274</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>民新街, 英皇道</name_tc>
+    <name_en>Mansion Street, King's Road</name_en>
+    <lat>22.289926312091</lat>
+    <long>114.20930325053</long>
+    <name_sc>民新街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001275</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>模範邨, 英皇道</name_tc>
+    <name_en>Model Housing Estate, King's Road</name_en>
+    <lat>22.291544482091</lat>
+    <long>114.20766679053</long>
+    <name_sc>模范邨, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001276</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>健康村, 英皇道</name_tc>
+    <name_en>Healthy Village, King's Road</name_en>
+    <lat>22.291912702091</lat>
+    <long>114.20634072053</long>
+    <name_sc>健康村, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001277</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>健威花園, 英皇道</name_tc>
+    <name_en>Healthy Gardens, King's Road</name_en>
+    <lat>22.291810122091</lat>
+    <long>114.20389006053</long>
+    <name_sc>健威花园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001279</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>琴行街, 英皇道</name_tc>
+    <name_en>Kam Hong Street, King's Road</name_en>
+    <lat>22.291204122091</lat>
+    <long>114.20095851053</long>
+    <name_sc>琴行街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001280</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>新都城大廈, 英皇道</name_tc>
+    <name_en>Metropole Building, King's Road</name_en>
+    <lat>22.290876932091</lat>
+    <long>114.19937984053</long>
+    <name_sc>新都城大厦, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001281</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>美麗閣, 英皇道</name_tc>
+    <name_en>Mary Court, King's Road</name_en>
+    <lat>22.290567652091</lat>
+    <long>114.19788360053</long>
+    <name_sc>美丽阁, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001282</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>新時代廣場, 英皇道</name_tc>
+    <name_en>New Trend Plaza, King's Road</name_en>
+    <lat>22.289909792091</lat>
+    <long>114.19515688053</long>
+    <name_sc>新时代广场, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001283</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>炮台山站, 英皇道</name_tc>
+    <name_en>Fortress Hill Station, King's Road</name_en>
+    <lat>22.288146742091</lat>
+    <long>114.19355472053</long>
+    <name_sc>炮台山站, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001286</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>清風街, 英皇道</name_tc>
+    <name_en>Tsing Fung Street, King's Road</name_en>
+    <lat>22.284713662091</lat>
+    <long>114.19291666053</long>
+    <name_sc>清风街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001215</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>香港中央圖書館, 高士威道</name_tc>
+    <name_en>Hong Kong Central Library, Causeway Road</name_en>
+    <lat>22.280082042091</lat>
+    <long>114.18887826053</long>
+    <name_sc>香港中央图书馆, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002439</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>希慎廣場, 軒尼詩道</name_tc>
+    <name_en>Hysan Place, Hennessy Road</name_en>
+    <lat>22.279999772091</lat>
+    <long>114.18335916053</long>
+    <name_sc>希慎广场, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002404</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>堅拿道巴士專用線</name_tc>
+    <name_en>Canal Road bus only road</name_en>
+    <lat>22.278043882091</lat>
+    <long>114.18120688053</long>
+    <name_sc>坚拿道巴士专用线</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002470</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>跑馬地馬場, 摩理臣山道</name_tc>
+    <name_en>Happy Valley Racecourse, Morrison Hill Road</name_en>
+    <lat>22.275360852091</lat>
+    <long>114.18042067053</long>
+    <name_sc>跑马地马场, 摩理臣山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002348</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>香港仔隧道收費廣場</name_tc>
+    <name_en>Aberdeen Tunnel Toll Plaza</name_en>
+    <lat>22.249770482091</lat>
+    <long>114.17533612053</long>
+    <name_sc>香港仔隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002371</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>警校道</name_tc>
+    <name_en>Police School Road</name_en>
+    <lat>22.246532202091</lat>
+    <long>114.16907934053</long>
+    <name_sc>警校道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002222</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>陳白沙紀念中學, 南朗山道</name_tc>
+    <name_en>Chan Pak Sha School, Nam Long Shan Road</name_en>
+    <lat>22.245721242091</lat>
+    <long>114.16673015053</long>
+    <name_sc>陈白沙纪念中学, 南朗山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002357</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>南朗山道, 黃竹坑道</name_tc>
+    <name_en>Nam Long Shan Road, Wong Chuk Hang Road</name_en>
+    <lat>22.248327512091</lat>
+    <long>114.16606157053</long>
+    <name_sc>南朗山道, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002358</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>勝利工廠大廈, 黃竹坑道</name_tc>
+    <name_en>Victory Factory Building, Wong Chuk Hang Road</name_en>
+    <lat>22.248392422091</lat>
+    <long>114.16314899053</long>
+    <name_sc>胜利工厂大厦, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>002160</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>逸港居, 香港仔海傍道</name_tc>
+    <name_en>Ocean Court, Aberdeen Praya Road</name_en>
+    <lat>22.247488362091</lat>
+    <long>114.15902634053</long>
+    <name_sc>逸港居, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>002161</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>香港仔海濱公園, 香港仔海傍道</name_tc>
+    <name_en>Aberdeen Promenade, Aberdeen Praya Road</name_en>
+    <lat>22.246983922091</lat>
+    <long>114.15584999053</long>
+    <name_sc>香港仔海滨公园, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>002215</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>洛陽街</name_tc>
+    <name_en>Lok Yeung Street</name_en>
+    <lat>22.249225372091</lat>
+    <long>114.15530381053</long>
+    <name_sc>洛阳街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>002158</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>漁暉道, 香港仔大道</name_tc>
+    <name_en>Yue Fai Road, Aberdeen Main Road</name_en>
+    <lat>22.248585702091</lat>
+    <long>114.15575506053</long>
+    <name_sc>渔晖道, 香港仔大道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>002162</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>香港仔魚類批發市場, 香港仔海傍道</name_tc>
+    <name_en>Aberdeen Wholesale Fish Market, Aberdeen Praya Road</name_en>
+    <lat>22.247980382091</lat>
+    <long>114.15243083053</long>
+    <name_sc>香港仔鱼类批发市场, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>002296</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>興偉工業中心, 田灣海旁道</name_tc>
+    <name_en>Hing Wai Industrial Centre, Tin Wan Praya Road</name_en>
+    <lat>22.248569812091</lat>
+    <long>114.14726387053</long>
+    <name_sc>兴伟工业中心, 田湾海旁道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>002297</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>牛奶公司冰廠及冷房, 田灣海旁道</name_tc>
+    <name_en>Dairy Farm Ice &amp; Cold Storage, Tin Wan Praya Road</name_en>
+    <lat>22.248590042091</lat>
+    <long>114.14442990053</long>
+    <name_sc>牛奶公司冰厂及冷房, 田湾海旁道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>002372</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>華貴邨</name_tc>
+    <name_en>Wah Kwai Estate</name_en>
+    <lat>22.249877332091</lat>
+    <long>114.13994005053</long>
+    <name_sc>华贵邨</name_sc>
+  </Station>
+</Route>

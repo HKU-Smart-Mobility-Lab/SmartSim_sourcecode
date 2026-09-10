@@ -1,0 +1,388 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_694I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002917</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>調景嶺站</name_tc>
+    <name_en>Tiu Keng Leng Station</name_en>
+    <lat>22.304894682091</lat>
+    <long>114.25161911053</long>
+    <name_sc>调景岭站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001821</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>健明邨, 景嶺路</name_tc>
+    <name_en>Kin Ming Estate, King Ling Road</name_en>
+    <lat>22.306625192091</lat>
+    <long>114.25182331053</long>
+    <name_sc>健明邨, 景岭路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002906</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>唐明街公園, 唐明街</name_tc>
+    <name_en>Tong Ming Street Park, Tong Ming Street</name_en>
+    <lat>22.310702812091</lat>
+    <long>114.25902390053</long>
+    <name_sc>唐明街公园, 唐明街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002933</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>佛教志蓮小學, 唐俊街</name_tc>
+    <name_en>Chi Lin Buddhist Primary School, Tong Chun Street</name_en>
+    <lat>22.309853582091</lat>
+    <long>114.26052688053</long>
+    <name_sc>佛教志莲小学, 唐俊街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001826</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳廣場, 寶邑路</name_tc>
+    <name_en>Tseung Kwan O Plaza, Po Yap Road</name_en>
+    <lat>22.307988842091</lat>
+    <long>114.26243839053</long>
+    <name_sc>将军澳广场, 宝邑路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001752</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新寶城, 銀澳路</name_tc>
+    <name_en>La Cite Noble, Ngan O Road</name_en>
+    <lat>22.314385862091</lat>
+    <long>114.26662602053</long>
+    <name_sc>新宝城, 银澳路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001736</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南豐廣場, 培成路</name_tc>
+    <name_en>Nan Fung Plaza, Pui Shing Road</name_en>
+    <lat>22.315095992091</lat>
+    <long>114.26411167053</long>
+    <name_sc>南丰广场, 培成路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001737</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>厚德邨, 寶寧路</name_tc>
+    <name_en>Hau Tak Estate, Po Ning Road</name_en>
+    <lat>22.319202182091</lat>
+    <long>114.26406339053</long>
+    <name_sc>厚德邨, 宝宁路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001753</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>景林邨, 寶琳北路</name_tc>
+    <name_en>King Lam Estate, Po Lam Road North</name_en>
+    <lat>22.322157142091</lat>
+    <long>114.26110043053</long>
+    <name_sc>景林邨, 宝琳北路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001673</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>欣明苑, 寶琳北路</name_tc>
+    <name_en>Yan Ming Court, Po Lam Road North</name_en>
+    <lat>22.325064162091</lat>
+    <long>114.25896008053</long>
+    <name_sc>欣明苑, 宝琳北路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001738</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>英明苑, 寶琳北路</name_tc>
+    <name_en>Ying Ming Court, Po Lam Road North</name_en>
+    <lat>22.327066292091</lat>
+    <long>114.25610153053</long>
+    <name_sc>英明苑, 宝琳北路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001674</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寶林邨寶仁樓, 寶琳北路</name_tc>
+    <name_en>Po Yan House Po Lam Estate, Po Lam Road North</name_en>
+    <lat>22.326301492091</lat>
+    <long>114.25196187053</long>
+    <name_sc>宝林邨宝仁楼, 宝琳北路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>003234</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富麗花園, 寶康路</name_tc>
+    <name_en>Finery Park, Po Hong Road</name_en>
+    <lat>22.322887942091</lat>
+    <long>114.25414805053</long>
+    <name_sc>富丽花园, 宝康路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001760</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>茵怡花園, 寶康路</name_tc>
+    <name_en>Verbena Heights, Po Hong Road</name_en>
+    <lat>22.321848032091</lat>
+    <long>114.25538107053</long>
+    <name_sc>茵怡花园, 宝康路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001759</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寶康公園, 寶康路</name_tc>
+    <name_en>Po Hong Park, Po Hong Road</name_en>
+    <lat>22.318971602091</lat>
+    <long>114.25648629053</long>
+    <name_sc>宝康公园, 宝康路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>003589</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳隧道巴士轉乘站</name_tc>
+    <name_en>Tseung Kwan O Tunnel Bus-Bus Interchange</name_en>
+    <lat>22.315073802091</lat>
+    <long>114.24024319053</long>
+    <name_sc>将军澳隧道巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>002656</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>藍田分科診所, 啟田道</name_tc>
+    <name_en>Lam Tin Polyclinic, Kai Tin Road</name_en>
+    <lat>22.310470492091</lat>
+    <long>114.23354641053</long>
+    <name_sc>蓝田分科诊所, 启田道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001491</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>啟田商場, 啟田道</name_tc>
+    <name_en>Kai Tin Shopping Centre, Kai Tin Road</name_en>
+    <lat>22.308503542091</lat>
+    <long>114.23445297053</long>
+    <name_sc>启田商场, 启田道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001492</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聖公會基孝中學, 啟田道</name_tc>
+    <name_en>SKH Kei Hau Secondary School, Kai Tin Road</name_en>
+    <lat>22.305971352091</lat>
+    <long>114.23544646053</long>
+    <name_sc>圣公会基孝中学, 启田道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001463</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東區海底隧道收費廣場</name_tc>
+    <name_en>Eastern Harbour Crossing Toll Plaza</name_en>
+    <lat>22.300498232091</lat>
+    <long>114.23351297053</long>
+    <name_sc>东区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>001316</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西灣河站, 太安街</name_tc>
+    <name_en>Sai Wan Ho Station, Tai On Street</name_en>
+    <lat>22.282354632091</lat>
+    <long>114.22239868053</long>
+    <name_sc>西湾河站, 太安街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>001297</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海晏街, 筲箕灣道</name_tc>
+    <name_en>Hoi An Street, Shau Kei Wan Road</name_en>
+    <lat>22.280776032091</lat>
+    <long>114.22363882053</long>
+    <name_sc>海晏街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>001298</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>愛秩序灣道, 筲箕灣道</name_tc>
+    <name_en>Aldrich Bay Road, Shau Kei Wan Road</name_en>
+    <lat>22.280349712091</lat>
+    <long>114.22504094053</long>
+    <name_sc>爱秩序湾道, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>001299</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南安里, 筲箕灣道</name_tc>
+    <name_en>Nam On Lane, Shau Kei Wan Road</name_en>
+    <lat>22.277849882091</lat>
+    <long>114.22690650053</long>
+    <name_sc>南安里, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>001216</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>阿公岩道, 柴灣道</name_tc>
+    <name_en>A Kung Ngam Road, Chai Wan Road</name_en>
+    <lat>22.274447992091</lat>
+    <long>114.23121621053</long>
+    <name_sc>阿公岩道, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>26</seq>
+    <stop>001217</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鯉魚門公園, 柴灣道</name_tc>
+    <name_en>Lei Yue Mun Park, Chai Wan Road</name_en>
+    <lat>22.273682822091</lat>
+    <long>114.23182613053</long>
+    <name_sc>鲤鱼门公园, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>27</seq>
+    <stop>001218</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大潭道, 柴灣道</name_tc>
+    <name_en>Tai Tam Road, Chai Wan Road</name_en>
+    <lat>22.271469842091</lat>
+    <long>114.23323635053</long>
+    <name_sc>大潭道, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>28</seq>
+    <stop>001219</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東區醫院, 柴灣道</name_tc>
+    <name_en>Eastern Hospital, Chai Wan Road</name_en>
+    <lat>22.268521772091</lat>
+    <long>114.23362526053</long>
+    <name_sc>东区医院, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>29</seq>
+    <stop>001220</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>高威閣, 柴灣道</name_tc>
+    <name_en>Koway Court, Chai Wan Road</name_en>
+    <lat>22.266776752091</lat>
+    <long>114.23370630053</long>
+    <name_sc>高威阁, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>30</seq>
+    <stop>001221</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>康民街, 柴灣道</name_tc>
+    <name_en>Hong Man Street, Chai Wan Road</name_en>
+    <lat>22.264455262091</lat>
+    <long>114.23464877053</long>
+    <name_sc>康民街, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>31</seq>
+    <stop>001222</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡泰街, 柴灣道</name_tc>
+    <name_en>Yee Tai Street, Chai Wan Road</name_en>
+    <lat>22.263309472091</lat>
+    <long>114.23896966053</long>
+    <name_sc>怡泰街, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>32</seq>
+    <stop>001224</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>漁灣邨, 柴灣道</name_tc>
+    <name_en>Yue Wan Estate, Chai Wan Road</name_en>
+    <lat>22.265262802091</lat>
+    <long>114.24180700053</long>
+    <name_sc>渔湾邨, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>33</seq>
+    <stop>001225</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>常安街, 柴灣道</name_tc>
+    <name_en>Sheung On Street, Chai Wan Road</name_en>
+    <lat>22.265964212091</lat>
+    <long>114.24531836053</long>
+    <name_sc>常安街, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>34</seq>
+    <stop>001362</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富欣花園, 小西灣道</name_tc>
+    <name_en>Harmony Garden, Siu Sai Wan Road</name_en>
+    <lat>22.264655872091</lat>
+    <long>114.24820799053</long>
+    <name_sc>富欣花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>35</seq>
+    <stop>001366</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>小西灣邨</name_tc>
+    <name_en>Siu Sai Wan Estate</name_en>
+    <lat>22.262691022091</lat>
+    <long>114.24914783053</long>
+    <name_sc>小西湾邨</name_sc>
+  </Station>
+</Route>

@@ -1,0 +1,300 @@
+{
+  "AEL": {
+    "AWE": {
+      "HOK": ["AIR", "TSY", "KOW", "HOK"]
+    },
+    "HOK": {
+      "AWE": ["KOW", "TSY", "AIR", "AWE"]
+    }
+  },
+  "DRL": {
+    "SUN": {
+      "DIS": ["DIS"]
+    },
+    "DIS": {
+      "SUN": ["SUN"]
+    }
+  },
+  "EAL": {
+    "LMC": {
+      "ADM": [
+        "SHS",
+        "FAN",
+        "TWO",
+        "TAP",
+        "UNI",
+        "FOT",
+        "SHT",
+        "TAW",
+        "KOT",
+        "MKK",
+        "HUH",
+        "EXC",
+        "ADM"
+      ]
+    },
+    "LOW": {
+      "ADM": [
+        "SHS",
+        "FAN",
+        "TWO",
+        "TAP",
+        "UNI",
+        "FOT",
+        "SHT",
+        "TAW",
+        "KOT",
+        "MKK",
+        "HUH",
+        "EXC",
+        "ADM"
+      ]
+    },
+    "ADM": {
+      "LMC": [
+        "EXC",
+        "HUH",
+        "MKK",
+        "KOT",
+        "TAW",
+        "SHT",
+        "FOT",
+        "UNI",
+        "TAP",
+        "TWO",
+        "FAN",
+        "SHS",
+        "LMC"
+      ],
+      "LOW": [
+        "EXC",
+        "HUH",
+        "MKK",
+        "KOT",
+        "TAW",
+        "SHT",
+        "FOT",
+        "UNI",
+        "TAP",
+        "TWO",
+        "FAN",
+        "SHS",
+        "LOW"
+      ]
+    }
+  },
+  "ISL": {
+    "CHW": {
+      "KET": [
+        "HFC",
+        "SKW",
+        "SWH",
+        "TAK",
+        "QUB",
+        "NOP",
+        "FOH",
+        "TIH",
+        "CAB",
+        "WAC",
+        "ADM",
+        "CEN",
+        "SHW",
+        "SYP",
+        "HKU",
+        "KET"
+      ]
+    },
+    "KET": {
+      "CHW": [
+        "HKU",
+        "SYP",
+        "SHW",
+        "CEN",
+        "ADM",
+        "WAC",
+        "CAB",
+        "TIH",
+        "FOH",
+        "NOP",
+        "QUB",
+        "TAK",
+        "SWH",
+        "SKW",
+        "HFC",
+        "CHW"
+      ]
+    }
+  },
+  "KTL": {
+    "TIK": {
+      "WHA": [
+        "YAT",
+        "LAT",
+        "KWT",
+        "NTK",
+        "KOB",
+        "CHH",
+        "DIH",
+        "WTS",
+        "LOF",
+        "KOT",
+        "SKM",
+        "PRE",
+        "MOK",
+        "YMT",
+        "HOM",
+        "WHA"
+      ]
+    },
+    "WHA": {
+      "TIK": [
+        "HOM",
+        "YMT",
+        "MOK",
+        "PRE",
+        "SKM",
+        "KOT",
+        "LOF",
+        "WTS",
+        "DIH",
+        "CHH",
+        "KOB",
+        "NTK",
+        "KWT",
+        "LAT",
+        "YAT",
+        "TIK"
+      ]
+    }
+  },
+  "TML": {
+    "WKS": {
+      "TUM": [
+        "MOS",
+        "HEO",
+        "TSH",
+        "SHM",
+        "CIO",
+        "STW",
+        "CKT",
+        "TAW",
+        "HIK",
+        "DIH",
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ]
+    },
+    "TUM": {
+      "WKS": [
+        "SIH",
+        "TIS",
+        "LOP",
+        "YUL",
+        "KSR",
+        "TWW",
+        "MEF",
+        "NAC",
+        "AUS",
+        "ETS",
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    }
+  },
+  "TCL": {
+    "TUC": {
+      "HOK": ["SUN", "TSY", "LAK", "NAC", "OLY", "KOW", "HOK"]
+    },
+    "HOK": {
+      "TUC": ["KOW", "OLY", "NAC", "LAK", "TSY", "SUN", "TUC"]
+    }
+  },
+  "TKL": {
+    "POA": {
+      "NOP": ["HAH", "TKO", "TIK", "YAT", "QUB", "NOP"]
+    },
+    "NOP": {
+      "POA": ["QUB", "YAT", "TIK", "TKO", "HAH", "POA"],
+      "LHP": ["QUB", "YAT", "TIK", "TKO", "LHP"]
+    },
+    "LHP": {
+      "NOP": ["TKO", "TIK", "YAT", "QUB", "NOP"]
+    }
+  },
+  "TWL": {
+    "TSW": {
+      "CEN": [
+        "TWH",
+        "KWH",
+        "KWF",
+        "LAK",
+        "MEF",
+        "LCK",
+        "CSW",
+        "SSP",
+        "PRE",
+        "MOK",
+        "YMT",
+        "JOR",
+        "TST",
+        "ADM",
+        "CEN"
+      ]
+    },
+    "CEN": {
+      "TSW": [
+        "ADM",
+        "TST",
+        "JOR",
+        "YMT",
+        "MOK",
+        "PRE",
+        "SSP",
+        "CSW",
+        "LCK",
+        "MEF",
+        "LAK",
+        "KWF",
+        "KWH",
+        "TWH",
+        "TSW"
+      ]
+    }
+  },
+  "SIL": {
+    "ADM": {
+      "SOH": ["OCP", "WCH", "LET", "SOH"]
+    },
+    "SOH": {
+      "ADM": ["LET", "WCH", "OCP", "ADM"]
+    }
+  }
+}

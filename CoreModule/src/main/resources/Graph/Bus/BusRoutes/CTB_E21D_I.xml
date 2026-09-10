@@ -1,0 +1,399 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_E21DI" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002671</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場博覽館</name_tc>
+    <name_en>AsiaWorld-Expo</name_en>
+    <lat>22.319487352091</lat>
+    <long>113.94058953053</long>
+    <name_sc>机场博览馆</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001837</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場 (地面運輸中心)</name_tc>
+    <name_en>Airport (Ground Transportation Centre)</name_en>
+    <lat>22.314155382091</lat>
+    <long>113.93690708053</long>
+    <name_sc>机场 (地面运输中心)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001845</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>國泰城, 駿明路</name_tc>
+    <name_en>Cathay Pacific City, Chun Ming Road</name_en>
+    <lat>22.297630222091</lat>
+    <long>113.93286939053</long>
+    <name_sc>国泰城, 骏明路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001831</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場警署, 航膳西路</name_tc>
+    <name_en>Airport Police Station, Catering Road West</name_en>
+    <lat>22.301332102091</lat>
+    <long>113.93150811053</long>
+    <name_sc>机场警署, 航膳西路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001872</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>駿運南路, 駿運路</name_tc>
+    <name_en>Chun Wan Road South, Chun Wan Road</name_en>
+    <lat>22.296307722091</lat>
+    <long>113.92828152053</long>
+    <name_sc>骏运南路, 骏运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001838</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場空運中心, 駿運路</name_tc>
+    <name_en>Airport Freight Forwarding Centre, Chun Wan Road</name_en>
+    <lat>22.295103112091</lat>
+    <long>113.92453797053</long>
+    <name_sc>机场空运中心, 骏运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001842</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>亞洲空運中心, 駿坪路</name_tc>
+    <name_en>Asia Airfreight Terminal, Chun Ping Road</name_en>
+    <lat>22.295849412091</lat>
+    <long>113.92082136053</long>
+    <name_sc>亚洲空运中心, 骏坪路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001862</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>赤鱲角南路</name_tc>
+    <name_en>Chek Lap Kok South Road</name_en>
+    <lat>22.291866272091</lat>
+    <long>113.92870664053</long>
+    <name_sc>赤鱲角南路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001875</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東涌發展碼頭</name_tc>
+    <name_en>Tung Chung Development Pier</name_en>
+    <lat>22.293753002091</lat>
+    <long>113.94056897053</long>
+    <name_sc>东涌发展码头</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001876</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海堤灣畔, 惠東路</name_tc>
+    <name_en>Seaview Crescent, Wai Tung Road</name_en>
+    <lat>22.292666082091</lat>
+    <long>113.94342698053</long>
+    <name_sc>海堤湾畔, 惠东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001878</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>藍天海岸, 文東路</name_tc>
+    <name_en>Coastal Skyline, Man Tung Road</name_en>
+    <lat>22.290875862091</lat>
+    <long>113.94592407053</long>
+    <name_sc>蓝天海岸, 文东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001880</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>映灣園二期, 文東路</name_tc>
+    <name_en>Caribbean Coast Phase 2, Man Tung Road</name_en>
+    <lat>22.291896912091</lat>
+    <long>113.95009960053</long>
+    <name_sc>映湾园二期, 文东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001882</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>映灣園一期, 文東路</name_tc>
+    <name_en>Caribbean Coast Phase 1, Man Tung Road</name_en>
+    <lat>22.293375402091</lat>
+    <long>113.95181383053</long>
+    <name_sc>映湾园一期, 文东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003452</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>昇薈, 迎東路</name_tc>
+    <name_en>The Visionary, Ying Tung Road</name_en>
+    <lat>22.295825692091</lat>
+    <long>113.95194844053</long>
+    <name_sc>昇荟, 迎东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003453</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>迎東邨</name_tc>
+    <name_en>Ying Tung Estate</name_en>
+    <lat>22.297217432091</lat>
+    <long>113.95343539053</long>
+    <name_sc>迎东邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>003443</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>迎禧路</name_tc>
+    <name_en>Ying Hei Road</name_en>
+    <lat>22.294402432091</lat>
+    <long>113.95045893053</long>
+    <name_sc>迎禧路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001854</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>青嶼幹線巴士轉乘站</name_tc>
+    <name_en>Lantau Link Bus-Bus Interchange</name_en>
+    <lat>22.339339292091</lat>
+    <long>114.04211697053</long>
+    <name_sc>青屿干线巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002004</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>青華苑, 青衣西路</name_tc>
+    <name_en>Ching Wah Court, Tsing Yi Road West</name_en>
+    <lat>22.348649672091</lat>
+    <long>114.09689066053</long>
+    <name_sc>青华苑, 青衣西路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002005</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>長亨邨, 青衣西路</name_tc>
+    <name_en>Cheung Hang Estate, Tsing Yi Road West</name_en>
+    <lat>22.353983202091</lat>
+    <long>114.09901248053</long>
+    <name_sc>长亨邨, 青衣西路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002032</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>葵涌交匯處, 葵涌道</name_tc>
+    <name_en>Kwai Chung Interchange, Kwai Chung Road</name_en>
+    <lat>22.339966322091</lat>
+    <long>114.13238725053</long>
+    <name_sc>葵涌交汇处, 葵涌道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001435</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>美孚, 長沙灣道</name_tc>
+    <name_en>Mei Foo, Cheung Sha Wan Road</name_en>
+    <lat>22.337474962091</lat>
+    <long>114.14038907053</long>
+    <name_sc>美孚, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001436</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>荔枝角站, 長沙灣道</name_tc>
+    <name_en>Lai Chi Kok Station, Cheung Sha Wan Road</name_en>
+    <lat>22.337482972091</lat>
+    <long>114.14837354053</long>
+    <name_sc>荔枝角站, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001437</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>昌華街, 長沙灣道</name_tc>
+    <name_en>Cheung Wah Street, Cheung Sha Wan Road</name_en>
+    <lat>22.338601292091</lat>
+    <long>114.15198567053</long>
+    <name_sc>昌华街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001438</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>長沙灣站, 長沙灣道</name_tc>
+    <name_en>Cheung Sha Wan Station, Cheung Sha Wan Road</name_en>
+    <lat>22.335872122091</lat>
+    <long>114.15580727053</long>
+    <name_sc>长沙湾站, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001442</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>怡閣苑, 長沙灣道</name_tc>
+    <name_en>Yee Kok Court, Cheung Sha Wan Road</name_en>
+    <lat>22.332844652091</lat>
+    <long>114.15969853053</long>
+    <name_sc>怡阁苑, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001802</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>欽州街, 長沙灣道</name_tc>
+    <name_en>Yen Chow Street, Cheung Sha Wan Road</name_en>
+    <lat>22.331232942091</lat>
+    <long>114.16177790053</long>
+    <name_sc>钦州街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001445</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>深水埗站, 長沙灣道</name_tc>
+    <name_en>Sham Shui Po Station, Cheung Sha Wan Road</name_en>
+    <lat>22.330131342091</lat>
+    <long>114.16319624053</long>
+    <name_sc>深水埗站, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>001446</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹街, 長沙灣道</name_tc>
+    <name_en>Wong Chuk Street, Cheung Sha Wan Road</name_en>
+    <lat>22.328880872091</lat>
+    <long>114.16481636053</long>
+    <name_sc>黄竹街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>001770</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>旺角警署, 彌敦道</name_tc>
+    <name_en>Mong Kok Police Station, Nathan Road</name_en>
+    <lat>22.324568192091</lat>
+    <long>114.16836400053</long>
+    <name_sc>旺角警署, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>002849</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西洋菜南街</name_tc>
+    <name_en>Sai Yeung Choi Street South</name_en>
+    <lat>22.320571512091</lat>
+    <long>114.16975671053</long>
+    <name_sc>西洋菜南街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>001396</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>旺角街市, 亞皆老街</name_tc>
+    <name_en>Mong Kok Market, Argyle Street</name_en>
+    <lat>22.318800102091</lat>
+    <long>114.16693654053</long>
+    <name_sc>旺角街市, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>001423</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>銘基書院, 櫻桃街</name_tc>
+    <name_en>Ming Kei College, Cherry Street</name_en>
+    <lat>22.318582002091</lat>
+    <long>114.16438793053</long>
+    <name_sc>铭基书院, 樱桃街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>002878</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>帝柏海灣, 櫻桃街</name_tc>
+    <name_en>Central Park, Cherry Street</name_en>
+    <lat>22.317851152091</lat>
+    <long>114.16189949053</long>
+    <name_sc>帝柏海湾, 樱桃街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>003511</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>奧運站, 深旺道</name_tc>
+    <name_en>Olympic Station, Sham Mong Road</name_en>
+    <lat>22.318440772091</lat>
+    <long>114.16036899053</long>
+    <name_sc>奥运站, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>003512</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>君匯港, 深旺道</name_tc>
+    <name_en>Harbour Green, Sham Mong Road</name_en>
+    <lat>22.321902502091</lat>
+    <long>114.15970244053</long>
+    <name_sc>君汇港, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>36</seq>
+    <stop>001603</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>維港灣</name_tc>
+    <name_en>Island Harbourview</name_en>
+    <lat>22.318871332091</lat>
+    <long>114.15882688053</long>
+    <name_sc>维港湾</name_sc>
+  </Station>
+</Route>

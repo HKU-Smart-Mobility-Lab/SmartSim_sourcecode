@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_94AI" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002210</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>利東邨東興樓, 利東邨道</name_tc>
+    <name_en>Tung Hing House Lei Tung Estate, Lei Tung Estate Road</name_en>
+    <lat>22.240572052091</lat>
+    <long>114.15491479053</long>
+    <name_sc>利东邨东兴楼, 利东邨道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002211</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>利東街市, 利東邨道</name_tc>
+    <name_en>Lei Tung Market, Lei Tung Estate Road</name_en>
+    <lat>22.241479512091</lat>
+    <long>114.15483183053</long>
+    <name_sc>利东街市, 利东邨道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002212</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>漁安苑, 利東邨道</name_tc>
+    <name_en>Yue On Court, Lei Tung Estate Road</name_en>
+    <lat>22.243031932091</lat>
+    <long>114.15782740053</long>
+    <name_sc>渔安苑, 利东邨道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002160</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>逸港居, 香港仔海傍道</name_tc>
+    <name_en>Ocean Court, Aberdeen Praya Road</name_en>
+    <lat>22.247488362091</lat>
+    <long>114.15902634053</long>
+    <name_sc>逸港居, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002161</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港仔海濱公園, 香港仔海傍道</name_tc>
+    <name_en>Aberdeen Promenade, Aberdeen Praya Road</name_en>
+    <lat>22.246983922091</lat>
+    <long>114.15584999053</long>
+    <name_sc>香港仔海滨公园, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002215</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>洛陽街</name_tc>
+    <name_en>Lok Yeung Street</name_en>
+    <lat>22.249225372091</lat>
+    <long>114.15530381053</long>
+    <name_sc>洛阳街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002162</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港仔魚類批發市場, 香港仔海傍道</name_tc>
+    <name_en>Aberdeen Wholesale Fish Market, Aberdeen Praya Road</name_en>
+    <lat>22.247980382091</lat>
+    <long>114.15243083053</long>
+    <name_sc>香港仔鱼类批发市场, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002163</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>田灣街, 香港仔海傍道</name_tc>
+    <name_en>Tin Wan Street, Aberdeen Praya Road</name_en>
+    <lat>22.248632712091</lat>
+    <long>114.14809052053</long>
+    <name_sc>田湾街, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002333</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華富邨華樂樓, 華富道</name_tc>
+    <name_en>Wah Lok House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.251701562091</lat>
+    <long>114.13854444053</long>
+    <name_sc>华富邨华乐楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002334</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華富商場, 華富道</name_tc>
+    <name_en>Wah Fu Commercial Complex, Wah Fu Road</name_en>
+    <lat>22.250930762091</lat>
+    <long>114.13735096053</long>
+    <name_sc>华富商场, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002335</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華富邨華清樓, 華富道</name_tc>
+    <name_en>Wah Ching House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.251955682091</lat>
+    <long>114.13602424053</long>
+    <name_sc>华富邨华清楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002337</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華富 (中)</name_tc>
+    <name_en>Wah Fu (Central)</name_en>
+    <lat>22.253621612091</lat>
+    <long>114.13521671053</long>
+    <name_sc>华富 (中)</name_sc>
+  </Station>
+</Route>

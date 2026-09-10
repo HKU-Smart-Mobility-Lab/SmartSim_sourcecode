@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_702SI" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>003544</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海盈邨</name_tc>
+    <name_en>Hoi Ying Estate</name_en>
+    <lat>22.327585382091</lat>
+    <long>114.14885613053</long>
+    <name_sc>海盈邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>003546</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新巴西九龍車廠, 興華街西</name_tc>
+    <name_en>New World First Bus West Kowloon Depot, Hing Wah Street West</name_en>
+    <lat>22.329684762091</lat>
+    <long>114.14503902053</long>
+    <name_sc>新巴西九龙车厂, 兴华街西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002881</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>泓景臺, 深盛路</name_tc>
+    <name_en>Banyan Garden, Sham Shing Road</name_en>
+    <lat>22.333659932091</lat>
+    <long>114.14790715053</long>
+    <name_sc>泓景台, 深盛路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002576</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>碧海藍天, 深旺道</name_tc>
+    <name_en>AquaMarine, Sham Mong Road</name_en>
+    <lat>22.332234742091</lat>
+    <long>114.14806728053</long>
+    <name_sc>碧海蓝天, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001762</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>發祥街西, 深旺道</name_tc>
+    <name_en>Fat Tseung Street West, Sham Mong Road</name_en>
+    <lat>22.330126002091</lat>
+    <long>114.15124965053</long>
+    <name_sc>发祥街西, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002854</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富昌邨, 深旺道</name_tc>
+    <name_en>Fu Cheong Estate, Sham Mong Road</name_en>
+    <lat>22.328013412091</lat>
+    <long>114.15403460053</long>
+    <name_sc>富昌邨, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002855</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南昌邨, 欽州街西</name_tc>
+    <name_en>Nam Cheong Estate, Yen Chow Street West</name_en>
+    <lat>22.327227382091</lat>
+    <long>114.15680422053</long>
+    <name_sc>南昌邨, 钦州街西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002856</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>醫局街, 欽州街</name_tc>
+    <name_en>Yee Kuk Street, Yen Chow Street</name_en>
+    <lat>22.329021212091</lat>
+    <long>114.15839147053</long>
+    <name_sc>医局街, 钦州街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>003140</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>深水埗公園, 荔枝角道</name_tc>
+    <name_en>Sham Shui Po Park, Lai Chi Kok Road</name_en>
+    <lat>22.330753592091</lat>
+    <long>114.15753097053</long>
+    <name_sc>深水埗公园, 荔枝角道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002595</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>麗閣邨, 東京街</name_tc>
+    <name_en>Lai Kok Estate, Tonkin Street</name_en>
+    <lat>22.333070142091</lat>
+    <long>114.15595360053</long>
+    <name_sc>丽阁邨, 东京街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001602</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長沙灣站, 東京街</name_tc>
+    <name_en>Cheung Sha Wan Station, Tonkin Street</name_en>
+    <lat>22.335338642091</lat>
+    <long>114.15779444053</long>
+    <name_sc>长沙湾站, 东京街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>003135</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>古墓公園, 東京街</name_tc>
+    <name_en>Tomb Park, Tonkin Street</name_en>
+    <lat>22.337867532091</lat>
+    <long>114.16016583053</long>
+    <name_sc>古墓公园, 东京街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>003136</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>李鄭屋邨禮讓樓, 廣利道</name_tc>
+    <name_en>Lai Yeung House Lei Cheng Uk Estate, Kwong Lee Road</name_en>
+    <lat>22.339858442091</lat>
+    <long>114.15973985053</long>
+    <name_sc>李郑屋邨礼让楼, 广利道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>003137</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長沙灣賽馬會診療所, 廣利道</name_tc>
+    <name_en>Cheung Sha Wan Jockey Club Clinic, Kwong Lee Road</name_en>
+    <lat>22.340749642091</lat>
+    <long>114.15862529053</long>
+    <name_sc>长沙湾赛马会诊疗所, 广利道</name_sc>
+  </Station>
+</Route>

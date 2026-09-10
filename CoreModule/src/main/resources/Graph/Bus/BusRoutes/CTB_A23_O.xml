@@ -1,0 +1,256 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_A23O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001757</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>慈雲山 (北)</name_tc>
+    <name_en>Tsz Wan Shan (North)</name_en>
+    <lat>22.351141972091</lat>
+    <long>114.19806638053</long>
+    <name_sc>慈云山 (北)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003028</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>慈雲山 (中)</name_tc>
+    <name_en>Tsz Wan Shan (Central)</name_en>
+    <lat>22.348597652091</lat>
+    <long>114.20018681053</long>
+    <name_sc>慈云山 (中)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001702</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>慈正邨正康樓, 慈雲山道</name_tc>
+    <name_en>Ching Hong House Tsz Ching Estate, Tsz Wan Shan Road</name_en>
+    <lat>22.348658942091</lat>
+    <long>114.20301440053</long>
+    <name_sc>慈正邨正康楼, 慈云山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001703</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德愛中學, 慈雲山道</name_tc>
+    <name_en>Tak Oi Secondary School, Tsz Wan Shan Road</name_en>
+    <lat>22.347405502091</lat>
+    <long>114.20422544053</long>
+    <name_sc>德爱中学, 慈云山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001704</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富山邨, 蒲崗村道</name_tc>
+    <name_en>Fu Shan Estate, Po Kong Village Road</name_en>
+    <lat>22.342419562091</lat>
+    <long>114.20805112053</long>
+    <name_sc>富山邨, 蒲岗村道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001705</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>斧山道運動場, 斧山道</name_tc>
+    <name_en>Hammer Hill Road Sports Ground, Hammer Hill Road</name_en>
+    <lat>22.339720692091</lat>
+    <long>114.20736776053</long>
+    <name_sc>斧山道运动场, 斧山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001699</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>四美街, 彩虹道</name_tc>
+    <name_en>Sze Mei Street, Choi Hung Road</name_en>
+    <lat>22.337937222091</lat>
+    <long>114.20174654053</long>
+    <name_sc>四美街, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003370</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>啟德 (啟晴邨)</name_tc>
+    <name_en>Kai Tak (Kai Ching Estate)</name_en>
+    <lat>22.331936732091</lat>
+    <long>114.20380015053</long>
+    <name_sc>启德 (启晴邨)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003537</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德朗邨, 承啟道</name_tc>
+    <name_en>Tak Long Estate, Shing Kai Road</name_en>
+    <lat>22.329424582091</lat>
+    <long>114.20487963053</long>
+    <name_sc>德朗邨, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001811</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>翔龍灣, 土瓜灣道</name_tc>
+    <name_en>Grand Waterfront, To Kwa Wan Road</name_en>
+    <lat>22.319877362091</lat>
+    <long>114.19312049053</long>
+    <name_sc>翔龙湾, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001813</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>落山道, 土瓜灣道</name_tc>
+    <name_en>Lok Shan Road, To Kwa Wan Road</name_en>
+    <lat>22.317070972091</lat>
+    <long>114.19047281053</long>
+    <name_sc>落山道, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001600</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>啟明街, 土瓜灣道</name_tc>
+    <name_en>Kai Ming Street, To Kwa Wan Road</name_en>
+    <lat>22.314264292091</lat>
+    <long>114.18781552053</long>
+    <name_sc>启明街, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003578</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>環安街, 庇利街</name_tc>
+    <name_en>Wan On Street, Bailey Street</name_en>
+    <lat>22.312363222091</lat>
+    <long>114.18820913053</long>
+    <name_sc>环安街, 庇利街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001808</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海逸豪園</name_tc>
+    <name_en>Laguna Verde</name_en>
+    <lat>22.307798872091</lat>
+    <long>114.19221990053</long>
+    <name_sc>海逸豪园</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003579</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>紅磡邨, 紅磡道</name_tc>
+    <name_en>Hung Hom Estate, Hung Hom Road</name_en>
+    <lat>22.307557422091</lat>
+    <long>114.19020725053</long>
+    <name_sc>红磡邨, 红磡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001480</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍佑寧堂, 佐敦道</name_tc>
+    <name_en>Kowloon Union Church, Jordan Road</name_en>
+    <lat>22.305712482091</lat>
+    <long>114.17260305053</long>
+    <name_sc>九龙佑宁堂, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001481</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>吳松街, 佐敦道</name_tc>
+    <name_en>Woosung Street, Jordan Road</name_en>
+    <lat>22.305239392091</lat>
+    <long>114.16990756053</long>
+    <name_sc>吴松街, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001482</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>炮台街, 佐敦道</name_tc>
+    <name_en>Battery Street, Jordan Road</name_en>
+    <lat>22.305531742091</lat>
+    <long>114.16858691053</long>
+    <name_sc>炮台街, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001586</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>柯士甸站, 佐敦道</name_tc>
+    <name_en>Austin Station, Jordan Road</name_en>
+    <lat>22.306171312091</lat>
+    <long>114.16463931053</long>
+    <name_sc>柯士甸站, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001853</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>青嶼幹線巴士轉乘站</name_tc>
+    <name_en>Lantau Link Bus-Bus Interchange</name_en>
+    <lat>22.338232802091</lat>
+    <long>114.04196854053</long>
+    <name_sc>青屿干线巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>003550</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港珠澳大橋旅檢大樓</name_tc>
+    <name_en>HZMB Passenger Clearance Building</name_en>
+    <lat>22.317023822091</lat>
+    <long>113.95084021053</long>
+    <name_sc>港珠澳大桥旅检大楼</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>002714</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場 (1 號客運大樓)</name_tc>
+    <name_en>Airport (Terminal One)</name_en>
+    <lat>22.315439732091</lat>
+    <long>113.93622731053</long>
+    <name_sc>机场 (1 号客运大楼)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001837</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場 (地面運輸中心)</name_tc>
+    <name_en>Airport (Ground Transportation Centre)</name_en>
+    <lat>22.314155382091</lat>
+    <long>113.93690708053</long>
+    <name_sc>机场 (地面运输中心)</name_sc>
+  </Station>
+</Route>

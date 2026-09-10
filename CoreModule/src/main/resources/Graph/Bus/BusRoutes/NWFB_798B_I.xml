@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_798BI" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002046</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>沙田巿中心</name_tc>
+    <name_en>Sha Tin Central</name_en>
+    <lat>22.381986462091</lat>
+    <long>114.18793188053</long>
+    <name_sc>沙田巿中心</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001963</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>田園閣, 沙田圍路</name_tc>
+    <name_en>Greenfield Court, Sha Tin Wai Road</name_en>
+    <lat>22.379825532091</lat>
+    <long>114.19568000053</long>
+    <name_sc>田园阁, 沙田围路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001986</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大老山隧道收費廣場</name_tc>
+    <name_en>Tate's Cairn Tunnel Toll Plaza</name_en>
+    <lat>22.377148882091</lat>
+    <long>114.21256572053</long>
+    <name_sc>大老山隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>003595</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳隧道巴士轉乘站</name_tc>
+    <name_en>Tseung Kwan O Tunnel Bus-Bus Interchange</name_en>
+    <lat>22.315689052091</lat>
+    <long>114.24021817053</long>
+    <name_sc>将军澳隧道巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001822</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富康花園, 寶康路</name_tc>
+    <name_en>Beverly Garden, Po Hong Road</name_en>
+    <lat>22.310280642091</lat>
+    <long>114.26286512053</long>
+    <name_sc>富康花园, 宝康路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001823</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>唐明街公園, 唐明街</name_tc>
+    <name_en>Tong Ming Street Park, Tong Ming Street</name_en>
+    <lat>22.310442242091</lat>
+    <long>114.25886195053</long>
+    <name_sc>唐明街公园, 唐明街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001763</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>彩明苑彩富閣, 景嶺路</name_tc>
+    <name_en>Choi Fu House Choi Ming Court, King Ling Road</name_en>
+    <lat>22.308146392091</lat>
+    <long>114.25317597053</long>
+    <name_sc>彩明苑彩富阁, 景岭路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001764</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>調景嶺站, 景嶺路</name_tc>
+    <name_en>Tiu Keng Leng Station, King Ling Road</name_en>
+    <lat>22.305291742091</lat>
+    <long>114.25292725053</long>
+    <name_sc>调景岭站, 景岭路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001824</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳中心, 寶邑路</name_tc>
+    <name_en>Park Central, Po Yap Road</name_en>
+    <lat>22.306218742091</lat>
+    <long>114.25713001053</long>
+    <name_sc>将军澳中心, 宝邑路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001825</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳站, 寶邑路</name_tc>
+    <name_en>Tseung Kwan O Station, Po Yap Road</name_en>
+    <lat>22.307220372091</lat>
+    <long>114.26005696053</long>
+    <name_sc>将军澳站, 宝邑路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001826</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳廣場, 寶邑路</name_tc>
+    <name_en>Tseung Kwan O Plaza, Po Yap Road</name_en>
+    <lat>22.307988842091</lat>
+    <long>114.26243839053</long>
+    <name_sc>将军澳广场, 宝邑路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>003160</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蓬萊路, 環保大道</name_tc>
+    <name_en>Pung Loi Road, Wan Po Road</name_en>
+    <lat>22.308323742091</lat>
+    <long>114.26794468053</long>
+    <name_sc>蓬莱路, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>003225</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>百勝角, 環保大道</name_tc>
+    <name_en>Pak Shing Kok, Wan Po Road</name_en>
+    <lat>22.301638722091</lat>
+    <long>114.27241311053</long>
+    <name_sc>百胜角, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002919</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>峻瀅, 環保大道</name_tc>
+    <name_en>The Beaumount, Wan Po Road</name_en>
+    <lat>22.297406192091</lat>
+    <long>114.27252052053</long>
+    <name_sc>峻滢, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002928</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>日出康城領都, 環保大道</name_tc>
+    <name_en>Le Prestige LOHAS Park, Wan Po Road</name_en>
+    <lat>22.294212732091</lat>
+    <long>114.27339453053</long>
+    <name_sc>日出康城领都, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002929</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>日出康城首都, 環保大道</name_tc>
+    <name_en>The Capitol LOHAS Park, Wan Po Road</name_en>
+    <lat>22.296755222091</lat>
+    <long>114.27266472053</long>
+    <name_sc>日出康城首都, 环保大道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>003329</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>日出康城</name_tc>
+    <name_en>LOHAS Park</name_en>
+    <lat>22.295872872091</lat>
+    <long>114.26836001053</long>
+    <name_sc>日出康城</name_sc>
+  </Station>
+</Route>

@@ -1,0 +1,344 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_11I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002511</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>柏園, 大坑徑</name_tc>
+    <name_en>Park Garden, Tai Hang Drive</name_en>
+    <lat>22.273616632091</lat>
+    <long>114.19302436053</long>
+    <name_sc>柏园, 大坑径</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>002407</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>慧景園, 春暉道</name_tc>
+    <name_en>Flora Garden, Chun Fai Road</name_en>
+    <lat>22.273448522091</lat>
+    <long>114.19415009053</long>
+    <name_sc>慧景园, 春晖道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002461</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>金雲閣, 睦誠道</name_tc>
+    <name_en>Aurizon, Moorsom Road</name_en>
+    <lat>22.272588872091</lat>
+    <long>114.19382832053</long>
+    <name_sc>金云阁, 睦诚道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002462</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>渣甸山花園, 睦誠道</name_tc>
+    <name_en>Jardine's Lookout Garden, Moorsom Road</name_en>
+    <lat>22.270875502091</lat>
+    <long>114.19427738053</long>
+    <name_sc>渣甸山花园, 睦诚道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002463</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>睦誠徑, 睦誠道</name_tc>
+    <name_en>Moorsom Drive, Moorsom Road</name_en>
+    <lat>22.269801292091</lat>
+    <long>114.19499126053</long>
+    <name_sc>睦诚径, 睦诚道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002464</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>盛苑, 睦誠道</name_tc>
+    <name_en>Moorsom Lodge, Moorsom Road</name_en>
+    <lat>22.269408612091</lat>
+    <long>114.19440083053</long>
+    <name_sc>盛苑, 睦诚道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002471</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>畢拉山徑, 畢拉山道</name_tc>
+    <name_en>Mount Butler Drive, Mount Butler Road</name_en>
+    <lat>22.267172122091</lat>
+    <long>114.19351046053</long>
+    <name_sc>毕拉山径, 毕拉山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>002472</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>渣甸園, 畢拉山道</name_tc>
+    <name_en>Jardine Court, Mount Butler Road</name_en>
+    <lat>22.266296052091</lat>
+    <long>114.19233783053</long>
+    <name_sc>渣甸园, 毕拉山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>002473</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>渣甸臺, 畢拉山道</name_tc>
+    <name_en>Jardine Terrace, Mount Butler Road</name_en>
+    <lat>22.265236972091</lat>
+    <long>114.19072879053</long>
+    <name_sc>渣甸台, 毕拉山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002525</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>畢拉山道, 大坑道</name_tc>
+    <name_en>Mount Butler Road, Tai Hang Road</name_en>
+    <lat>22.266390032091</lat>
+    <long>114.19046582053</long>
+    <name_sc>毕拉山道, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>002526</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>渣甸山花園大廈, 大坑道</name_tc>
+    <name_en>Jardine's Lookout Garden Mansion, Tai Hang Road</name_en>
+    <lat>22.268757812091</lat>
+    <long>114.18991393053</long>
+    <name_sc>渣甸山花园大厦, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002527</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>白建時道, 大坑道</name_tc>
+    <name_en>Perkins Road, Tai Hang Road</name_en>
+    <lat>22.271106362091</lat>
+    <long>114.19148188053</long>
+    <name_sc>白建时道, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002528</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>瑞士花園, 大坑道</name_tc>
+    <name_en>Swiss Towers, Tai Hang Road</name_en>
+    <lat>22.272945472091</lat>
+    <long>114.19187613053</long>
+    <name_sc>瑞士花园, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002529</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>龍風臺, 大坑道</name_tc>
+    <name_en>Loong Fung Terrace, Tai Hang Road</name_en>
+    <lat>22.274782692091</lat>
+    <long>114.19197716053</long>
+    <name_sc>龙风台, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002530</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大寶閣, 大坑道</name_tc>
+    <name_en>Trafalgar Court, Tai Hang Road</name_en>
+    <lat>22.276889492091</lat>
+    <long>114.19149485053</long>
+    <name_sc>大宝阁, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002531</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>優悠台, 大坑道</name_tc>
+    <name_en>C. C. Lodge, Tai Hang Road</name_en>
+    <lat>22.275810472091</lat>
+    <long>114.19323932053</long>
+    <name_sc>优悠台, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002532</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港真光中學, 大坑道</name_tc>
+    <name_en>True Light Middle School of HK, Tai Hang Road</name_en>
+    <lat>22.276324832091</lat>
+    <long>114.19520168053</long>
+    <name_sc>香港真光中学, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002533</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>利群道, 大坑道</name_tc>
+    <name_en>Li Kwan Avenue, Tai Hang Road</name_en>
+    <lat>22.276757522091</lat>
+    <long>114.19422681053</long>
+    <name_sc>利群道, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002534</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>豪園, 大坑道</name_tc>
+    <name_en>Fontana Gardens, Tai Hang Road</name_en>
+    <lat>22.277982862091</lat>
+    <long>114.19076599053</long>
+    <name_sc>豪园, 大坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002465</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港中央圖書館, 摩頓台</name_tc>
+    <name_en>Hong Kong Central Library, Moreton Terrace</name_en>
+    <lat>22.279536862091</lat>
+    <long>114.18897018053</long>
+    <name_sc>香港中央图书馆, 摩顿台</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>002439</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>希慎廣場, 軒尼詩道</name_tc>
+    <name_en>Hysan Place, Hennessy Road</name_en>
+    <lat>22.279999772091</lat>
+    <long>114.18335916053</long>
+    <name_sc>希慎广场, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>002440</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>堅拿道東, 軒尼詩道</name_tc>
+    <name_en>Canal Road East, Hennessy Road</name_en>
+    <lat>22.279528242091</lat>
+    <long>114.18192401053</long>
+    <name_sc>坚拿道东, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>002442</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北海中心, 軒尼詩道</name_tc>
+    <name_en>CNT Tower, Hennessy Road</name_en>
+    <lat>22.278327962091</lat>
+    <long>114.17845458053</long>
+    <name_sc>北海中心, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>002446</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>修頓球場, 軒尼詩道</name_tc>
+    <name_en>Southorn Playground, Hennessy Road</name_en>
+    <lat>22.277433042091</lat>
+    <long>114.17187855053</long>
+    <name_sc>修顿球场, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>002449</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>晏頓街, 軒尼詩道</name_tc>
+    <name_en>Anton Street, Hennessy Road</name_en>
+    <lat>22.277666072091</lat>
+    <long>114.16883945053</long>
+    <name_sc>晏顿街, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001141</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>高等法院, 金鐘道</name_tc>
+    <name_en>High Court, Queensway</name_en>
+    <lat>22.278413762091</lat>
+    <long>114.16387262053</long>
+    <name_sc>高等法院, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001142</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中銀大廈, 金鐘道</name_tc>
+    <name_en>Bank of China Tower, Queensway</name_en>
+    <lat>22.279480102091</lat>
+    <long>114.16214434053</long>
+    <name_sc>中银大厦, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>001106</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>畢打街</name_tc>
+    <name_en>Pedder Street</name_en>
+    <lat>22.281823852091</lat>
+    <long>114.15738082053</long>
+    <name_sc>毕打街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>001076</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>歷山大廈, 雪廠街</name_tc>
+    <name_en>Alexandra House, Ice House Street</name_en>
+    <lat>22.281372022091</lat>
+    <long>114.15884246053</long>
+    <name_sc>历山大厦, 雪厂街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>001143</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>國際金融中心二期, 民耀街</name_tc>
+    <name_en>Two International Finance Centre, Man Yiu Street</name_en>
+    <lat>22.284964992091</lat>
+    <long>114.15981958053</long>
+    <name_sc>国际金融中心二期, 民耀街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>001145</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環碼頭</name_tc>
+    <name_en>Central Ferry Piers</name_en>
+    <lat>22.286355062091</lat>
+    <long>114.15973537053</long>
+    <name_sc>中环码头</name_sc>
+  </Station>
+</Route>

@@ -1,0 +1,498 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_N969I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002536</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>銅鑼灣 (摩頓台)</name_tc>
+    <name_en>Causeway Bay (Moreton Terrace)</name_en>
+    <lat>22.278739572091</lat>
+    <long>114.18998843053</long>
+    <name_sc>铜锣湾 (摩顿台)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>002554</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡和街</name_tc>
+    <name_en>Yee Wo Street</name_en>
+    <lat>22.279929702091</lat>
+    <long>114.18500787053</long>
+    <name_sc>怡和街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002440</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅拿道東, 軒尼詩道</name_tc>
+    <name_en>Canal Road East, Hennessy Road</name_en>
+    <lat>22.279528242091</lat>
+    <long>114.18192401053</long>
+    <name_sc>坚拿道东, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002443</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>廣生行大廈, 軒尼詩道</name_tc>
+    <name_en>Kwong Sang Hong Building, Hennessy Road</name_en>
+    <lat>22.278031482091</lat>
+    <long>114.17743852053</long>
+    <name_sc>广生行大厦, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002445</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>菲林明道, 軒尼詩道</name_tc>
+    <name_en>Fleming Road, Hennessy Road</name_en>
+    <lat>22.277602072091</lat>
+    <long>114.17407242053</long>
+    <name_sc>菲林明道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002447</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>盧押道, 軒尼詩道</name_tc>
+    <name_en>Luard Road, Hennessy Road</name_en>
+    <lat>22.277479362091</lat>
+    <long>114.17117721053</long>
+    <name_sc>卢押道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001140</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太古廣場, 金鐘道</name_tc>
+    <name_en>Pacific Place, Queensway</name_en>
+    <lat>22.278070732091</lat>
+    <long>114.16486695053</long>
+    <name_sc>太古广场, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001142</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中銀大廈, 金鐘道</name_tc>
+    <name_en>Bank of China Tower, Queensway</name_en>
+    <lat>22.279480102091</lat>
+    <long>114.16214434053</long>
+    <name_sc>中银大厦, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001053</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>滙豐總行大廈, 德輔道中</name_tc>
+    <name_en>HSBC Main Building, Des Voeux Road Central</name_en>
+    <lat>22.280739462091</lat>
+    <long>114.15905007053</long>
+    <name_sc>滙丰总行大厦, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001055</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>利源東街, 德輔道中</name_tc>
+    <name_en>Li Yuen Street East, Des Voeux Road Central</name_en>
+    <lat>22.283055002091</lat>
+    <long>114.15686516053</long>
+    <name_sc>利源东街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001056</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環街市, 德輔道中</name_tc>
+    <name_en>Central Market, Des Voeux Road Central</name_en>
+    <lat>22.284855172091</lat>
+    <long>114.15539392053</long>
+    <name_sc>中环街市, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001057</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>永吉街, 德輔道中</name_tc>
+    <name_en>Wing Kut Street, Des Voeux Road Central</name_en>
+    <lat>22.285679522091</lat>
+    <long>114.15410704053</long>
+    <name_sc>永吉街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001058</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>文華里, 德輔道中</name_tc>
+    <name_en>Man Wa Lane, Des Voeux Road Central</name_en>
+    <lat>22.286445542091</lat>
+    <long>114.15219033053</long>
+    <name_sc>文华里, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001193</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>皇后街, 干諾道西</name_tc>
+    <name_en>Queen Street, Connaught Road West</name_en>
+    <lat>22.288404102091</lat>
+    <long>114.14734488053</long>
+    <name_sc>皇后街, 干诺道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001628</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.305020162091</lat>
+    <long>114.15920401053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>003359</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>屯門公路巴士轉乘站, 屯門公路</name_tc>
+    <name_en>Tuen Mun Road Bus-Bus Interchange, Tuen Mun Road</name_en>
+    <lat>22.358003322091</lat>
+    <long>114.01931176053</long>
+    <name_sc>屯门公路巴士转乘站, 屯门公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>003430</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>屯門市廣場, 屯喜路</name_tc>
+    <name_en>Tuen Mun Town Plaza, Tuen Hi Road</name_en>
+    <lat>22.392723052091</lat>
+    <long>113.97696379053</long>
+    <name_sc>屯门市广场, 屯喜路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>003153</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新墟街市, 屯門公路</name_tc>
+    <name_en>San Hui Market, Tuen Mun Road</name_en>
+    <lat>22.398930732091</lat>
+    <long>113.97659859053</long>
+    <name_sc>新墟街市, 屯门公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>003192</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>紅橋, 屯門公路</name_tc>
+    <name_en>Hung Kiu, Tuen Mun Road</name_en>
+    <lat>22.402526362091</lat>
+    <long>113.97729510053</long>
+    <name_sc>红桥, 屯门公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>003431</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>虎地, 屯門公路</name_tc>
+    <name_en>Fu Tei, Tuen Mun Road</name_en>
+    <lat>22.413265072091</lat>
+    <long>113.97983169053</long>
+    <name_sc>虎地, 屯门公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>003432</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>輕鐵藍地站, 青山公路</name_tc>
+    <name_en>LR Lam Tei Stop, Castle Peak Road</name_en>
+    <lat>22.418507352091</lat>
+    <long>113.98221845053</long>
+    <name_sc>轻铁蓝地站, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>003433</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>青磚圍, 青山公路</name_tc>
+    <name_en>Tsing Chuen Wai, Castle Peak Road</name_en>
+    <lat>22.423037562091</lat>
+    <long>113.98590526053</long>
+    <name_sc>青砖围, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>003434</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>輕鐵泥圍站, 青山公路</name_tc>
+    <name_en>LR Nai Wai Stop, Castle Peak Road</name_en>
+    <lat>22.423646782091</lat>
+    <long>113.98648429053</long>
+    <name_sc>轻铁泥围站, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>003435</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>亦園村, 青山公路</name_tc>
+    <name_en>Yick Yuen Tsuen, Castle Peak Road</name_en>
+    <lat>22.426862912091</lat>
+    <long>113.98953381053</long>
+    <name_sc>亦园村, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>003436</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>輕鐵鍾屋村站, 青山公路</name_tc>
+    <name_en>LR Chung Uk Tsuen Stop, Castle Peak Road</name_en>
+    <lat>22.429587262091</lat>
+    <long>113.99225890053</long>
+    <name_sc>轻铁锺屋村站, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>003437</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>輕鐵洪水橋站, 青山公路</name_tc>
+    <name_en>LR Hung Shui Kiu Stop, Castle Peak Road</name_en>
+    <lat>22.433757792091</lat>
+    <long>113.99778876053</long>
+    <name_sc>轻铁洪水桥站, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>003438</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大道村, 青山公路</name_tc>
+    <name_en>Tai Tao Tsuen, Castle Peak Road</name_en>
+    <lat>22.436321802091</lat>
+    <long>114.00138630053</long>
+    <name_sc>大道村, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>003439</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>灰沙圍, 青山公路</name_tc>
+    <name_en>Fui Sha Wai, Castle Peak Road</name_en>
+    <lat>22.438100022091</lat>
+    <long>114.00410112053</long>
+    <name_sc>灰沙围, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>003440</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>輕鐵塘坊村站, 青山公路</name_tc>
+    <name_en>LR Tong Fong Tsuen Stop, Castle Peak Road</name_en>
+    <lat>22.439920502091</lat>
+    <long>114.00707038053</long>
+    <name_sc>轻铁塘坊村站, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>003441</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>屏山, 青山公路</name_tc>
+    <name_en>Ping Shan, Castle Peak Road</name_en>
+    <lat>22.443143182091</lat>
+    <long>114.01293500053</long>
+    <name_sc>屏山, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>002154</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聚星樓, 天福路</name_tc>
+    <name_en>Tsui Sing Lau, Tin Fuk Road</name_en>
+    <lat>22.449227892091</lat>
+    <long>114.00552973053</long>
+    <name_sc>聚星楼, 天福路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>002000</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天盛苑, 天耀路</name_tc>
+    <name_en>Tin Shing Court, Tin Yiu Road</name_en>
+    <lat>22.449489822091</lat>
+    <long>114.00291812053</long>
+    <name_sc>天盛苑, 天耀路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>001999</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>嘉湖山莊賞湖居, 天湖路</name_tc>
+    <name_en>Sherwood Court Kingswood Villas, Tin Wu Road</name_en>
+    <lat>22.452590032091</lat>
+    <long>114.00237240053</long>
+    <name_sc>嘉湖山庄赏湖居, 天湖路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>001993</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天水圍公園, 天瑞路</name_tc>
+    <name_en>Tin Shui Wai Park, Tin Shui Road</name_en>
+    <lat>22.454562652091</lat>
+    <long>114.00254154053</long>
+    <name_sc>天水围公园, 天瑞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>001994</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天瑞邨, 天瑞路</name_tc>
+    <name_en>Tin Shui Estate, Tin Shui Road</name_en>
+    <lat>22.456746522091</lat>
+    <long>113.99904054053</long>
+    <name_sc>天瑞邨, 天瑞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>36</seq>
+    <stop>001997</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天頌苑, 天榮路</name_tc>
+    <name_en>Tin Chung Court, Tin Wing Road</name_en>
+    <lat>22.459884542091</lat>
+    <long>114.00021680053</long>
+    <name_sc>天颂苑, 天荣路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>37</seq>
+    <stop>002620</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>嘉湖山莊景湖居, 天龍路</name_tc>
+    <name_en>Kenswood Court Kingswood Villas, Tin Lung Road</name_en>
+    <lat>22.458826432091</lat>
+    <long>114.00516511053</long>
+    <name_sc>嘉湖山庄景湖居, 天龙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>38</seq>
+    <stop>001988</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>嘉湖山莊麗湖居, 天葵路</name_tc>
+    <name_en>Lynwood Court Kingswood Villas, Tin Kwai Road</name_en>
+    <lat>22.460359002091</lat>
+    <long>114.00461987053</long>
+    <name_sc>嘉湖山庄丽湖居, 天葵路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>39</seq>
+    <stop>002076</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天晴邨晴雲樓, 天葵路</name_tc>
+    <name_en>Ching Wan House Tin Ching Estate, Tin Kwai Road</name_en>
+    <lat>22.463392772091</lat>
+    <long>114.00390133053</long>
+    <name_sc>天晴邨晴云楼, 天葵路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>40</seq>
+    <stop>002650</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>慧景軒, 天葵路</name_tc>
+    <name_en>Vianni Cove, Tin Kwai Road</name_en>
+    <lat>22.465646652091</lat>
+    <long>114.00477375053</long>
+    <name_sc>慧景轩, 天葵路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>41</seq>
+    <stop>002623</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港濕地公園, 濕地公園路</name_tc>
+    <name_en>Hong Kong Wetland Park, Wetland Park Road</name_en>
+    <lat>22.469174682091</lat>
+    <long>114.00274688053</long>
+    <name_sc>香港湿地公园, 湿地公园路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>42</seq>
+    <stop>002077</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天逸邨逸潭樓, 天瑞路</name_tc>
+    <name_en>Yat Tam House Tin Yat Estate, Tin Shui Road</name_en>
+    <lat>22.468078952091</lat>
+    <long>113.99938571053</long>
+    <name_sc>天逸邨逸潭楼, 天瑞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>43</seq>
+    <stop>002072</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天富苑欣富閣, 天瑞路</name_tc>
+    <name_en>Yan Fu House Tin Fu Court, Tin Shui Road</name_en>
+    <lat>22.464435982091</lat>
+    <long>113.99749037053</long>
+    <name_sc>天富苑欣富阁, 天瑞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>44</seq>
+    <stop>002073</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天悅邨, 天華路</name_tc>
+    <name_en>Tin Yuet Estate, Tin Wah Road</name_en>
+    <lat>22.462029782091</lat>
+    <long>113.99946467053</long>
+    <name_sc>天悅邨, 天华路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>45</seq>
+    <stop>002003</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天水圍市中心</name_tc>
+    <name_en>Tin Shui Wai Town Centre</name_en>
+    <lat>22.458893972091</lat>
+    <long>114.00192243053</long>
+    <name_sc>天水围市中心</name_sc>
+  </Station>
+</Route>

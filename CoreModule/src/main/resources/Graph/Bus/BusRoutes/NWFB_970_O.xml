@@ -1,0 +1,443 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_970O" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002392</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>數碼港</name_tc>
+    <name_en>Cyberport</name_en>
+    <lat>22.261996412091</lat>
+    <long>114.13067455053</long>
+    <name_sc>数码港</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002393</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>數碼港三座, 數碼港道</name_tc>
+    <name_en>Cyberport 3, Cyberport Road</name_en>
+    <lat>22.259657562091</lat>
+    <long>114.13261742053</long>
+    <name_sc>数码港三座, 数码港道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002394</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>貝沙灣, 數碼港道</name_tc>
+    <name_en>Residence Bel-Air, Cyberport Road</name_en>
+    <lat>22.256625312091</lat>
+    <long>114.13276861053</long>
+    <name_sc>贝沙湾, 数码港道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002697</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>貝沙灣南灣, 數碼港道</name_tc>
+    <name_en>Bel-Air on the Peak, Cyberport Road</name_en>
+    <lat>22.255283702091</lat>
+    <long>114.13365031053</long>
+    <name_sc>贝沙湾南湾, 数码港道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002317</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>域多利道分區電力站, 域多利道</name_tc>
+    <name_en>Victoria Road Zone Sub-station, Victoria Road</name_en>
+    <lat>22.256137482091</lat>
+    <long>114.13533141053</long>
+    <name_sc>域多利道分区电力站, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002680</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華翠街</name_tc>
+    <name_en>Wah Chui Street</name_en>
+    <lat>22.255138602091</lat>
+    <long>114.13607730053</long>
+    <name_sc>华翠街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002339</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華富邨華生樓, 華富道</name_tc>
+    <name_en>Wah Sang House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.252877362091</lat>
+    <long>114.13596269053</long>
+    <name_sc>华富邨华生楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002340</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華富邨華泰樓, 華富道</name_tc>
+    <name_en>Wah Tai House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.251814702091</lat>
+    <long>114.13621962053</long>
+    <name_sc>华富邨华泰楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002342</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>華富邨華安樓, 華富道</name_tc>
+    <name_en>Wah On House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.251818402091</lat>
+    <long>114.13866375053</long>
+    <name_sc>华富邨华安楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002226</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>余振強紀念第二中學, 薄扶林道</name_tc>
+    <name_en>Yu Chun Keung Memorial College No.2, Pok Fu Lam Road</name_en>
+    <lat>22.256090272091</lat>
+    <long>114.13753478053</long>
+    <name_sc>余振强纪念第二中学, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002227</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>薄扶林村, 薄扶林道</name_tc>
+    <name_en>Pok Fu Lam Village, Pok Fu Lam Road</name_en>
+    <lat>22.260643072091</lat>
+    <long>114.13612199053</long>
+    <name_sc>薄扶林村, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002228</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>薄扶林水塘道, 薄扶林道</name_tc>
+    <name_en>Pok Fu Lam Reservoir Road, Pok Fu Lam Road</name_en>
+    <lat>22.262870012091</lat>
+    <long>114.13490606053</long>
+    <name_sc>薄扶林水塘道, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002229</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>嘉林閣, 薄扶林道</name_tc>
+    <name_en>Woodbury Court, Pok Fu Lam Road</name_en>
+    <lat>22.264648112091</lat>
+    <long>114.13328494053</long>
+    <name_sc>嘉林阁, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002230</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>心光學校, 薄扶林道</name_tc>
+    <name_en>Ebenezer School, Pok Fu Lam Road</name_en>
+    <lat>22.267096712091</lat>
+    <long>114.13213924053</long>
+    <name_sc>心光学校, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002231</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>瑪麗醫院, 薄扶林道</name_tc>
+    <name_en>Queen Mary Hospital, Pok Fu Lam Road</name_en>
+    <lat>22.269072732091</lat>
+    <long>114.13063329053</long>
+    <name_sc>玛丽医院, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002232</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港華人基督教聯會薄扶林道墳場, 薄扶林道</name_tc>
+    <name_en>HKCCCU Pok Fu Lam Road Cemetery, Pok Fu Lam Road</name_en>
+    <lat>22.274060082091</lat>
+    <long>114.12987976053</long>
+    <name_sc>香港华人基督教联会薄扶林道坟场, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001109</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>摩星嶺道, 薄扶林道</name_tc>
+    <name_en>Mount Davis Road, Pok Fu Lam Road</name_en>
+    <lat>22.278376602091</lat>
+    <long>114.13095479053</long>
+    <name_sc>摩星岭道, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001110</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富林苑, 薄扶林道</name_tc>
+    <name_en>Fulham Garden, Pok Fu Lam Road</name_en>
+    <lat>22.279835062091</lat>
+    <long>114.13126545053</long>
+    <name_sc>富林苑, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001111</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蒲飛路, 薄扶林道</name_tc>
+    <name_en>Pokfield Road, Pok Fu Lam Road</name_en>
+    <lat>22.282022522091</lat>
+    <long>114.13223321053</long>
+    <name_sc>蒲飞路, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001112</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>何東夫人堂, 薄扶林道</name_tc>
+    <name_en>Lady Ho Tung Hall, Pok Fu Lam Road</name_en>
+    <lat>22.283611332091</lat>
+    <long>114.13295982053</long>
+    <name_sc>何东夫人堂, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>001113</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港大學百周年校園, 薄扶林道</name_tc>
+    <name_en>HKU Centennial Campus, Pok Fu Lam Road</name_en>
+    <lat>22.284286232091</lat>
+    <long>114.13491292053</long>
+    <name_sc>香港大学百周年校园, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>001114</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聖士提反堂中學, 薄扶林道</name_tc>
+    <name_en>St. Stephen's Church College, Pok Fu Lam Road</name_en>
+    <lat>22.285287532091</lat>
+    <long>114.13837291053</long>
+    <name_sc>圣士提反堂中学, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>002758</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西營盤郵政局, 薄扶林道</name_tc>
+    <name_en>Sai Ying Pun Post Office, Pok Fu Lam Road</name_en>
+    <lat>22.286095832091</lat>
+    <long>114.13992978053</long>
+    <name_sc>西营盘邮政局, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>001190</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>水街</name_tc>
+    <name_en>Water Street</name_en>
+    <lat>22.287790952091</lat>
+    <long>114.13863698053</long>
+    <name_sc>水街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>001628</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.305020162091</lat>
+    <long>114.15920401053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>26</seq>
+    <stop>002862</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>柯士甸站, 佐敦道</name_tc>
+    <name_en>Austin Station, Jordan Road</name_en>
+    <lat>22.306182772091</lat>
+    <long>114.16629719053</long>
+    <name_sc>柯士甸站, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>27</seq>
+    <stop>001483</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>上海街, 佐敦道</name_tc>
+    <name_en>Shanghai Street, Jordan Road</name_en>
+    <lat>22.305642122091</lat>
+    <long>114.16884751053</long>
+    <name_sc>上海街, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>28</seq>
+    <stop>001546</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南京街, 彌敦道</name_tc>
+    <name_en>Nanking Street, Nathan Road</name_en>
+    <lat>22.306137342091</lat>
+    <long>114.17144709053</long>
+    <name_sc>南京街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>29</seq>
+    <stop>001547</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>眾坊街, 彌敦道</name_tc>
+    <name_en>Public Square Street, Nathan Road</name_en>
+    <lat>22.310731692091</lat>
+    <long>114.17098889053</long>
+    <name_sc>众坊街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>30</seq>
+    <stop>001548</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>登打士街, 彌敦道</name_tc>
+    <name_en>Dundas Street, Nathan Road</name_en>
+    <lat>22.314815892091</lat>
+    <long>114.17018718053</long>
+    <name_sc>登打士街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>31</seq>
+    <stop>001552</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山東街, 彌敦道</name_tc>
+    <name_en>Shantung Street, Nathan Road</name_en>
+    <lat>22.316744762091</lat>
+    <long>114.16978326053</long>
+    <name_sc>山东街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>32</seq>
+    <stop>001554</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>弼街, 彌敦道</name_tc>
+    <name_en>Bute Street, Nathan Road</name_en>
+    <lat>22.321742152091</lat>
+    <long>114.16875665053</long>
+    <name_sc>弼街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>33</seq>
+    <stop>001555</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太子站, 彌敦道</name_tc>
+    <name_en>Prince Edward Station, Nathan Road</name_en>
+    <lat>22.325582342091</lat>
+    <long>114.16796635053</long>
+    <name_sc>太子站, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>34</seq>
+    <stop>001426</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>楓樹街, 長沙灣道</name_tc>
+    <name_en>Maple Street, Cheung Sha Wan Road</name_en>
+    <lat>22.328057822091</lat>
+    <long>114.16552576053</long>
+    <name_sc>枫树街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>35</seq>
+    <stop>001429</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北河街, 長沙灣道</name_tc>
+    <name_en>Pei Ho Street, Cheung Sha Wan Road</name_en>
+    <lat>22.330763912091</lat>
+    <long>114.16206981053</long>
+    <name_sc>北河街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>36</seq>
+    <stop>002810</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡靖苑, 長沙灣道</name_tc>
+    <name_en>Yee Ching Court, Cheung Sha Wan Road</name_en>
+    <lat>22.332577492091</lat>
+    <long>114.15971148053</long>
+    <name_sc>怡靖苑, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>37</seq>
+    <stop>001602</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長沙灣站, 東京街</name_tc>
+    <name_en>Cheung Sha Wan Station, Tonkin Street</name_en>
+    <lat>22.335338642091</lat>
+    <long>114.15779444053</long>
+    <name_sc>长沙湾站, 东京街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>38</seq>
+    <stop>002813</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寶熙苑, 保安道</name_tc>
+    <name_en>Po Hei Court, Po On Road</name_en>
+    <lat>22.337610622091</lat>
+    <long>114.15910393053</long>
+    <name_sc>宝熙苑, 保安道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>39</seq>
+    <stop>002808</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蘇屋邨海棠樓, 長發街</name_tc>
+    <name_en>Begonia House So Uk Estate, Cheung Fat Street</name_en>
+    <lat>22.339874002091</lat>
+    <long>114.15736545053</long>
+    <name_sc>苏屋邨海棠楼, 长发街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>40</seq>
+    <stop>002836</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蘇屋邨</name_tc>
+    <name_en>So Uk Estate</name_en>
+    <lat>22.340784972091</lat>
+    <long>114.15881631053</long>
+    <name_sc>苏屋邨</name_sc>
+  </Station>
+</Route>

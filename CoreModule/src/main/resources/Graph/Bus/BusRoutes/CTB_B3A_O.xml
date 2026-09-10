@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_B3AO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003349</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>山景邨 (景樂樓)</name_tc>
+    <name_en>Shan King Estate (King Lok House)</name_en>
+    <lat>22.398102222091</lat>
+    <long>113.96574720053</long>
+    <name_sc>山景邨 (景乐楼)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003202</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大興變電站, 石排頭路</name_tc>
+    <name_en>Tai Hing Substation, Shek Pai Tau Road</name_en>
+    <lat>22.400915132091</lat>
+    <long>113.96884310053</long>
+    <name_sc>大兴变电站, 石排头路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003203</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>台山商會小學, 石排頭路</name_tc>
+    <name_en>Toi Shan Association Primary School, Shek Pai Tau Road</name_en>
+    <lat>22.401239622091</lat>
+    <long>113.97192433053</long>
+    <name_sc>台山商会小学, 石排头路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>003204</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大興體育館, 震寰路</name_tc>
+    <name_en>Tai Hing Sports Centre, Tsun Wen Road</name_en>
+    <lat>22.403548302091</lat>
+    <long>113.97263432053</long>
+    <name_sc>大兴体育馆, 震寰路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>003256</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>保良局莊啟程第二小學, 青田路</name_tc>
+    <name_en>PLK Vicwood K.T. Chong No.2 Primary School, Tsing Tin Road</name_en>
+    <lat>22.404895512091</lat>
+    <long>113.96886186053</long>
+    <name_sc>保良局庄启程第二小学, 青田路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003257</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新圍苑, 田景路</name_tc>
+    <name_en>San Wai Court, Tin King Road</name_en>
+    <lat>22.405391612091</lat>
+    <long>113.96403801053</long>
+    <name_sc>新围苑, 田景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003258</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>兆邦苑, 田景路</name_tc>
+    <name_en>Siu Pong Court, Tin King Road</name_en>
+    <lat>22.407656542091</lat>
+    <long>113.96603583053</long>
+    <name_sc>兆邦苑, 田景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003259</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>寶田邨, 鳴琴路</name_tc>
+    <name_en>Po Tin Estate, Ming Kum Road</name_en>
+    <lat>22.408834472091</lat>
+    <long>113.96709101053</long>
+    <name_sc>宝田邨, 鸣琴路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003260</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大興警署, 震寰路</name_tc>
+    <name_en>Tai Hing Police Station, Tsun Wen Road</name_en>
+    <lat>22.407836072091</lat>
+    <long>113.97059260053</long>
+    <name_sc>大兴警署, 震寰路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003206</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>麒麟圍, 青麟路</name_tc>
+    <name_en>Kei Lun Wai, Tsing Lun Road</name_en>
+    <lat>22.410991742091</lat>
+    <long>113.97650641053</long>
+    <name_sc>麒麟围, 青麟路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>003207</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>欣田邨, 青麟路</name_tc>
+    <name_en>Yan Tin Estate, Tsing Lun Road</name_en>
+    <lat>22.414224942091</lat>
+    <long>113.97713451053</long>
+    <name_sc>欣田邨, 青麟路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>003350</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>五柳路, 青麟路</name_tc>
+    <name_en>Ng Lau Road, Tsing Lun Road</name_en>
+    <lat>22.415551182091</lat>
+    <long>113.97975789053</long>
+    <name_sc>五柳路, 青麟路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003261</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富泰邨, 青山公路</name_tc>
+    <name_en>Fu Tai Estate, Castle Peak Road</name_en>
+    <lat>22.412949232091</lat>
+    <long>113.98217048053</long>
+    <name_sc>富泰邨, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003208</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>深圳灣口岸</name_tc>
+    <name_en>Shenzhen Bay Port</name_en>
+    <lat>22.501662252091</lat>
+    <long>113.94518812053</long>
+    <name_sc>深圳湾口岸</name_sc>
+  </Station>
+</Route>

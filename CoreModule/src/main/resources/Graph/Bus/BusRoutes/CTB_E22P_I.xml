@@ -1,0 +1,377 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_E22PI" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002671</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場博覽館</name_tc>
+    <name_en>AsiaWorld-Expo</name_en>
+    <lat>22.319487352091</lat>
+    <long>113.94058953053</long>
+    <name_sc>机场博览馆</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003482</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>航天城交匯處, 航天城東路</name_tc>
+    <name_en>Sky City Interchange, Sky City Road East</name_en>
+    <lat>22.317103272091</lat>
+    <long>113.94335744053</long>
+    <name_sc>航天城交汇处, 航天城东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001837</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場 (地面運輸中心)</name_tc>
+    <name_en>Airport (Ground Transportation Centre)</name_en>
+    <lat>22.314155382091</lat>
+    <long>113.93690708053</long>
+    <name_sc>机场 (地面运输中心)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001868</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>民航處總部, 東輝路</name_tc>
+    <name_en>CAD Headquarters, Tung Fai Road</name_en>
+    <lat>22.303667692091</lat>
+    <long>113.93862329053</long>
+    <name_sc>民航处总部, 东辉路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001845</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>國泰城, 駿明路</name_tc>
+    <name_en>Cathay Pacific City, Chun Ming Road</name_en>
+    <lat>22.297630222091</lat>
+    <long>113.93286939053</long>
+    <name_sc>国泰城, 骏明路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001854</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>青嶼幹線巴士轉乘站</name_tc>
+    <name_en>Lantau Link Bus-Bus Interchange</name_en>
+    <lat>22.339339292091</lat>
+    <long>114.04211697053</long>
+    <name_sc>青屿干线巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001766</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>畢架山花園, 龍翔道</name_tc>
+    <name_en>Beacon Heights, Lung Cheung Road</name_en>
+    <lat>22.341561202091</lat>
+    <long>114.16732372053</long>
+    <name_sc>毕架山花园, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001767</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>豐力樓, 龍翔道</name_tc>
+    <name_en>Phoenix House, Lung Cheung Road</name_en>
+    <lat>22.343045712091</lat>
+    <long>114.17286134053</long>
+    <name_sc>丰力楼, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001734</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天馬苑, 龍翔道</name_tc>
+    <name_en>Tin Ma Court, Lung Cheung Road</name_en>
+    <lat>22.342635352091</lat>
+    <long>114.18641726053</long>
+    <name_sc>天马苑, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001523</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃大仙站, 龍翔道</name_tc>
+    <name_en>Wong Tai Sin Station, Lung Cheung Road</name_en>
+    <lat>22.341815742091</lat>
+    <long>114.19217929053</long>
+    <name_sc>黄大仙站, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001688</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>沙田坳道, 龍翔道</name_tc>
+    <name_en>Shatin Pass Road, Lung Cheung Road</name_en>
+    <lat>22.341786682091</lat>
+    <long>114.19549949053</long>
+    <name_sc>沙田坳道, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001696</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>鑽石山站, 大磡道</name_tc>
+    <name_en>Diamond Hill Station, Tai Hom Road</name_en>
+    <lat>22.339299962091</lat>
+    <long>114.20302525053</long>
+    <name_sc>钻石山站, 大磡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001697</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>牛池灣村, 龍翔道</name_tc>
+    <name_en>Ngau Chi Wan Village, Lung Cheung Road</name_en>
+    <lat>22.336768802091</lat>
+    <long>114.20701576053</long>
+    <name_sc>牛池湾村, 龙翔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001653</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>牛池灣街市, 清水灣道</name_tc>
+    <name_en>Ngau Chi Wan Market, Clear Water Bay Road</name_en>
+    <lat>22.334264972091</lat>
+    <long>114.20935387053</long>
+    <name_sc>牛池湾街市, 清水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001652</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>彩雲邨白虹樓, 新清水灣道</name_tc>
+    <name_en>Pak Hung House Choi Wan Estate, New Clear Water Bay Road</name_en>
+    <lat>22.332613332091</lat>
+    <long>114.21556010053</long>
+    <name_sc>彩云邨白虹楼, 新清水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001780</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>基順小學, 新清水灣道</name_tc>
+    <name_en>Kei Shun School, New Clear Water Bay Road</name_en>
+    <lat>22.332452392091</lat>
+    <long>114.22353468053</long>
+    <name_sc>基顺小学, 新清水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001743</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>順利邨利康樓, 順清街</name_tc>
+    <name_en>Lee Hong House Shun Lee Estate, Shun Ching Street</name_en>
+    <lat>22.330657542091</lat>
+    <long>114.22576251053</long>
+    <name_sc>顺利邨利康楼, 顺清街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001744</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>順安邨安逸樓, 利安道</name_tc>
+    <name_en>On Yat House Shun On Estate, Lee On Road</name_en>
+    <lat>22.327285442091</lat>
+    <long>114.22676750053</long>
+    <name_sc>顺安邨安逸楼, 利安道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001745</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>順天邨天韻樓, 順安道</name_tc>
+    <name_en>Tin Wan House Shun Tin Estate, Shun On Road</name_en>
+    <lat>22.326063382091</lat>
+    <long>114.22836333053</long>
+    <name_sc>顺天邨天韵楼, 顺安道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001781</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>秀茂坪邨秀樂樓, 秀明道</name_tc>
+    <name_en>Sau Lok House Sau Mau Ping Estate, Sau Ming Road</name_en>
+    <lat>22.321295142091</lat>
+    <long>114.23088557053</long>
+    <name_sc>秀茂坪邨秀乐楼, 秀明道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001746</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>秀茂坪商場, 秀明道</name_tc>
+    <name_en>Sau Mau Ping Shopping Centre, Sau Ming Road</name_en>
+    <lat>22.319147142091</lat>
+    <long>114.23144359053</long>
+    <name_sc>秀茂坪商场, 秀明道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001747</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>秀茂坪邨秀安樓, 秀明道</name_tc>
+    <name_en>Sau On House Sau Mau Ping Estate, Sau Ming Road</name_en>
+    <lat>22.316625812091</lat>
+    <long>114.23339814053</long>
+    <name_sc>秀茂坪邨秀安楼, 秀明道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001782</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>秀茂坪邨秀明樓, 秀明道</name_tc>
+    <name_en>Sau Ming House Sau Mau Ping Estate, Sau Ming Road</name_en>
+    <lat>22.315026212091</lat>
+    <long>114.23459637053</long>
+    <name_sc>秀茂坪邨秀明楼, 秀明道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>003285</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>上秀茂坪, 曉光街</name_tc>
+    <name_en>Upper Sau Mau Ping, Hiu Kwong Street</name_en>
+    <lat>22.314951292091</lat>
+    <long>114.23556520053</long>
+    <name_sc>上秀茂坪, 晓光街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001783</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>興田邨, 連德道</name_tc>
+    <name_en>Hing Tin Estate, Lin Tak Road</name_en>
+    <lat>22.312510892091</lat>
+    <long>114.23888185053</long>
+    <name_sc>兴田邨, 连德道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001748</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德田邨德敬樓, 碧雲道</name_tc>
+    <name_en>Tak King House Tak Tin Estate, Pik Wan Road</name_en>
+    <lat>22.311189452091</lat>
+    <long>114.23823194053</long>
+    <name_sc>德田邨德敬楼, 碧云道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001815</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德田邨德樂樓, 碧雲道</name_tc>
+    <name_en>Tak Lok House Tak Tin Estate, Pik Wan Road</name_en>
+    <lat>22.309306852091</lat>
+    <long>114.23903345053</long>
+    <name_sc>德田邨德乐楼, 碧云道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>001798</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德田邨德隆樓, 碧雲道</name_tc>
+    <name_en>Tak Lung House Tak Tin Estate, Pik Wan Road</name_en>
+    <lat>22.306971142091</lat>
+    <long>114.23926172053</long>
+    <name_sc>德田邨德隆楼, 碧云道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>001749</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>廣田邨廣靖樓, 碧雲道</name_tc>
+    <name_en>Kwong Ching House Kwong Tin Estate, Pik Wan Road</name_en>
+    <lat>22.304783122091</lat>
+    <long>114.23831197053</long>
+    <name_sc>广田邨广靖楼, 碧云道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>001750</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>廣田商場, 碧雲道</name_tc>
+    <name_en>Kwong Tin Shopping Centre, Pik Wan Road</name_en>
+    <lat>22.302688872091</lat>
+    <long>114.23946591053</long>
+    <name_sc>广田商场, 碧云道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>001789</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>高俊苑, 高超道</name_tc>
+    <name_en>Ko Chun Court, Ko Chiu Road</name_en>
+    <lat>22.298020502091</lat>
+    <long>114.24105674053</long>
+    <name_sc>高俊苑, 高超道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>001790</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>高怡邨, 高超道</name_tc>
+    <name_en>Ko Yee Estate, Ko Chiu Road</name_en>
+    <lat>22.296512312091</lat>
+    <long>114.24184989053</long>
+    <name_sc>高怡邨, 高超道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>001791</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>油塘中心, 欣榮街</name_tc>
+    <name_en>Yau Tong Centre, Yan Wing Street</name_en>
+    <lat>22.294496092091</lat>
+    <long>114.23922780053</long>
+    <name_sc>油塘中心, 欣荣街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>001792</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>油塘</name_tc>
+    <name_en>Yau Tong</name_en>
+    <lat>22.295703062091</lat>
+    <long>114.23850195053</long>
+    <name_sc>油塘</name_sc>
+  </Station>
+</Route>

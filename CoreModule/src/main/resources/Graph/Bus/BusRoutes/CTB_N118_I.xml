@@ -1,0 +1,443 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_N118I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002594</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>長沙灣 (深旺道)</name_tc>
+    <name_en>Cheung Sha Wan (Sham Mong Road)</name_en>
+    <lat>22.331135302091</lat>
+    <long>114.14903921053</long>
+    <name_sc>长沙湾 (深旺道)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003518</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>西九龍法院大樓, 東京街西</name_tc>
+    <name_en>West Kowloon Law Courts Building, Tonkin Street West</name_en>
+    <lat>22.330443872091</lat>
+    <long>114.15368717053</long>
+    <name_sc>西九龙法院大楼, 东京街西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002595</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>麗閣邨, 東京街</name_tc>
+    <name_en>Lai Kok Estate, Tonkin Street</name_en>
+    <lat>22.333070142091</lat>
+    <long>114.15595360053</long>
+    <name_sc>丽阁邨, 东京街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001602</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>長沙灣站, 東京街</name_tc>
+    <name_en>Cheung Sha Wan Station, Tonkin Street</name_en>
+    <lat>22.335338642091</lat>
+    <long>114.15779444053</long>
+    <name_sc>长沙湾站, 东京街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001405</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>營盤街, 青山道</name_tc>
+    <name_en>Camp Street, Castle Peak Road</name_en>
+    <lat>22.335460892091</lat>
+    <long>114.16022133053</long>
+    <name_sc>营盘街, 青山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001637</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>長沙灣政府合署, 欽州街</name_tc>
+    <name_en>Cheung Sha Wan Government Offices, Yen Chow Street</name_en>
+    <lat>22.332014252091</lat>
+    <long>114.16133930053</long>
+    <name_sc>长沙湾政府合署, 钦州街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001444</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>北河街, 長沙灣道</name_tc>
+    <name_en>Pei Ho Street, Cheung Sha Wan Road</name_en>
+    <lat>22.330910012091</lat>
+    <long>114.16219576053</long>
+    <name_sc>北河街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001447</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>楓樹街, 長沙灣道</name_tc>
+    <name_en>Maple Street, Cheung Sha Wan Road</name_en>
+    <lat>22.328333182091</lat>
+    <long>114.16552917053</long>
+    <name_sc>枫树街, 长沙湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001556</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>太子站, 彌敦道</name_tc>
+    <name_en>Prince Edward Station, Nathan Road</name_en>
+    <lat>22.325863322091</lat>
+    <long>114.16808965053</long>
+    <name_sc>太子站, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001557</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>聯合廣場, 彌敦道</name_tc>
+    <name_en>Allied Plaza, Nathan Road</name_en>
+    <lat>22.323454062091</lat>
+    <long>114.16858963053</long>
+    <name_sc>联合广场, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001559</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>銀行中心, 彌敦道</name_tc>
+    <name_en>Bank Centre, Nathan Road</name_en>
+    <lat>22.318424162091</lat>
+    <long>114.16962058053</long>
+    <name_sc>银行中心, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001562</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>登打士街, 彌敦道</name_tc>
+    <name_en>Dundas Street, Nathan Road</name_en>
+    <lat>22.314748642091</lat>
+    <long>114.17037382053</long>
+    <name_sc>登打士街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001564</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>文明里, 彌敦道</name_tc>
+    <name_en>Man Ming Lane, Nathan Road</name_en>
+    <lat>22.312210192091</lat>
+    <long>114.17088450053</long>
+    <name_sc>文明里, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001566</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>眾坊街, 彌敦道</name_tc>
+    <name_en>Public Square Street, Nathan Road</name_en>
+    <lat>22.309877492091</lat>
+    <long>114.17133608053</long>
+    <name_sc>众坊街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001471</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>勞資審裁處, 加士居道</name_tc>
+    <name_en>Labour Tribunal, Gascoigne Road</name_en>
+    <lat>22.308028422091</lat>
+    <long>114.17252808053</long>
+    <name_sc>劳资审裁处, 加士居道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001411</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>香港理工大學第八期, 漆咸道北</name_tc>
+    <name_en>Hong Kong Polytechnic University Phase 8, Chatham Road North</name_en>
+    <lat>22.306388992091</lat>
+    <long>114.17999535053</long>
+    <name_sc>香港理工大学第八期, 漆咸道北</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001476</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>海底隧道收費廣場</name_tc>
+    <name_en>Cross Harbour Tunnel Toll Plaza</name_en>
+    <lat>22.303015922091</lat>
+    <long>114.18084154053</long>
+    <name_sc>海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001335</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>銅鑼灣避風塘, 維園道</name_tc>
+    <name_en>Causeway Bay Typhoon Shelter, Victoria Park Road</name_en>
+    <lat>22.284074312091</lat>
+    <long>114.18628546053</long>
+    <name_sc>铜锣湾避风塘, 维园道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001248</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>歌頓道</name_tc>
+    <name_en>Gordon Road</name_en>
+    <lat>22.285721352091</lat>
+    <long>114.19103465053</long>
+    <name_sc>歌顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001243</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>電氣道街市, 電氣道</name_tc>
+    <name_en>Electric Road Market, Electric Road</name_en>
+    <lat>22.289384232091</lat>
+    <long>114.19363237053</long>
+    <name_sc>电气道街市, 电气道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001244</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>城市花園, 電氣道</name_tc>
+    <name_en>City Garden, Electric Road</name_en>
+    <lat>22.290834522091</lat>
+    <long>114.19491332053</long>
+    <name_sc>城市花园, 电气道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001254</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>北角道, 渣華道</name_tc>
+    <name_en>North Point Road, Java Road</name_en>
+    <lat>22.291788112091</lat>
+    <long>114.19724449053</long>
+    <name_sc>北角道, 渣华道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001255</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>渣華道市政大廈, 渣華道</name_tc>
+    <name_en>Java Road Complex, Java Road</name_en>
+    <lat>22.292203912091</lat>
+    <long>114.19948901053</long>
+    <name_sc>渣华道市政大厦, 渣华道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001256</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>琴行街, 渣華道</name_tc>
+    <name_en>Kam Hong Street, Java Road</name_en>
+    <lat>22.292465872091</lat>
+    <long>114.20073702053</long>
+    <name_sc>琴行街, 渣华道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001257</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>電照街, 渣華道</name_tc>
+    <name_en>Tin Chiu Street, Java Road</name_en>
+    <lat>22.292829302091</lat>
+    <long>114.20250688053</long>
+    <name_sc>电照街, 渣华道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001216</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>阿公岩道, 柴灣道</name_tc>
+    <name_en>A Kung Ngam Road, Chai Wan Road</name_en>
+    <lat>22.274447992091</lat>
+    <long>114.23121621053</long>
+    <name_sc>阿公岩道, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001217</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>鯉魚門公園, 柴灣道</name_tc>
+    <name_en>Lei Yue Mun Park, Chai Wan Road</name_en>
+    <lat>22.273682822091</lat>
+    <long>114.23182613053</long>
+    <name_sc>鲤鱼门公园, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>001218</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>大潭道, 柴灣道</name_tc>
+    <name_en>Tai Tam Road, Chai Wan Road</name_en>
+    <lat>22.271469842091</lat>
+    <long>114.23323635053</long>
+    <name_sc>大潭道, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>001219</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>東區醫院, 柴灣道</name_tc>
+    <name_en>Eastern Hospital, Chai Wan Road</name_en>
+    <lat>22.268521772091</lat>
+    <long>114.23362526053</long>
+    <name_sc>东区医院, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>001220</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>高威閣, 柴灣道</name_tc>
+    <name_en>Koway Court, Chai Wan Road</name_en>
+    <lat>22.266776752091</lat>
+    <long>114.23370630053</long>
+    <name_sc>高威阁, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>001221</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>康民街, 柴灣道</name_tc>
+    <name_en>Hong Man Street, Chai Wan Road</name_en>
+    <lat>22.264455262091</lat>
+    <long>114.23464877053</long>
+    <name_sc>康民街, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>001336</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>興華邨興翠樓, 環翠道</name_tc>
+    <name_en>Hing Tsui House Hing Wah Estate, Wan Tsui Road</name_en>
+    <lat>22.262856432091</lat>
+    <long>114.23450941053</long>
+    <name_sc>兴华邨兴翠楼, 环翠道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>001337</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>興華邨卓華樓, 環翠道</name_tc>
+    <name_en>Cheuk Wah House Hing Wah Estate, Wan Tsui Road</name_en>
+    <lat>22.261984002091</lat>
+    <long>114.23556086053</long>
+    <name_sc>兴华邨卓华楼, 环翠道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>001338</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>青年廣場, 環翠道</name_tc>
+    <name_en>Youth Square, Wan Tsui Road</name_en>
+    <lat>22.262812062091</lat>
+    <long>114.23696165053</long>
+    <name_sc>青年广场, 环翠道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>001222</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>怡泰街, 柴灣道</name_tc>
+    <name_en>Yee Tai Street, Chai Wan Road</name_en>
+    <lat>22.263309472091</lat>
+    <long>114.23896966053</long>
+    <name_sc>怡泰街, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>36</seq>
+    <stop>001224</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>漁灣邨, 柴灣道</name_tc>
+    <name_en>Yue Wan Estate, Chai Wan Road</name_en>
+    <lat>22.265262802091</lat>
+    <long>114.24180700053</long>
+    <name_sc>渔湾邨, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>37</seq>
+    <stop>001225</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>常安街, 柴灣道</name_tc>
+    <name_en>Sheung On Street, Chai Wan Road</name_en>
+    <lat>22.265964212091</lat>
+    <long>114.24531836053</long>
+    <name_sc>常安街, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>38</seq>
+    <stop>001362</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>富欣花園, 小西灣道</name_tc>
+    <name_en>Harmony Garden, Siu Sai Wan Road</name_en>
+    <lat>22.264655872091</lat>
+    <long>114.24820799053</long>
+    <name_sc>富欣花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>39</seq>
+    <stop>002580</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>富怡道, 小西灣道</name_tc>
+    <name_en>Fu Yee Road, Siu Sai Wan Road</name_en>
+    <lat>22.263330512091</lat>
+    <long>114.24923738053</long>
+    <name_sc>富怡道, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>40</seq>
+    <stop>001382</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>小西灣 (藍灣半島)</name_tc>
+    <name_en>Siu Sai Wan (Island Resort)</name_en>
+    <lat>22.266350942091</lat>
+    <long>114.25095264053</long>
+    <name_sc>小西湾 (蓝湾半岛)</name_sc>
+  </Station>
+</Route>

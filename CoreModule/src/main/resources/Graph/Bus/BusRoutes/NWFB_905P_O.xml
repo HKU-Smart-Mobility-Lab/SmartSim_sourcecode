@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_905PO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002847</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>荔枝角</name_tc>
+    <name_en>Lai Chi Kok</name_en>
+    <lat>22.341509492091</lat>
+    <long>114.13715589053</long>
+    <name_sc>荔枝角</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>003270</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>荔灣道, 美荔道</name_tc>
+    <name_en>Lai Wan Road, Mei Lai Road</name_en>
+    <lat>22.339770672091</lat>
+    <long>114.13993243053</long>
+    <name_sc>荔湾道, 美荔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002848</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蘭秀道, 美荔道</name_tc>
+    <name_en>Nassau Street, Mei Lai Road</name_en>
+    <lat>22.338454852091</lat>
+    <long>114.14070431053</long>
+    <name_sc>兰秀道, 美荔道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002881</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>泓景臺, 深盛路</name_tc>
+    <name_en>Banyan Garden, Sham Shing Road</name_en>
+    <lat>22.333659932091</lat>
+    <long>114.14790715053</long>
+    <name_sc>泓景台, 深盛路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002576</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>碧海藍天, 深旺道</name_tc>
+    <name_en>AquaMarine, Sham Mong Road</name_en>
+    <lat>22.332234742091</lat>
+    <long>114.14806728053</long>
+    <name_sc>碧海蓝天, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001762</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>發祥街西, 深旺道</name_tc>
+    <name_en>Fat Tseung Street West, Sham Mong Road</name_en>
+    <lat>22.330126002091</lat>
+    <long>114.15124965053</long>
+    <name_sc>发祥街西, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002854</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富昌邨, 深旺道</name_tc>
+    <name_en>Fu Cheong Estate, Sham Mong Road</name_en>
+    <lat>22.328013412091</lat>
+    <long>114.15403460053</long>
+    <name_sc>富昌邨, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002858</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>洋松街休憩公園, 大角咀道</name_tc>
+    <name_en>Larch Street Sitting Out Area, Tai Kok Tsui Road</name_en>
+    <lat>22.323637052091</lat>
+    <long>114.16198069053</long>
+    <name_sc>洋松街休憩公园, 大角咀道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>002859</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新九龍廣場, 大角咀道</name_tc>
+    <name_en>New Kowloon Plaza, Tai Kok Tsui Road</name_en>
+    <lat>22.319807162091</lat>
+    <long>114.16218880053</long>
+    <name_sc>新九龙广场, 大角咀道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002877</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海富苑, 海泓道</name_tc>
+    <name_en>Hoi Fu Court, Hoi Wang Road</name_en>
+    <lat>22.316209052091</lat>
+    <long>114.16387004053</long>
+    <name_sc>海富苑, 海泓道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>003450</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>柏景灣</name_tc>
+    <name_en>Park Avenue</name_en>
+    <lat>22.315531232091</lat>
+    <long>114.16353865053</long>
+    <name_sc>柏景湾</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002878</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>帝柏海灣, 櫻桃街</name_tc>
+    <name_en>Central Park, Cherry Street</name_en>
+    <lat>22.317851152091</lat>
+    <long>114.16189949053</long>
+    <name_sc>帝柏海湾, 樱桃街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001192</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>均益大廈第二期, 德輔道西</name_tc>
+    <name_en>Kwan Yick Building Phase II, Des Voeux Road West</name_en>
+    <lat>22.287246062091</lat>
+    <long>114.13780956053</long>
+    <name_sc>均益大厦第二期, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001062</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西區警署, 德輔道西</name_tc>
+    <name_en>Western Police Station, Des Voeux Road West</name_en>
+    <lat>22.287960232091</lat>
+    <long>114.14034970053</long>
+    <name_sc>西区警署, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001063</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>正街, 德輔道西</name_tc>
+    <name_en>Centre Street, Des Voeux Road West</name_en>
+    <lat>22.287991912091</lat>
+    <long>114.14192498053</long>
+    <name_sc>正街, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001064</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東邊街, 德輔道西</name_tc>
+    <name_en>Eastern Street, Des Voeux Road West</name_en>
+    <lat>22.287915452091</lat>
+    <long>114.14422510053</long>
+    <name_sc>东边街, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001065</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>修打蘭街, 德輔道西</name_tc>
+    <name_en>Sutherland Street, Des Voeux Road West</name_en>
+    <lat>22.287779782091</lat>
+    <long>114.14637128053</long>
+    <name_sc>修打兰街, 德辅道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001028</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>港澳碼頭, 干諾道中</name_tc>
+    <name_en>Macau Ferry, Connaught Road Central</name_en>
+    <lat>22.287714882091</lat>
+    <long>114.15133682053</long>
+    <name_sc>港澳码头, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001029</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海港政府大樓, 統一碼頭道</name_tc>
+    <name_en>Harbour Building, Pier Road</name_en>
+    <lat>22.286703242091</lat>
+    <long>114.15535823053</long>
+    <name_sc>海港政府大楼, 统一码头道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>001030</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡和大廈, 干諾道中</name_tc>
+    <name_en>Jardine House, Connaught Road Central</name_en>
+    <lat>22.282618792091</lat>
+    <long>114.15929917053</long>
+    <name_sc>怡和大厦, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>003337</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>政府總部, 夏慤道</name_tc>
+    <name_en>Central Government Offices, Harcourt Road</name_en>
+    <lat>22.280100202091</lat>
+    <long>114.16505392053</long>
+    <name_sc>政府总部, 夏悫道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>003336</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中信大廈, 龍匯道</name_tc>
+    <name_en>CITIC Tower, Lung Wui Road</name_en>
+    <lat>22.281046022091</lat>
+    <long>114.16733822053</long>
+    <name_sc>中信大厦, 龙汇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>002425</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港會議展覽中心, 港灣道</name_tc>
+    <name_en>HK Convention &amp; Exhibition Centre, Harbour Road</name_en>
+    <lat>22.280652902091</lat>
+    <long>114.17346029053</long>
+    <name_sc>香港会议展览中心, 港湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>002426</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>灣仔游泳池, 港灣道</name_tc>
+    <name_en>Wan Chai Swimming Pool, Harbour Road</name_en>
+    <lat>22.280878042091</lat>
+    <long>114.17655559053</long>
+    <name_sc>湾仔游泳池, 港湾道</name_sc>
+  </Station>
+</Route>

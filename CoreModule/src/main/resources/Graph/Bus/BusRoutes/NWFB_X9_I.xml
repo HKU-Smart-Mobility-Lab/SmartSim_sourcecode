@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_X9I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002939</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>石澳</name_tc>
+    <name_en>Shek O</name_en>
+    <lat>22.230736012091</lat>
+    <long>114.25109673053</long>
+    <name_sc>石澳</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>002955</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鶴咀, 鶴咀道</name_tc>
+    <name_en>Cape D'Aguilar, Cape D'Aguilar Road</name_en>
+    <lat>22.221425802091</lat>
+    <long>114.24354178053</long>
+    <name_sc>鹤咀, 鹤咀道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002952</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>土地灣, 石澳道</name_tc>
+    <name_en>To Tei Wan, Shek O Road</name_en>
+    <lat>22.227066172091</lat>
+    <long>114.23967958053</long>
+    <name_sc>土地湾, 石澳道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002953</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>爛泥灣, 石澳道</name_tc>
+    <name_en>Lan Nai Wan, Shek O Road</name_en>
+    <lat>22.237485362091</lat>
+    <long>114.23787703053</long>
+    <name_sc>烂泥湾, 石澳道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002786</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>歌連臣角, 石澳道</name_tc>
+    <name_en>Cape Collinson, Shek O Road</name_en>
+    <lat>22.256441122091</lat>
+    <long>114.22986259053</long>
+    <name_sc>歌连臣角, 石澳道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001279</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>琴行街, 英皇道</name_tc>
+    <name_en>Kam Hong Street, King's Road</name_en>
+    <lat>22.291204122091</lat>
+    <long>114.20095851053</long>
+    <name_sc>琴行街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002568</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>百德新街, 告士打道</name_tc>
+    <name_en>Paterson Street, Gloucester Road</name_en>
+    <lat>22.282502402091</lat>
+    <long>114.18503389053</long>
+    <name_sc>百德新街, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001033</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>皇后像廣場, 干諾道中</name_tc>
+    <name_en>Statue Square, Connaught Road Central</name_en>
+    <lat>22.281992192091</lat>
+    <long>114.16003822053</long>
+    <name_sc>皇后像广场, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001181</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>域多利皇后街, 干諾道中</name_tc>
+    <name_en>Queen Victoria Street, Connaught Road Central</name_en>
+    <lat>22.284417192091</lat>
+    <long>114.15666707053</long>
+    <name_sc>域多利皇后街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001171</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環 (天星碼頭)</name_tc>
+    <name_en>Central (Star Ferry)</name_en>
+    <lat>22.286604172091</lat>
+    <long>114.16035307053</long>
+    <name_sc>中环 (天星码头)</name_sc>
+  </Station>
+</Route>

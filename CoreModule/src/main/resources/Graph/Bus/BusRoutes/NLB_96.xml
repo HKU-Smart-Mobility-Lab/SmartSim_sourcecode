@@ -1,0 +1,387 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_96">
+  <Station>
+    <seq>1</seq>
+    <stopId>297</stopId>
+    <stopName_c>迎東邨</stopName_c>
+    <stopName_s>迎东邨</stopName_s>
+    <stopName_e>Ying Tung Estate</stopName_e>
+    <stopLocation_c>迎東邨</stopLocation_c>
+    <stopLocation_s>迎东邨</stopLocation_s>
+    <stopLocation_e>Ying Tung Estate</stopLocation_e>
+    <lat>22.29710400</lat>
+    <lng>113.95334200</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>191</stopId>
+    <stopName_c>昇薈(南行)</stopName_c>
+    <stopName_s>升薈(南行)</stopName_s>
+    <stopName_e>The Visionary (South Bound)</stopName_e>
+    <stopLocation_c>迎東路</stopLocation_c>
+    <stopLocation_s>迎东路</stopLocation_s>
+    <stopLocation_e>Ying Tung Road</stopLocation_e>
+    <lat>22.29583500</lat>
+    <lng>113.95207700</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>298</stopId>
+    <stopName_c>映灣園二期</stopName_c>
+    <stopName_s>映湾园二期</stopName_s>
+    <stopName_e>Caribbean Coast Phase 2</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29193200</lat>
+    <lng>113.95049000</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>111</stopId>
+    <stopName_c>怡東路</stopName_c>
+    <stopName_s>怡东路</stopName_s>
+    <stopName_e>Yi Tung Road</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29094900</lat>
+    <lng>113.94801200</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>112</stopId>
+    <stopName_c>怡文中學</stopName_c>
+    <stopName_s>怡文中学</stopName_s>
+    <stopName_e>E Wun Secondary School</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29085000</lat>
+    <lng>113.94461100</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>299</stopId>
+    <stopName_c>海堤灣畔</stopName_c>
+    <stopName_s>海堤湾畔</stopName_s>
+    <stopName_e>Seaview Crescent</stopName_e>
+    <stopLocation_c>惠東路</stopLocation_c>
+    <stopLocation_s>惠东路</stopLocation_s>
+    <stopLocation_e>Wai Tung Road</stopLocation_e>
+    <lat>22.29303900</lat>
+    <lng>113.94317900</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>106</stopId>
+    <stopName_c>東涌發展碼頭</stopName_c>
+    <stopName_s>东涌发展码头</stopName_s>
+    <stopName_e>Tung Chung Development Ferry Pier</stopName_e>
+    <stopLocation_c>東涌海濱路</stopLocation_c>
+    <stopLocation_s>东涌海滨路</stopLocation_s>
+    <stopLocation_e>Tung Chung Waterfront Road</stopLocation_e>
+    <lat>22.29384600</lat>
+    <lng>113.94044900</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>321</stopId>
+    <stopName_c>東涌纜車站</stopName_c>
+    <stopName_s>东涌缆车站</stopName_s>
+    <stopName_e>Tung Chung Cable Car Terminal</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28930100</lat>
+    <lng>113.93873300</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>278</stopId>
+    <stopName_c>東涌站巴士總站</stopName_c>
+    <stopName_s>东涌站巴士总站</stopName_s>
+    <stopName_e>Tung Chung Station Bus Terminus</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28986200</lat>
+    <lng>113.93961600</lng>
+  </Station>
+  <Station>
+    <seq>10</seq>
+    <stopId>81</stopId>
+    <stopName_c>裕東苑</stopName_c>
+    <stopName_s>裕东苑</stopName_s>
+    <stopName_e>Yu Tung Court</stopName_e>
+    <stopLocation_c>順東路</stopLocation_c>
+    <stopLocation_s>顺东路</stopLocation_s>
+    <stopLocation_e>Shun Tung Road</stopLocation_e>
+    <lat>22.28607700</lat>
+    <lng>113.94160300</lng>
+  </Station>
+  <Station>
+    <seq>11</seq>
+    <stopId>320</stopId>
+    <stopName_c>北大嶼山醫院(北行), 逸東邨美逸樓</stopName_c>
+    <stopName_s>北大屿山医院(北行), 逸东邨美逸楼</stopName_s>
+    <stopName_e>North Lantau Hospital (North Bound), Mei Yat House Yat Tung Estate</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.28129500</lat>
+    <lng>113.93882200</lng>
+  </Station>
+  <Station>
+    <seq>12</seq>
+    <stopId>188</stopId>
+    <stopName_c>北大嶼山醫院(主座大樓)</stopName_c>
+    <stopName_s>北大屿山医院(主座大楼)</stopName_s>
+    <stopName_e>North Lantau Hospital(Main Block)</stopName_e>
+    <stopLocation_c>北大嶼山醫院急症室外</stopLocation_c>
+    <stopLocation_s>北大屿山医院急症室外</stopLocation_s>
+    <stopLocation_e>North Lantau Hospital, outside Casualty Ward</stopLocation_e>
+    <lat>22.28202800</lat>
+    <lng>113.93926900</lng>
+  </Station>
+  <Station>
+    <seq>13</seq>
+    <stopId>322</stopId>
+    <stopName_c>北大嶼山醫院(南行)</stopName_c>
+    <stopName_s>北大屿山医院(南行)</stopName_s>
+    <stopName_e>North Lantau Hospital (South Bound)</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.28186100</lat>
+    <lng>113.93880300</lng>
+  </Station>
+  <Station>
+    <seq>14</seq>
+    <stopId>90</stopId>
+    <stopName_c>裕泰苑</stopName_c>
+    <stopName_s>裕泰苑</stopName_s>
+    <stopName_e>Yu Tai Court</stopName_e>
+    <stopLocation_c>東涌道</stopLocation_c>
+    <stopLocation_s>东涌道</stopLocation_s>
+    <stopLocation_e>Tung Chung Road</stopLocation_e>
+    <lat>22.28056500</lat>
+    <lng>113.94106400</lng>
+  </Station>
+  <Station>
+    <seq>15</seq>
+    <stopId>74</stopId>
+    <stopName_c>馬灣新村</stopName_c>
+    <stopName_s>马湾新村</stopName_s>
+    <stopName_e>Ma Wan Sun Tsuen</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.27986500</lat>
+    <lng>113.94024300</lng>
+  </Station>
+  <Station>
+    <seq>16</seq>
+    <stopId>310</stopId>
+    <stopName_c>滿東邨</stopName_c>
+    <stopName_s>满东邨</stopName_s>
+    <stopName_e>Mun Tung Estate</stopName_e>
+    <stopLocation_c>裕東路</stopLocation_c>
+    <stopLocation_s>裕东路</stopLocation_s>
+    <stopLocation_e>Yu Tung Road</stopLocation_e>
+    <lat>22.27892200</lat>
+    <lng>113.93455600</lng>
+  </Station>
+  <Station>
+    <seq>17</seq>
+    <stopId>103</stopId>
+    <stopName_c>逸東邨福逸樓</stopName_c>
+    <stopName_s>逸东邨福逸楼</stopName_s>
+    <stopName_e>Fuk Yat House, Yat Tung Estate</stopName_e>
+    <stopLocation_c>裕東路</stopLocation_c>
+    <stopLocation_s>裕东路</stopLocation_s>
+    <stopLocation_e>Yu Tung Road</stopLocation_e>
+    <lat>22.27921600</lat>
+    <lng>113.93465100</lng>
+  </Station>
+  <Station>
+    <seq>18</seq>
+    <stopId>104</stopId>
+    <stopName_c>逸東邨雍逸樓</stopName_c>
+    <stopName_s>逸东邨雍逸楼</stopName_s>
+    <stopName_e>Yung Yat House, Yat Tung Estate</stopName_e>
+    <stopLocation_c>裕東路</stopLocation_c>
+    <stopLocation_s>裕东路</stopLocation_s>
+    <stopLocation_e>Yu Tung Road</stopLocation_e>
+    <lat>22.27959200</lat>
+    <lng>113.93671200</lng>
+  </Station>
+  <Station>
+    <seq>19</seq>
+    <stopId>185</stopId>
+    <stopName_c>北大嶼山醫院(北行), 逸東邨美逸樓</stopName_c>
+    <stopName_s>北大屿山医院(北行), 逸东邨美逸楼</stopName_s>
+    <stopName_e>North Lantau Hospital (North Bound), Mei Yat House Yat Tung Estate</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.28129500</lat>
+    <lng>113.93882200</lng>
+  </Station>
+  <Station>
+    <seq>20</seq>
+    <stopId>89</stopId>
+    <stopName_c>逸東邨</stopName_c>
+    <stopName_s>逸东邨</stopName_s>
+    <stopName_e>Yat Tung Estate</stopName_e>
+    <stopLocation_c>逸東街</stopLocation_c>
+    <stopLocation_s>逸东街</stopLocation_s>
+    <stopLocation_e>Yat Tung Street</stopLocation_e>
+    <lat>22.28205300</lat>
+    <lng>113.93586200</lng>
+  </Station>
+  <Station>
+    <seq>21</seq>
+    <stopId>76</stopId>
+    <stopName_c>北大嶼山醫院(南行)</stopName_c>
+    <stopName_s>北大屿山医院(南行)</stopName_s>
+    <stopName_e>North Lantau Hospital (South Bound)</stopName_e>
+    <stopLocation_c>松仁路</stopLocation_c>
+    <stopLocation_s>松仁路</stopLocation_s>
+    <stopLocation_e>Chung Yan Road</stopLocation_e>
+    <lat>22.28186100</lat>
+    <lng>113.93880300</lng>
+  </Station>
+  <Station>
+    <seq>22</seq>
+    <stopId>77</stopId>
+    <stopName_c>東涌消防局</stopName_c>
+    <stopName_s>东涌消防局</stopName_s>
+    <stopName_e>Tung Chung Fire Station</stopName_e>
+    <stopLocation_c>順東路</stopLocation_c>
+    <stopLocation_s>顺东路</stopLocation_s>
+    <stopLocation_e>Shun Tung Road</stopLocation_e>
+    <lat>22.28603000</lat>
+    <lng>113.94105700</lng>
+  </Station>
+  <Station>
+    <seq>23</seq>
+    <stopId>78</stopId>
+    <stopName_c>東涌纜車站</stopName_c>
+    <stopName_s>东涌缆车站</stopName_s>
+    <stopName_e>Tung Chung Cable Car Terminal</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28930100</lat>
+    <lng>113.93873300</lng>
+  </Station>
+  <Station>
+    <seq>24</seq>
+    <stopId>79</stopId>
+    <stopName_c>東涌站巴士總站</stopName_c>
+    <stopName_s>东涌站巴士总站</stopName_s>
+    <stopName_e>Tung Chung Station Bus Terminus</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28986200</lat>
+    <lng>113.93961600</lng>
+  </Station>
+  <Station>
+    <seq>25</seq>
+    <stopId>319</stopId>
+    <stopName_c>東涌發展碼頭</stopName_c>
+    <stopName_s>东涌发展码头</stopName_s>
+    <stopName_e>Tung Chung Development Ferry Pier</stopName_e>
+    <stopLocation_c>東涌海濱路</stopLocation_c>
+    <stopLocation_s>东涌海滨路</stopLocation_s>
+    <stopLocation_e>Tung Chung Waterfront Road</stopLocation_e>
+    <lat>22.29384600</lat>
+    <lng>113.94044900</lng>
+  </Station>
+  <Station>
+    <seq>26</seq>
+    <stopId>107</stopId>
+    <stopName_c>海堤灣畔</stopName_c>
+    <stopName_s>海堤湾畔</stopName_s>
+    <stopName_e>Seaview Crescent</stopName_e>
+    <stopLocation_c>惠東路</stopLocation_c>
+    <stopLocation_s>惠东路</stopLocation_s>
+    <stopLocation_e>Wai Tung Road</stopLocation_e>
+    <lat>22.29292500</lat>
+    <lng>113.94347100</lng>
+  </Station>
+  <Station>
+    <seq>27</seq>
+    <stopId>108</stopId>
+    <stopName_c>藍天海岸</stopName_c>
+    <stopName_s>蓝天海岸</stopName_s>
+    <stopName_e>Coastal Skyline</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29094200</lat>
+    <lng>113.94593100</lng>
+  </Station>
+  <Station>
+    <seq>28</seq>
+    <stopId>186</stopId>
+    <stopName_c>映灣園三期</stopName_c>
+    <stopName_s>映湾园三期</stopName_s>
+    <stopName_e>Caribbean Coast Phase 3</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29142400</lat>
+    <lng>113.94897500</lng>
+  </Station>
+  <Station>
+    <seq>29</seq>
+    <stopId>109</stopId>
+    <stopName_c>映灣園二期</stopName_c>
+    <stopName_s>映湾园二期</stopName_s>
+    <stopName_e>Caribbean Coast Phase 2</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29188200</lat>
+    <lng>113.95001000</lng>
+  </Station>
+  <Station>
+    <seq>30</seq>
+    <stopId>194</stopId>
+    <stopName_c>映灣園一期</stopName_c>
+    <stopName_s>映湾园一期</stopName_s>
+    <stopName_e>Caribbean Coast Phase 1</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29349500</lat>
+    <lng>113.95181600</lng>
+  </Station>
+  <Station>
+    <seq>31</seq>
+    <stopId>190</stopId>
+    <stopName_c>昇薈(北行)</stopName_c>
+    <stopName_s>升薈(北行)</stopName_s>
+    <stopName_e>The Visionary(North Bound)</stopName_e>
+    <stopLocation_c>迎東路</stopLocation_c>
+    <stopLocation_s>迎东路</stopLocation_s>
+    <stopLocation_e>Ying Tung Road</stopLocation_e>
+    <lat>22.29582300</lat>
+    <lng>113.95190700</lng>
+  </Station>
+  <Station>
+    <seq>32</seq>
+    <stopId>193</stopId>
+    <stopName_c>迎東邨</stopName_c>
+    <stopName_s>迎东邨</stopName_s>
+    <stopName_e>Ying Tung Estate</stopName_e>
+    <stopLocation_c>迎東邨</stopLocation_c>
+    <stopLocation_s>迎东邨</stopLocation_s>
+    <stopLocation_e>Ying Tung Estate</stopLocation_e>
+    <lat>22.29710400</lat>
+    <lng>113.95334200</lng>
+  </Station>
+</Route>

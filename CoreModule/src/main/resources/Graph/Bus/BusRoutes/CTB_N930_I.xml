@@ -1,0 +1,322 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_N930I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002536</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>銅鑼灣 (摩頓台)</name_tc>
+    <name_en>Causeway Bay (Moreton Terrace)</name_en>
+    <lat>22.278739572091</lat>
+    <long>114.18998843053</long>
+    <name_sc>铜锣湾 (摩顿台)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>002554</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡和街</name_tc>
+    <name_en>Yee Wo Street</name_en>
+    <lat>22.279929702091</lat>
+    <long>114.18500787053</long>
+    <name_sc>怡和街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002440</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅拿道東, 軒尼詩道</name_tc>
+    <name_en>Canal Road East, Hennessy Road</name_en>
+    <lat>22.279528242091</lat>
+    <long>114.18192401053</long>
+    <name_sc>坚拿道东, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002442</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北海中心, 軒尼詩道</name_tc>
+    <name_en>CNT Tower, Hennessy Road</name_en>
+    <lat>22.278327962091</lat>
+    <long>114.17845458053</long>
+    <name_sc>北海中心, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002444</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>軒尼詩道官立小學, 軒尼詩道</name_tc>
+    <name_en>Hennessy Road Government Primary School, Hennessy Road</name_en>
+    <lat>22.277744552091</lat>
+    <long>114.17543474053</long>
+    <name_sc>轩尼诗道官立小学, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002446</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>修頓球場, 軒尼詩道</name_tc>
+    <name_en>Southorn Playground, Hennessy Road</name_en>
+    <lat>22.277433042091</lat>
+    <long>114.17187855053</long>
+    <name_sc>修顿球场, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002449</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>晏頓街, 軒尼詩道</name_tc>
+    <name_en>Anton Street, Hennessy Road</name_en>
+    <lat>22.277666072091</lat>
+    <long>114.16883945053</long>
+    <name_sc>晏顿街, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001140</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太古廣場, 金鐘道</name_tc>
+    <name_en>Pacific Place, Queensway</name_en>
+    <lat>22.278070732091</lat>
+    <long>114.16486695053</long>
+    <name_sc>太古广场, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001142</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中銀大廈, 金鐘道</name_tc>
+    <name_en>Bank of China Tower, Queensway</name_en>
+    <lat>22.279480102091</lat>
+    <long>114.16214434053</long>
+    <name_sc>中银大厦, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001055</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>利源東街, 德輔道中</name_tc>
+    <name_en>Li Yuen Street East, Des Voeux Road Central</name_en>
+    <lat>22.283055002091</lat>
+    <long>114.15686516053</long>
+    <name_sc>利源东街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001056</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環街市, 德輔道中</name_tc>
+    <name_en>Central Market, Des Voeux Road Central</name_en>
+    <lat>22.284855172091</lat>
+    <long>114.15539392053</long>
+    <name_sc>中环街市, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001038</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>永安中心, 干諾道中</name_tc>
+    <name_en>Wing On Centre, Connaught Road Central</name_en>
+    <lat>22.286883032091</lat>
+    <long>114.15318275053</long>
+    <name_sc>永安中心, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001193</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>皇后街, 干諾道西</name_tc>
+    <name_en>Queen Street, Connaught Road West</name_en>
+    <lat>22.288404102091</lat>
+    <long>114.14734488053</long>
+    <name_sc>皇后街, 干诺道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001628</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.305020162091</lat>
+    <long>114.15920401053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001929</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>葵涌廣場, 葵富路</name_tc>
+    <name_en>Kwai Chung Plaza, Kwai Foo Road</name_en>
+    <lat>22.358479362091</lat>
+    <long>114.12776248053</long>
+    <name_sc>葵涌广场, 葵富路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001921</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>智芳街, 興芳路</name_tc>
+    <name_en>Che Fong Street, Hing Fong Road</name_en>
+    <lat>22.359333032091</lat>
+    <long>114.12777800053</long>
+    <name_sc>智芳街, 兴芳路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001918</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>林士德體育館, 興芳路</name_tc>
+    <name_en>Osman Ramju Sadick Memorial Sports Centre, Hing Fong Road</name_en>
+    <lat>22.361036402091</lat>
+    <long>114.12957120053</long>
+    <name_sc>林士德体育馆, 兴芳路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001974</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>葵康苑, 大窩口道</name_tc>
+    <name_en>Kwai Hong Court, Tai Wo Hau Road</name_en>
+    <lat>22.363199112091</lat>
+    <long>114.13051902053</long>
+    <name_sc>葵康苑, 大窝口道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001975</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>葵涌邨夏葵樓, 大窩口道</name_tc>
+    <name_en>Ha Kwai House Kwai Chung Estate, Tai Wo Hau Road</name_en>
+    <lat>22.366280442091</lat>
+    <long>114.13110127053</long>
+    <name_sc>葵涌邨夏葵楼, 大窝口道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001976</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>葵涌邨秋葵樓, 大窩口道</name_tc>
+    <name_en>Chau Kwai House Kwai Chung Estate, Tai Wo Hau Road</name_en>
+    <lat>22.368083342091</lat>
+    <long>114.13029130053</long>
+    <name_sc>葵涌邨秋葵楼, 大窝口道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>002057</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>葵馥苑, 大窩口道</name_tc>
+    <name_en>Kwai Fuk Court, Tai Wo Hau Road</name_en>
+    <lat>22.367132012091</lat>
+    <long>114.12906374053</long>
+    <name_sc>葵馥苑, 大窝口道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001977</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>葵涌邨茵葵樓, 大窩口道</name_tc>
+    <name_en>Yan Kwai House Kwai Chung Estate, Tai Wo Hau Road</name_en>
+    <lat>22.366949612091</lat>
+    <long>114.12708648053</long>
+    <name_sc>葵涌邨茵葵楼, 大窝口道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001978</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大窩口邨富華樓, 大窩口道</name_tc>
+    <name_en>Fu Wah House Tai Wo Hau Estate, Tai Wo Hau Road</name_en>
+    <lat>22.366136962091</lat>
+    <long>114.12517337053</long>
+    <name_sc>大窝口邨富华楼, 大窝口道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001979</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大窩口邨富安樓, 大窩口道</name_tc>
+    <name_en>Fu On House Tai Wo Hau Estate, Tai Wo Hau Road</name_en>
+    <lat>22.367524642091</lat>
+    <long>114.12455629053</long>
+    <name_sc>大窝口邨富安楼, 大窝口道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001987</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>荃富街, 德士古道</name_tc>
+    <name_en>Tsuen Fu Street, Texaco Road</name_en>
+    <lat>22.368122382091</lat>
+    <long>114.12224666053</long>
+    <name_sc>荃富街, 德士古道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>003419</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>龍德街, 德士古道</name_tc>
+    <name_en>Lung Tak Street, Texaco Road</name_en>
+    <lat>22.364933962091</lat>
+    <long>114.11515520053</long>
+    <name_sc>龙德街, 德士古道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>003333</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>楊屋道街市, 楊屋道</name_tc>
+    <name_en>Yeung Uk Road Market, Yeung Uk Road</name_en>
+    <lat>22.368611202091</lat>
+    <long>114.11442214053</long>
+    <name_sc>杨屋道街市, 杨屋道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>001969</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>荃灣西站</name_tc>
+    <name_en>Tsuen Wan West Station</name_en>
+    <lat>22.367694422091</lat>
+    <long>114.11093076053</long>
+    <name_sc>荃湾西站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>003340</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>荃灣 (愉景新城)</name_tc>
+    <name_en>Tsuen Wan (Discovery Park)</name_en>
+    <lat>22.377589932091</lat>
+    <long>114.11130005053</long>
+    <name_sc>荃湾 (愉景新城)</name_sc>
+  </Station>
+</Route>

@@ -1,0 +1,256 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_20AI" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003369</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德朗邨, 承啟道</name_tc>
+    <name_en>Tak Long Estate, Shing Kai Road</name_en>
+    <lat>22.330536462091</lat>
+    <long>114.20469159053</long>
+    <name_sc>德朗邨, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003505</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>沐虹街, 承啟道</name_tc>
+    <name_en>Muk Hung Street, Shing Kai Road</name_en>
+    <lat>22.332201092091</lat>
+    <long>114.20465053053</long>
+    <name_sc>沐虹街, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001576</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>譽港灣, 太子道東</name_tc>
+    <name_en>The Latitude, Prince Edward Road East</name_en>
+    <lat>22.332077002091</lat>
+    <long>114.19680000053</long>
+    <name_sc>誉港湾, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001577</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富豪東方酒店, 太子道東</name_tc>
+    <name_en>Regal Oriental Hotel, Prince Edward Road East</name_en>
+    <lat>22.327146622091</lat>
+    <long>114.19053280053</long>
+    <name_sc>富豪东方酒店, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>003522</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>侯王道, 太子道西</name_tc>
+    <name_en>Hau Wong Road, Prince Edward Road West</name_en>
+    <lat>22.327374722091</lat>
+    <long>114.18856947053</long>
+    <name_sc>侯王道, 太子道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003012</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>喇沙利道, 太子道西</name_tc>
+    <name_en>La Salle Road, Prince Edward Road West</name_en>
+    <lat>22.326509252091</lat>
+    <long>114.18310233053</long>
+    <name_sc>喇沙利道, 太子道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003013</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>伯爵街, 太子道西</name_tc>
+    <name_en>Earl Street, Prince Edward Road West</name_en>
+    <lat>22.326031552091</lat>
+    <long>114.18039547053</long>
+    <name_sc>伯爵街, 太子道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003690</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>勵德街, 太子道西</name_tc>
+    <name_en>Knight Street, Prince Edward Road West</name_en>
+    <lat>22.325409682091</lat>
+    <long>114.17690625053</long>
+    <name_sc>励德街, 太子道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003691</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>拔萃男書院, 太子道西</name_tc>
+    <name_en>Diocesan Boys' School, Prince Edward Road West</name_en>
+    <lat>22.324977272091</lat>
+    <long>114.17433747053</long>
+    <name_sc>拔萃男书院, 太子道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002835</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>協和小學, 太子道西</name_tc>
+    <name_en>Heep Woh Primary School, Prince Edward Road West</name_en>
+    <lat>22.324704672091</lat>
+    <long>114.17284338053</long>
+    <name_sc>协和小学, 太子道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>003692</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太子站, 太子道西</name_tc>
+    <name_en>Prince Edward Station, Prince Edward Road West</name_en>
+    <lat>22.324182122091</lat>
+    <long>114.16989856053</long>
+    <name_sc>太子站, 太子道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001559</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>銀行中心, 彌敦道</name_tc>
+    <name_en>Bank Centre, Nathan Road</name_en>
+    <lat>22.318424162091</lat>
+    <long>114.16962058053</long>
+    <name_sc>银行中心, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001561</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>信和中心, 彌敦道</name_tc>
+    <name_en>Sino Centre, Nathan Road</name_en>
+    <lat>22.316006342091</lat>
+    <long>114.17011761053</long>
+    <name_sc>信和中心, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001565</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>永星里, 彌敦道</name_tc>
+    <name_en>Wing Sing Lane, Nathan Road</name_en>
+    <lat>22.311070142091</lat>
+    <long>114.17110488053</long>
+    <name_sc>永星里, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001567</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>彌敦酒店, 彌敦道</name_tc>
+    <name_en>Nathan Hotel, Nathan Road</name_en>
+    <lat>22.307183152091</lat>
+    <long>114.17152353053</long>
+    <name_sc>弥敦酒店, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002811</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>白加士街, 佐敦道</name_tc>
+    <name_en>Parkes Street, Jordan Road</name_en>
+    <lat>22.305164142091</lat>
+    <long>114.17031406053</long>
+    <name_sc>白加士街, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001482</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>炮台街, 佐敦道</name_tc>
+    <name_en>Battery Street, Jordan Road</name_en>
+    <lat>22.305531742091</lat>
+    <long>114.16858691053</long>
+    <name_sc>炮台街, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001400</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>匯翔道, 廣東道</name_tc>
+    <name_en>Wui Cheung Road, Canton Road</name_en>
+    <lat>22.304374172091</lat>
+    <long>114.16780688053</long>
+    <name_sc>汇翔道, 广东道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001403</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>柯士甸道, 廣東道</name_tc>
+    <name_en>Austin Road, Canton Road</name_en>
+    <lat>22.301518502091</lat>
+    <long>114.16811772053</long>
+    <name_sc>柯士甸道, 广东道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001401</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新港中心, 廣東道</name_tc>
+    <name_en>Silvercord, Canton Road</name_en>
+    <lat>22.297466402091</lat>
+    <long>114.16897955053</long>
+    <name_sc>新港中心, 广东道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001402</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北京道, 廣東道</name_tc>
+    <name_en>Peking Road, Canton Road</name_en>
+    <lat>22.295743602091</lat>
+    <long>114.16936782053</long>
+    <name_sc>北京道, 广东道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>002630</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍公園徑</name_tc>
+    <name_en>Kowloon Park Drive</name_en>
+    <lat>22.295957122091</lat>
+    <long>114.17023938053</long>
+    <name_sc>九龙公园径</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>003549</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>高鐵西九龍站</name_tc>
+    <name_en>HSR West Kowloon Station</name_en>
+    <lat>22.307713022091</lat>
+    <long>114.16452094053</long>
+    <name_sc>高铁西九龙站</name_sc>
+  </Station>
+</Route>

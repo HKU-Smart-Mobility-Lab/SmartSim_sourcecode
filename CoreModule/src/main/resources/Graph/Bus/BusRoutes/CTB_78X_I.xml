@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_78XI" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003709</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>啟德</name_tc>
+    <name_en>Kai Tak</name_en>
+    <lat>22.332660982091</lat>
+    <long>114.19916783053</long>
+    <name_sc>启德</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001610</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>麗晶花園第 8 座, 宏照道</name_tc>
+    <name_en>Block 8 Richland Gardens, Wang Chiu Road</name_en>
+    <lat>22.331369192091</lat>
+    <long>114.20583246053</long>
+    <name_sc>丽晶花园第 8 座, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001611</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>啟業邨, 宏照道</name_tc>
+    <name_en>Kai Yip Estate, Wang Chiu Road</name_en>
+    <lat>22.328732482091</lat>
+    <long>114.20838013053</long>
+    <name_sc>启业邨, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001612</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍灣運動場, 宏照道</name_tc>
+    <name_en>Kowloon Bay Sports Ground, Wang Chiu Road</name_en>
+    <lat>22.326745562091</lat>
+    <long>114.20857502053</long>
+    <name_sc>九龙湾运动场, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001773</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>臨華街, 宏照道</name_tc>
+    <name_en>Lam Wah Street, Wang Chiu Road</name_en>
+    <lat>22.323544232091</lat>
+    <long>114.20888965053</long>
+    <name_sc>临华街, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001657</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>常怡道</name_tc>
+    <name_en>Sheung Yee Road</name_en>
+    <lat>22.320843992091</lat>
+    <long>114.20772571053</long>
+    <name_sc>常怡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003592</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>順業街, 偉業街</name_tc>
+    <name_en>Shun Yip Street, Wai Yip Street</name_en>
+    <lat>22.316020722091</lat>
+    <long>114.21504782053</long>
+    <name_sc>顺业街, 伟业街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003593</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>勵業街, 偉業街</name_tc>
+    <name_en>Lai Yip Street, Wai Yip Street</name_en>
+    <lat>22.314822142091</lat>
+    <long>114.21636114053</long>
+    <name_sc>励业街, 伟业街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003594</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>巧明街, 偉業街</name_tc>
+    <name_en>How Ming Street, Wai Yip Street</name_en>
+    <lat>22.311967172091</lat>
+    <long>114.21956168053</long>
+    <name_sc>巧明街, 伟业街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003590</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>觀塘碼頭</name_tc>
+    <name_en>Kwun Tong Ferry</name_en>
+    <lat>22.307696182091</lat>
+    <long>114.22147382053</long>
+    <name_sc>观塘码头</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001985</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大老山隧道收費廣場</name_tc>
+    <name_en>Tate's Cairn Tunnel Toll Plaza</name_en>
+    <lat>22.376911412091</lat>
+    <long>114.21178876053</long>
+    <name_sc>大老山隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>003673</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>磚窰, 沙頭角公路</name_tc>
+    <name_en>Chun Yiu, Sha Tau Kok Road</name_en>
+    <lat>22.521146342091</lat>
+    <long>114.17786589053</long>
+    <name_sc>砖窰, 沙头角公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003674</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大塘湖, 沙頭角公路</name_tc>
+    <name_en>Tai Tong Wu, Sha Tau Kok Road</name_en>
+    <lat>22.519622982091</lat>
+    <long>114.17622080053</long>
+    <name_sc>大塘湖, 沙头角公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003675</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>馬尾下, 沙頭角公路</name_tc>
+    <name_en>Ma Mei Ha, Sha Tau Kok Road</name_en>
+    <lat>22.516993172091</lat>
+    <long>114.17251736053</long>
+    <name_sc>马尾下, 沙头角公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003676</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>孔嶺, 沙頭角公路</name_tc>
+    <name_en>Hung Leng, Sha Tau Kok Road</name_en>
+    <lat>22.514153652091</lat>
+    <long>114.16813955053</long>
+    <name_sc>孔岭, 沙头角公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>003677</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>高埔, 沙頭角公路</name_tc>
+    <name_en>Ko Po, Sha Tau Kok Road</name_en>
+    <lat>22.511912992091</lat>
+    <long>114.16484323053</long>
+    <name_sc>高埔, 沙头角公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>003678</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>流水響, 沙頭角公路</name_tc>
+    <name_en>Lau Shui Heung, Sha Tau Kok Road</name_en>
+    <lat>22.510579322091</lat>
+    <long>114.16155312053</long>
+    <name_sc>流水响, 沙头角公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>003679</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>軍地, 沙頭角公路</name_tc>
+    <name_en>Kwan Tei, Sha Tau Kok Road</name_en>
+    <lat>22.509945642091</lat>
+    <long>114.15999201053</long>
+    <name_sc>军地, 沙头角公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>003680</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新圍軍營, 沙頭角公路</name_tc>
+    <name_en>San Wai Barracks, Sha Tau Kok Road</name_en>
+    <lat>22.507365382091</lat>
+    <long>114.15510334053</long>
+    <name_sc>新围军营, 沙头角公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>003681</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>皇后山邨</name_tc>
+    <name_en>Queen's Hill Estate</name_en>
+    <lat>22.504041882091</lat>
+    <long>114.15620899053</long>
+    <name_sc>皇后山邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>003682</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>山麗苑, 龍馬路</name_tc>
+    <name_en>Shan Lai Court, Lung Ma Road</name_en>
+    <lat>22.503591622091</lat>
+    <long>114.16098374053</long>
+    <name_sc>山丽苑, 龙马路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>003660</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>皇后山邨</name_tc>
+    <name_en>Queen's Hill Estate</name_en>
+    <lat>22.504072232091</lat>
+    <long>114.15651954053</long>
+    <name_sc>皇后山邨</name_sc>
+  </Station>
+</Route>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_36">
+  <Station>
+    <seq>1</seq>
+    <stopId>152</stopId>
+    <stopName_c>深圳灣口岸</stopName_c>
+    <stopName_s>深圳湾口岸</stopName_s>
+    <stopName_e>Shenzhen Bay Port</stopName_e>
+    <stopLocation_c>深圳灣口岸</stopLocation_c>
+    <stopLocation_s>深圳湾口岸</stopLocation_s>
+    <stopLocation_e>Shenzhen Bay Port</stopLocation_e>
+    <lat>22.49743300</lat>
+    <lng>113.95050900</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>170</stopId>
+    <stopName_c>天盛苑</stopName_c>
+    <stopName_s>天盛苑</stopName_s>
+    <stopName_e>Tin Shing Court</stopName_e>
+    <stopLocation_c>屏廈路</stopLocation_c>
+    <stopLocation_s>屏厦路</stopLocation_s>
+    <stopLocation_e>Ping Ha Road</stopLocation_e>
+    <lat>22.44698800</lat>
+    <lng>114.00279400</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>176</stopId>
+    <stopName_c>天水圍 (天耀邨)</stopName_c>
+    <stopName_s>天水围 (天耀邨)</stopName_s>
+    <stopName_e>Tin Shui Wai (Tin Yiu Estate)</stopName_e>
+    <stopLocation_c>天耀路</stopLocation_c>
+    <stopLocation_s>天耀路</stopLocation_s>
+    <stopLocation_e>Tin Yiu Road</stopLocation_e>
+    <lat>22.45053000</lat>
+    <lng>114.00302900</lng>
+  </Station>
+</Route>

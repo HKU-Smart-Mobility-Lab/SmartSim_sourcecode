@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_72">
+  <Station>
+    <seq>1</seq>
+    <stopId>56</stopId>
+    <stopName_c>禮智園墳場</stopName_c>
+    <stopName_s>礼智园坟场</stopName_s>
+    <stopName_e>Lai Chi Yuen Cemetery</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.25932700</lat>
+    <lng>113.99399300</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>2</stopId>
+    <stopName_c>梅窩熟食市場</stopName_c>
+    <stopName_s>梅窝熟食市场</stopName_s>
+    <stopName_e>Mui Wo Cooked Food Market</stopName_e>
+    <stopLocation_c>銀礦灣道</stopLocation_c>
+    <stopLocation_s>银矿湾道</stopLocation_s>
+    <stopLocation_e>Ngan Kwong Wan Road</stopLocation_e>
+    <lat>22.26614300</lat>
+    <lng>114.00004900</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>3</stopId>
+    <stopName_c>銀灣邨</stopName_c>
+    <stopName_s>银湾邨</stopName_s>
+    <stopName_e>Ngan Wan Estate</stopName_e>
+    <stopLocation_c>銀礦灣道</stopLocation_c>
+    <stopLocation_s>银矿湾道</stopLocation_s>
+    <stopLocation_e>Ngan Kwong Wan Road</stopLocation_e>
+    <lat>22.26540600</lat>
+    <lng>113.99707400</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>4</stopId>
+    <stopName_c>梅窩街市</stopName_c>
+    <stopName_s>梅窝街市</stopName_s>
+    <stopName_e>Mui Wo Market</stopName_e>
+    <stopLocation_c>銀石街</stopLocation_c>
+    <stopLocation_s>银石街</stopLocation_s>
+    <stopLocation_e>Ngan Shek Street</stopLocation_e>
+    <lat>22.26675900</lat>
+    <lng>113.99699900</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>5</stopId>
+    <stopName_c>銀景中心</stopName_c>
+    <stopName_s>银景中心</stopName_s>
+    <stopName_e>Ngan King Centre</stopName_e>
+    <stopLocation_c>銀礦灣道</stopLocation_c>
+    <stopLocation_s>银矿湾道</stopLocation_s>
+    <stopLocation_e>Ngan Kwong Wan Road</stopLocation_e>
+    <lat>22.26553700</lat>
+    <lng>113.99696500</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>305</stopId>
+    <stopName_c>梅窩碼頭</stopName_c>
+    <stopName_s>梅窝码头</stopName_s>
+    <stopName_e>Mui Wo Ferry Pier</stopName_e>
+    <stopLocation_c>梅窩碼頭</stopLocation_c>
+    <stopLocation_s>梅窝码头</stopLocation_s>
+    <stopLocation_e>Mui Wo Ferry Pier</stopLocation_e>
+    <lat>22.26466400</lat>
+    <lng>114.00155400</lng>
+  </Station>
+</Route>

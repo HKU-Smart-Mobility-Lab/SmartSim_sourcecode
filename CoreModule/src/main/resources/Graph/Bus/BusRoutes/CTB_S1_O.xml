@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_S1O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001860</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東涌站</name_tc>
+    <name_en>Tung Chung Station</name_en>
+    <lat>22.289530742091</lat>
+    <long>113.94050290053</long>
+    <name_sc>东涌站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001846</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>飛機燃料庫, 觀景路</name_tc>
+    <name_en>Aviation Fuel Tank Farm, Scenic Road</name_en>
+    <lat>22.293374192091</lat>
+    <long>113.93210167053</long>
+    <name_sc>飞机燃料库, 观景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003588</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>民航處總部, 東耀路</name_tc>
+    <name_en>CAD Headquarters, Tung Yiu Road</name_en>
+    <lat>22.304047462091</lat>
+    <long>113.93958139053</long>
+    <name_sc>民航处总部, 东耀路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001833</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>一號客運大樓, 暢達路</name_tc>
+    <name_en>Terminal 1, Cheong Tat Road</name_en>
+    <lat>22.313054432091</lat>
+    <long>113.93705021053</long>
+    <name_sc>一号客运大楼, 畅达路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001834</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>暢達路</name_tc>
+    <name_en>Cheong Tat Road</name_en>
+    <lat>22.316924932091</lat>
+    <long>113.93566252053</long>
+    <name_sc>畅达路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001836</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富豪機場酒店,  暢達路</name_tc>
+    <name_en>Regal Airport Hotel, Cheong Tat Road</name_en>
+    <lat>22.319353342091</lat>
+    <long>113.93396777053</long>
+    <name_sc>富豪机场酒店,  畅达路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002672</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>機場博覽館, 航展路</name_tc>
+    <name_en>AsiaWorld-Expo, Airport Expo Boulevard</name_en>
+    <lat>22.319382992091</lat>
+    <long>113.94047324053</long>
+    <name_sc>机场博览馆, 航展路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003304</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港天際萬豪酒店, 航天城東路</name_tc>
+    <name_en>Hong Kong SkyCity Marriott Hotel, Sky City Road East</name_en>
+    <lat>22.317832912091</lat>
+    <long>113.94325716053</long>
+    <name_sc>香港天际万豪酒店, 航天城东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001868</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>民航處總部, 東輝路</name_tc>
+    <name_en>CAD Headquarters, Tung Fai Road</name_en>
+    <lat>22.303667692091</lat>
+    <long>113.93862329053</long>
+    <name_sc>民航处总部, 东辉路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001847</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>飛機燃料庫, 觀景路</name_tc>
+    <name_en>Aviation Fuel Tank Farm, Scenic Road</name_en>
+    <lat>22.293103912091</lat>
+    <long>113.93217964053</long>
+    <name_sc>飞机燃料库, 观景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001858</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東涌纜車站, 達東路</name_tc>
+    <name_en>Tung Chung Cable Car Terminal, Tat Tung Road</name_en>
+    <lat>22.289058372091</lat>
+    <long>113.93864113053</long>
+    <name_sc>东涌缆车站, 达东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001860</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東涌站</name_tc>
+    <name_en>Tung Chung Station</name_en>
+    <lat>22.289530742091</lat>
+    <long>113.94050290053</long>
+    <name_sc>东涌站</name_sc>
+  </Station>
+</Route>

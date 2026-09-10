@@ -1,0 +1,399 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_103I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001455</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>竹園邨</name_tc>
+    <name_en>Chuk Yuen Estate</name_en>
+    <lat>22.345331622091</lat>
+    <long>114.19223916053</long>
+    <name_sc>竹园邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001456</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>浸信會天虹小學, 竹園道</name_tc>
+    <name_en>Baptist Rainbow Primary School, Chuk Yuen Road</name_en>
+    <lat>22.345057642091</lat>
+    <long>114.19015178053</long>
+    <name_sc>浸信会天虹小学, 竹园道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001528</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>馬仔坑遊樂場, 馬仔坑道</name_tc>
+    <name_en>Ma Chai Hang Recreation Ground, Ma Chai Hang Road</name_en>
+    <lat>22.344207032091</lat>
+    <long>114.18775842053</long>
+    <name_sc>马仔坑游乐场, 马仔坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001465</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>橫頭磡邨宏業樓, 富美街</name_tc>
+    <name_en>Wang Yip House Wang Tau Hom Estate, Fu Mei Street</name_en>
+    <lat>22.340518792091</lat>
+    <long>114.18872883053</long>
+    <name_sc>横头磡邨宏业楼, 富美街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001615</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>樂富邨</name_tc>
+    <name_en>Lok Fu Estate</name_en>
+    <lat>22.339000952091</lat>
+    <long>114.18790862053</long>
+    <name_sc>乐富邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001488</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>浸會大學逸夫校園, 聯合道</name_tc>
+    <name_en>HKBU Shaw Campus, Junction Road</name_en>
+    <lat>22.339184602091</lat>
+    <long>114.18258831053</long>
+    <name_sc>浸会大学逸夫校园, 联合道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001622</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聯合道, 窩打老道</name_tc>
+    <name_en>Junction Road, Waterloo Road</name_en>
+    <lat>22.337980182091</lat>
+    <long>114.17926076053</long>
+    <name_sc>联合道, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001623</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍塘站, 窩打老道</name_tc>
+    <name_en>Kowloon Tong Station, Waterloo Road</name_en>
+    <lat>22.335714472091</lat>
+    <long>114.17908178053</long>
+    <name_sc>九龙塘站, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001624</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>龍濤花園, 窩打老道</name_tc>
+    <name_en>La Villa, Waterloo Road</name_en>
+    <lat>22.331146882091</lat>
+    <long>114.17880952053</long>
+    <name_sc>龙涛花园, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001625</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍醫院, 窩打老道</name_tc>
+    <name_en>Kowloon Hospital, Waterloo Road</name_en>
+    <lat>22.323544842091</lat>
+    <long>114.17836146053</long>
+    <name_sc>九龙医院, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001626</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>萬基大廈, 窩打老道</name_tc>
+    <name_en>Man Kee Mansion, Waterloo Road</name_en>
+    <lat>22.320013062091</lat>
+    <long>114.17668017053</long>
+    <name_sc>万基大厦, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001627</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>何文田街, 窩打老道</name_tc>
+    <name_en>Ho Man Tin Street, Waterloo Road</name_en>
+    <lat>22.317680232091</lat>
+    <long>114.17493643053</long>
+    <name_sc>何文田街, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001633</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>何文田山道, 衛理道</name_tc>
+    <name_en>Ho Man Tin Hill Road, Wylie Road</name_en>
+    <lat>22.312577702091</lat>
+    <long>114.17603903053</long>
+    <name_sc>何文田山道, 卫理道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001634</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>伊利沙伯醫院, 衛理道</name_tc>
+    <name_en>Queen Elizabeth Hospital, Wylie Road</name_en>
+    <lat>22.308976842091</lat>
+    <long>114.17638277053</long>
+    <name_sc>伊利沙伯医院, 卫理道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001411</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港理工大學第八期, 漆咸道北</name_tc>
+    <name_en>Hong Kong Polytechnic University Phase 8, Chatham Road North</name_en>
+    <lat>22.306388992091</lat>
+    <long>114.17999535053</long>
+    <name_sc>香港理工大学第八期, 漆咸道北</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001537</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海底隧道收費廣場</name_tc>
+    <name_en>Cross Harbour Tunnel Toll Plaza</name_en>
+    <lat>22.302678002091</lat>
+    <long>114.18065137053</long>
+    <name_sc>海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002568</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>百德新街, 告士打道</name_tc>
+    <name_en>Paterson Street, Gloucester Road</name_en>
+    <lat>22.282502402091</lat>
+    <long>114.18503389053</long>
+    <name_sc>百德新街, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002415</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>伊利莎伯大廈, 告士打道</name_tc>
+    <name_en>Elizabeth House, Gloucester Road</name_en>
+    <lat>22.281055962091</lat>
+    <long>114.18141062053</long>
+    <name_sc>伊利莎伯大厦, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002563</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>馬師道, 告士打道</name_tc>
+    <name_en>Marsh Road, Gloucester Road</name_en>
+    <lat>22.280426062091</lat>
+    <long>114.17971701053</long>
+    <name_sc>马师道, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002416</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>史釗域道, 告士打道</name_tc>
+    <name_en>Stewart Road, Gloucester Road</name_en>
+    <lat>22.279560092091</lat>
+    <long>114.17698751053</long>
+    <name_sc>史钊域道, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>002418</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>柯布連道, 告士打道</name_tc>
+    <name_en>O'Brien Road, Gloucester Road</name_en>
+    <lat>22.279144192091</lat>
+    <long>114.17345730053</long>
+    <name_sc>柯布连道, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>002420</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>分域街, 告士打道</name_tc>
+    <name_en>Fenwick Street, Gloucester Road</name_en>
+    <lat>22.279081842091</lat>
+    <long>114.17113260053</long>
+    <name_sc>分域街, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001090</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>美利道</name_tc>
+    <name_en>Murray Road</name_en>
+    <lat>22.280306002091</lat>
+    <long>114.16188677053</long>
+    <name_sc>美利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001041</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港公園, 紅棉路</name_tc>
+    <name_en>Hong Kong Park, Cotton Tree Drive</name_en>
+    <lat>22.277664742091</lat>
+    <long>114.16044539053</long>
+    <name_sc>香港公园, 红棉路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001078</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>堅麗閣, 堅尼地道</name_tc>
+    <name_en>Kennedy Heights, Kennedy Road</name_en>
+    <lat>22.276481502091</lat>
+    <long>114.15748729053</long>
+    <name_sc>坚丽阁, 坚尼地道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001018</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>明愛中心, 堅道</name_tc>
+    <name_en>Caritas Centre, Caine Road</name_en>
+    <lat>22.279434502091</lat>
+    <long>114.15420482053</long>
+    <name_sc>明爱中心, 坚道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001019</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>孫中山紀念館, 堅道</name_tc>
+    <name_en>Dr Sun Yat-sen Museum, Caine Road</name_en>
+    <lat>22.281336102091</lat>
+    <long>114.15190655053</long>
+    <name_sc>孙中山纪念馆, 坚道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>001020</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>樓梯街, 堅道</name_tc>
+    <name_en>Ladder Street, Caine Road</name_en>
+    <lat>22.282821442091</lat>
+    <long>114.14949489053</long>
+    <name_sc>楼梯街, 坚道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>001021</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西摩道, 堅道</name_tc>
+    <name_en>Seymour Road, Caine Road</name_en>
+    <lat>22.283159702091</lat>
+    <long>114.14786353053</long>
+    <name_sc>西摩道, 坚道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>001011</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>豫苑, 般咸道</name_tc>
+    <name_en>Euston Court, Bonham Road</name_en>
+    <lat>22.284879112091</lat>
+    <long>114.14515677053</long>
+    <name_sc>豫苑, 般咸道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>001013</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東邊街, 般咸道</name_tc>
+    <name_en>Eastern Street, Bonham Road</name_en>
+    <lat>22.284209702091</lat>
+    <long>114.14433785053</long>
+    <name_sc>东边街, 般咸道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>001014</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>正街, 般咸道</name_tc>
+    <name_en>Centre Street, Bonham Road</name_en>
+    <lat>22.284394942091</lat>
+    <long>114.14230475053</long>
+    <name_sc>正街, 般咸道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>001012</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港大學東閘, 般咸道</name_tc>
+    <name_en>HKU East Gate, Bonham Road</name_en>
+    <lat>22.283960482091</lat>
+    <long>114.13870250053</long>
+    <name_sc>香港大学东闸, 般咸道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>001116</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港大學西閘, 薄扶林道</name_tc>
+    <name_en>HKU West Gate, Pok Fu Lam Road</name_en>
+    <lat>22.283588212091</lat>
+    <long>114.13569933053</long>
+    <name_sc>香港大学西闸, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>001117</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>何東夫人堂, 薄扶林道</name_tc>
+    <name_en>Lady Ho Tung Hall, Pok Fu Lam Road</name_en>
+    <lat>22.283819002091</lat>
+    <long>114.13341793053</long>
+    <name_sc>何东夫人堂, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>36</seq>
+    <stop>001115</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>蒲飛路</name_tc>
+    <name_en>Pokfield Road</name_en>
+    <lat>22.281620582091</lat>
+    <long>114.13225102053</long>
+    <name_sc>蒲飞路</name_sc>
+  </Station>
+</Route>

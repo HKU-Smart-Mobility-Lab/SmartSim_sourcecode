@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_796SI" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001741</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>創紀之城, 觀塘道</name_tc>
+    <name_en>Millennium City, Kwun Tong Road</name_en>
+    <lat>22.314072242091</lat>
+    <long>114.22155800053</long>
+    <name_sc>创纪之城, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001508</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>牛頭角站, 觀塘道</name_tc>
+    <name_en>Ngau Tau Kok Station, Kwun Tong Road</name_en>
+    <lat>22.315130552091</lat>
+    <long>114.21954638053</long>
+    <name_sc>牛头角站, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>003056</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>創紀之城, 觀塘道</name_tc>
+    <name_en>Millennium City, Kwun Tong Road</name_en>
+    <lat>22.313964712091</lat>
+    <long>114.22252701053</long>
+    <name_sc>创纪之城, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001509</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>觀塘市中心, 觀塘道</name_tc>
+    <name_en>Kwun Tong Town Centre, Kwun Tong Road</name_en>
+    <lat>22.313441392091</lat>
+    <long>114.22397362053</long>
+    <name_sc>观塘市中心, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001518</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>觀塘游泳池, 鯉魚門道</name_tc>
+    <name_en>Kwun Tong Swimming Pool, Lei Yue Mun Road</name_en>
+    <lat>22.310380582091</lat>
+    <long>114.22952246053</long>
+    <name_sc>观塘游泳池, 鲤鱼门道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001670</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>觀塘警署, 將軍澳道</name_tc>
+    <name_en>Kwun Tong Police Station, Tseung Kwan O Road</name_en>
+    <lat>22.310776012091</lat>
+    <long>114.23129530053</long>
+    <name_sc>观塘警署, 将军澳道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>003595</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳隧道巴士轉乘站</name_tc>
+    <name_en>Tseung Kwan O Tunnel Bus-Bus Interchange</name_en>
+    <lat>22.315689052091</lat>
+    <long>114.24021817053</long>
+    <name_sc>将军澳隧道巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001763</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>彩明苑彩富閣, 景嶺路</name_tc>
+    <name_en>Choi Fu House Choi Ming Court, King Ling Road</name_en>
+    <lat>22.308146392091</lat>
+    <long>114.25317597053</long>
+    <name_sc>彩明苑彩富阁, 景岭路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001764</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>調景嶺站, 景嶺路</name_tc>
+    <name_en>Tiu Keng Leng Station, King Ling Road</name_en>
+    <lat>22.305291742091</lat>
+    <long>114.25292725053</long>
+    <name_sc>调景岭站, 景岭路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001824</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳中心, 寶邑路</name_tc>
+    <name_en>Park Central, Po Yap Road</name_en>
+    <lat>22.306218742091</lat>
+    <long>114.25713001053</long>
+    <name_sc>将军澳中心, 宝邑路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001825</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳站, 寶邑路</name_tc>
+    <name_en>Tseung Kwan O Station, Po Yap Road</name_en>
+    <lat>22.307220372091</lat>
+    <long>114.26005696053</long>
+    <name_sc>将军澳站, 宝邑路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002918</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>將軍澳站</name_tc>
+    <name_en>Tseung Kwan O Station</name_en>
+    <lat>22.308567362091</lat>
+    <long>114.26004574053</long>
+    <name_sc>将军澳站</name_sc>
+  </Station>
+</Route>

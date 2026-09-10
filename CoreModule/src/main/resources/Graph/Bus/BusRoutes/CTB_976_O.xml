@@ -1,0 +1,256 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_976O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003623</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新田</name_tc>
+    <name_en>San Tin</name_en>
+    <lat>22.503013232091</lat>
+    <long>114.08237315053</long>
+    <name_sc>新田</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003624</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>朗廈, 新潭路</name_tc>
+    <name_en>Long Ha, San Tam Road</name_en>
+    <lat>22.469465062091</lat>
+    <long>114.05547991053</long>
+    <name_sc>朗厦, 新潭路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003625</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>壆圍, 新潭路</name_tc>
+    <name_en>Pok Wai, San Tam Road</name_en>
+    <lat>22.464765622091</lat>
+    <long>114.05402660053</long>
+    <name_sc>壆围, 新潭路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>003626</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>模範鄉, 新潭路</name_tc>
+    <name_en>Mo Fan Heung, San Tam Road</name_en>
+    <lat>22.461706202091</lat>
+    <long>114.05328358053</long>
+    <name_sc>模范乡, 新潭路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>003627</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>逢吉鄉, 新潭路</name_tc>
+    <name_en>Fung Kat Heung, San Tam Road</name_en>
+    <lat>22.457339162091</lat>
+    <long>114.05239174053</long>
+    <name_sc>逢吉乡, 新潭路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003628</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>沙埔村, 新潭路</name_tc>
+    <name_en>Sha Po Tsuen, San Tam Road</name_en>
+    <lat>22.452554762091</lat>
+    <long>114.05096145053</long>
+    <name_sc>沙埔村, 新潭路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>紅毛橋, 青山公路</name_tc>
+    <name_en>Hung Mo Kiu, Castle Peak Road</name_en>
+    <lat>22.447218132091</lat>
+    <long>114.04951484053</long>
+    <name_sc>红毛桥, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003630</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>凹頭, 錦田公路</name_tc>
+    <name_en>Au Tau, Kam Tin Road</name_en>
+    <lat>22.443663622091</lat>
+    <long>114.04941518053</long>
+    <name_sc>凹头, 锦田公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003631</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>下高埔村, 錦田公路</name_tc>
+    <name_en>Ha Ko Po Tsuen, Kam Tin Road</name_en>
+    <lat>22.442359762091</lat>
+    <long>114.05194642053</long>
+    <name_sc>下高埔村, 锦田公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003632</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>高埔村, 錦田公路</name_tc>
+    <name_en>Ko Po Tsuen, Kam Tin Road</name_en>
+    <lat>22.440311502091</lat>
+    <long>114.05619475053</long>
+    <name_sc>高埔村, 锦田公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001973</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大欖隧道收費廣場</name_tc>
+    <name_en>Tai Lam Tunnel Toll Plaza</name_en>
+    <lat>22.420811642091</lat>
+    <long>114.06438367053</long>
+    <name_sc>大榄隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001027</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環 (港澳碼頭)</name_tc>
+    <name_en>Central (Macau Ferry)</name_en>
+    <lat>22.288274152091</lat>
+    <long>114.15042248053</long>
+    <name_sc>中环 (港澳码头)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001256</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>琴行街, 渣華道</name_tc>
+    <name_en>Kam Hong Street, Java Road</name_en>
+    <lat>22.292465872091</lat>
+    <long>114.20073702053</long>
+    <name_sc>琴行街, 渣华道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001257</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>電照街, 渣華道</name_tc>
+    <name_en>Tin Chiu Street, Java Road</name_en>
+    <lat>22.292829302091</lat>
+    <long>114.20250688053</long>
+    <name_sc>电照街, 渣华道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001258</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北角消防局, 渣華道</name_tc>
+    <name_en>North Point Fire Station, Java Road</name_en>
+    <lat>22.292126752091</lat>
+    <long>114.20781923053</long>
+    <name_sc>北角消防局, 渣华道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001267</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北角官立小學, 英皇道</name_tc>
+    <name_en>North Point Government Primary School, King's Road</name_en>
+    <lat>22.288825782091</lat>
+    <long>114.20986716053</long>
+    <name_sc>北角官立小学, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001268</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新威園, 英皇道</name_tc>
+    <name_en>Sunway Gardens, King's Road</name_en>
+    <lat>22.285544382091</lat>
+    <long>114.21133814053</long>
+    <name_sc>新威园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001393</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>船塢里, 英皇道</name_tc>
+    <name_en>Shipyard Lane, King's Road</name_en>
+    <lat>22.284773752091</lat>
+    <long>114.21420833053</long>
+    <name_sc>船坞里, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001270</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太古城中心, 英皇道</name_tc>
+    <name_en>Cityplaza, King's Road</name_en>
+    <lat>22.285287892091</lat>
+    <long>114.21758355053</long>
+    <name_sc>太古城中心, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001313</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>太康樓, 太康街</name_tc>
+    <name_en>Tai Hong House, Tai Hong Street</name_en>
+    <lat>22.283340892091</lat>
+    <long>114.22177946053</long>
+    <name_sc>太康楼, 太康街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001293</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>鯉景灣, 鯉景道</name_tc>
+    <name_en>Lei King Wan, Lei King Road</name_en>
+    <lat>22.284069312091</lat>
+    <long>114.22354484053</long>
+    <name_sc>鲤景湾, 鲤景道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001315</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港島民生書院, 太安街</name_tc>
+    <name_en>Munsang College (Hong Kong Island), Tai On Street</name_en>
+    <lat>22.283046192091</lat>
+    <long>114.22329985053</long>
+    <name_sc>港岛民生书院, 太安街</name_sc>
+  </Station>
+</Route>

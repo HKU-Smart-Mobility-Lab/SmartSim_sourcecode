@@ -1,0 +1,267 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_720I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001185</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>永和街, 干諾道中</name_tc>
+    <name_en>Wing Wo Street, Connaught Road Central</name_en>
+    <lat>22.285954582091</lat>
+    <long>114.15497687053</long>
+    <name_sc>永和街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001027</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環 (港澳碼頭)</name_tc>
+    <name_en>Central (Macau Ferry)</name_en>
+    <lat>22.288274152091</lat>
+    <long>114.15042248053</long>
+    <name_sc>中环 (港澳码头)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001044</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>林士街, 德輔道中</name_tc>
+    <name_en>Rumsey Street, Des Voeux Road Central</name_en>
+    <lat>22.286050072091</lat>
+    <long>114.15372775053</long>
+    <name_sc>林士街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001049</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>德忌利士街, 德輔道中</name_tc>
+    <name_en>Douglas Street, Des Voeux Road Central</name_en>
+    <lat>22.282866402091</lat>
+    <long>114.15717776053</long>
+    <name_sc>德忌利士街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001030</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡和大廈, 干諾道中</name_tc>
+    <name_en>Jardine House, Connaught Road Central</name_en>
+    <lat>22.282618792091</lat>
+    <long>114.15929917053</long>
+    <name_sc>怡和大厦, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001031</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大會堂, 干諾道中</name_tc>
+    <name_en>City Hall, Connaught Road Central</name_en>
+    <lat>22.281868122091</lat>
+    <long>114.16153245053</long>
+    <name_sc>大会堂, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001136</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>金鐘站, 金鐘道</name_tc>
+    <name_en>Admiralty Station, Queensway</name_en>
+    <lat>22.278493752091</lat>
+    <long>114.16445856053</long>
+    <name_sc>金钟站, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>002967</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>金星大廈, 駱克道</name_tc>
+    <name_en>Golden Star Building, Lockhart Road</name_en>
+    <lat>22.278188642091</lat>
+    <long>114.16975256053</long>
+    <name_sc>金星大厦, 骆克道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>003337</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>政府總部, 夏慤道</name_tc>
+    <name_en>Central Government Offices, Harcourt Road</name_en>
+    <lat>22.280100202091</lat>
+    <long>114.16505392053</long>
+    <name_sc>政府总部, 夏悫道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>002422</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港演藝學院, 告士打道</name_tc>
+    <name_en>The HK Academy for Performing Arts, Gloucester Road</name_en>
+    <lat>22.279624122091</lat>
+    <long>114.16973450053</long>
+    <name_sc>香港演艺学院, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002423</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>入境事務大樓, 告士打道</name_tc>
+    <name_en>Immigration Tower, Gloucester Road</name_en>
+    <lat>22.279435952091</lat>
+    <long>114.17270317053</long>
+    <name_sc>入境事务大楼, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001316</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西灣河站, 太安街</name_tc>
+    <name_en>Sai Wan Ho Station, Tai On Street</name_en>
+    <lat>22.282354632091</lat>
+    <long>114.22239868053</long>
+    <name_sc>西湾河站, 太安街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>002559</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>灣仔碼頭, 會議道</name_tc>
+    <name_en>Wan Chai Ferry Pier, Convention Avenue</name_en>
+    <lat>22.282102142091</lat>
+    <long>114.17584424053</long>
+    <name_sc>湾仔码头, 会议道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001379</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太古城中心, 太古城道</name_tc>
+    <name_en>Cityplaza, Taikoo Shing Road</name_en>
+    <lat>22.286124572091</lat>
+    <long>114.21685857053</long>
+    <name_sc>太古城中心, 太古城道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001378</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太古城雅蓮閣, 太古灣道</name_tc>
+    <name_en>Lotus Mansion Taikoo Shing, Taikoo Wan Road</name_en>
+    <lat>22.287362762091</lat>
+    <long>114.21924311053</long>
+    <name_sc>太古城雅莲阁, 太古湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>002792</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太古城太湖閣, 太古城道</name_tc>
+    <name_en>Tai Woo Mansion Taikoo Shing, Taikoo Shing Road</name_en>
+    <lat>22.284671572091</lat>
+    <long>114.22038694053</long>
+    <name_sc>太古城太湖阁, 太古城道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001296</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>太安樓, 筲箕灣道</name_tc>
+    <name_en>Tai On Building, Shau Kei Wan Road</name_en>
+    <lat>22.282504342091</lat>
+    <long>114.22170603053</long>
+    <name_sc>太安楼, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001297</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海晏街, 筲箕灣道</name_tc>
+    <name_en>Hoi An Street, Shau Kei Wan Road</name_en>
+    <lat>22.280776032091</lat>
+    <long>114.22363882053</long>
+    <name_sc>海晏街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001298</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>愛秩序灣道, 筲箕灣道</name_tc>
+    <name_en>Aldrich Bay Road, Shau Kei Wan Road</name_en>
+    <lat>22.280349712091</lat>
+    <long>114.22504094053</long>
+    <name_sc>爱秩序湾道, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001380</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>南康街, 筲箕灣道</name_tc>
+    <name_en>Nam Hong Street, Shau Kei Wan Road</name_en>
+    <lat>22.278882572091</lat>
+    <long>114.22627158053</long>
+    <name_sc>南康街, 筲箕湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>001207</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>筲箕灣</name_tc>
+    <name_en>Shau Kei Wan</name_en>
+    <lat>22.278421122091</lat>
+    <long>114.22833128053</long>
+    <name_sc>筲箕湾</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>001390</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>愛東商場, 愛賢街</name_tc>
+    <name_en>Oi Tung Shopping Centre, Oi Yin Street</name_en>
+    <lat>22.281464672091</lat>
+    <long>114.22809528053</long>
+    <name_sc>爱东商场, 爱贤街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>003157</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東旭苑東曉閣, 愛勤道</name_tc>
+    <name_en>Tung Hiu House Tung Yuk Court, Oi Kan Road</name_en>
+    <lat>22.282753852091</lat>
+    <long>114.22711622053</long>
+    <name_sc>东旭苑东晓阁, 爱勤道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>003155</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西灣河 (嘉亨灣)</name_tc>
+    <name_en>Sai Wan Ho (Grand Promenade)</name_en>
+    <lat>22.284739002091</lat>
+    <long>114.22425488053</long>
+    <name_sc>西湾河 (嘉亨湾)</name_sc>
+  </Station>
+</Route>

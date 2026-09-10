@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_680XI" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>003345</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>烏溪沙站</name_tc>
+    <name_en>Wu Kai Sha Station</name_en>
+    <lat>22.428280222091</lat>
+    <long>114.24381783053</long>
+    <name_sc>乌溪沙站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>003346</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>利安邨, 西沙路</name_tc>
+    <name_en>Lee On Estate, Sai Sha Road</name_en>
+    <lat>22.427435212091</lat>
+    <long>114.24060100053</long>
+    <name_sc>利安邨, 西沙路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>003083</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>錦龍苑, 錦英路</name_tc>
+    <name_en>Kam Lung Court, Kam Ying Road</name_en>
+    <lat>22.425982892091</lat>
+    <long>114.23968302053</long>
+    <name_sc>锦龙苑, 锦英路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>003076</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>錦英苑, 錦英路</name_tc>
+    <name_en>Kam Ying Court, Kam Ying Road</name_en>
+    <lat>22.423792332091</lat>
+    <long>114.23850970053</long>
+    <name_sc>锦英苑, 锦英路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>003077</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新港城, 馬鞍山路</name_tc>
+    <name_en>Sunshine City, Ma On Shan Road</name_en>
+    <lat>22.422632582091</lat>
+    <long>114.23288984053</long>
+    <name_sc>新港城, 马鞍山路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001950</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>馬鞍山市中心</name_tc>
+    <name_en>Ma On Shan Town Centre</name_en>
+    <lat>22.424081542091</lat>
+    <long>114.23144860053</long>
+    <name_sc>马鞍山市中心</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001914</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>馬鞍山運動場, 恆康街</name_tc>
+    <name_en>Ma On Shan Sports Ground, Hang Hong Street</name_en>
+    <lat>22.421916022091</lat>
+    <long>114.22872854053</long>
+    <name_sc>马鞍山运动场, 恒康街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001915</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>耀安邨耀謙樓, 恆康街</name_tc>
+    <name_en>Yiu Him House Yiu On Estate, Hang Hong Street</name_en>
+    <lat>22.418047082091</lat>
+    <long>114.23069989053</long>
+    <name_sc>耀安邨耀谦楼, 恒康街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001986</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大老山隧道收費廣場</name_tc>
+    <name_en>Tate's Cairn Tunnel Toll Plaza</name_en>
+    <lat>22.377148882091</lat>
+    <long>114.21256572053</long>
+    <name_sc>大老山隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001463</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東區海底隧道收費廣場</name_tc>
+    <name_en>Eastern Harbour Crossing Toll Plaza</name_en>
+    <lat>22.300498232091</lat>
+    <long>114.23351297053</long>
+    <name_sc>东区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>002417</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>舊灣仔警署, 告士打道</name_tc>
+    <name_en>Old Wan Chai Police Station, Gloucester Road</name_en>
+    <lat>22.279365262091</lat>
+    <long>114.17502194053</long>
+    <name_sc>旧湾仔警署, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>002421</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>分域街, 告士打道</name_tc>
+    <name_en>Fenwick Street, Gloucester Road</name_en>
+    <lat>22.279171322091</lat>
+    <long>114.17096442053</long>
+    <name_sc>分域街, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001033</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>皇后像廣場, 干諾道中</name_tc>
+    <name_en>Statue Square, Connaught Road Central</name_en>
+    <lat>22.281992192091</lat>
+    <long>114.16003822053</long>
+    <name_sc>皇后像广场, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001181</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>域多利皇后街, 干諾道中</name_tc>
+    <name_en>Queen Victoria Street, Connaught Road Central</name_en>
+    <lat>22.284417192091</lat>
+    <long>114.15666707053</long>
+    <name_sc>域多利皇后街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001037</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>林士街, 干諾道中</name_tc>
+    <name_en>Rumsey Street, Connaught Road Central</name_en>
+    <lat>22.286484072091</lat>
+    <long>114.15404315053</long>
+    <name_sc>林士街, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001027</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中環 (港澳碼頭)</name_tc>
+    <name_en>Central (Macau Ferry)</name_en>
+    <lat>22.288274152091</lat>
+    <long>114.15042248053</long>
+    <name_sc>中环 (港澳码头)</name_sc>
+  </Station>
+</Route>

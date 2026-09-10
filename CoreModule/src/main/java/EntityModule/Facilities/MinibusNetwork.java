@@ -1,0 +1,367 @@
+package EntityModule.Facilities;
+
+import EntityModule.Demand.Passenger;
+import EntityModule.Transportation.*;
+import MainFunction.Simulator;
+import OSMModule.NetworkV2;
+import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ArrayNode;
+import lombok.Getter;
+import lombok.Setter;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+import org.matsim.api.core.v01.Coord;
+import org.matsim.api.core.v01.Id;
+import org.matsim.api.core.v01.network.Link;
+import org.matsim.core.network.NetworkUtils;
+
+import java.io.*;
+import java.util.*;
+import java.util.concurrent.ConcurrentHashMap;
+
+@Setter
+@Getter
+public class MinibusNetwork {
+
+    /**
+     * logger of bus network
+     */
+    private static final Logger LOGGER = LogManager.getLogger(MinibusNetwork.class);
+
+    /**
+     * road network
+     */
+    public NetworkV2 networkV2;
+
+    /**
+     * current time
+     */
+    private int currentTime;
+
+    /**
+     * config profile
+     */
+    public static Properties config;
+
+    /**
+     * data keeper of all BusStation. key is the String name of a station, value is instance of BusStation
+     */
+    private Map<String, MinibusStation> minibusStationMap;
+
+    /**
+     * data keeper of all running buses in the network. key is routeId of each bus, value is ArrayDeque of buses running
+     * on that route, which is easier for enqueue and dequeue
+     */
+    private Map<String, ArrayDeque<Minibus>> runningMinibuses;
+
+    /**
+     * passengers that are using bus service
+     */
+    private ConcurrentHashMap<Integer, Passenger> passengerInNetwork;
+
+    /**
+     * default car number of a link
+     */
+    private static final double DEFAULT_LINE_CAR_NUMBER = 20;
+
+    /**
+     * same as car module, map of link id to number of vehicles on it
+     */
+    private Map<String, Integer> linkWithRunningMinibusNumber = new HashMap<>();
+
+    /**
+     * same as car module, map of link id to vehicles on it
+     */
+    private Map<String, List<Vehicle>> linkWithRunningMinibus = new HashMap<>();
+
+    /**
+     * factory for creating new buses
+     */
+    private MinibusFactory minibusFactory;
+
+    /**
+     * same as global deltaT, time step of simulation
+     */
+    private int deltaT;
+
+    /**
+     * the global speed update interval of road network
+     */
+    private final int speedUpdateInterval;
+
+    /**
+     * the time elapsed after last speed update
+     */
+    private int elapsedTimeAfterLastUpdate;
+
+    public MinibusNetwork(Properties props, NetworkV2 networkV2) {
+        config = props;
+        this.networkV2 = networkV2;
+        this.currentTime = 0;
+        this.deltaT = Integer.parseInt(this.config.getProperty("simulation.deltaT"));
+        this.minibusStationMap = new HashMap<>();
+        this.runningMinibuses = new HashMap<>();
+        this.passengerInNetwork = new ConcurrentHashMap<>();
+        this.speedUpdateInterval = Integer.parseInt(this.config.getProperty("simulation.speedUpdateInterval"));
+//        loadNetwork();
+        loadMinibusNetwork();
+        this.minibusFactory = new MinibusFactory(config, this.minibusStationMap, networkV2);
+        initializeRunningBuses();
+
+    }
+
+    /**
+     * helper method to create the road network
+     */
+    @Deprecated
+    public void loadNetwork() {
+        this.networkV2 = new NetworkV2();
+        this.networkV2.read(System.getProperty("user.dir")
+                + File.separator + config.getProperty("file.roadnetwork"));
+    }
+
+    /**
+     * helper method to create the bus station network
+     */
+    public void loadMinibusNetwork() {
+        ObjectMapper objectMapper = new ObjectMapper();
+        try {
+            // Assuming the JSON is in a file named 'stations.json'
+            JsonNode rootNode = objectMapper.readTree(new File(System.getProperty("user.dir")
+                    + File.separator + config.getProperty("file.bus.networkTopology")));
+            ArrayNode nodes = (ArrayNode) rootNode.get("nodes");
+            for (JsonNode node : nodes) {
+                MinibusStation station = MinibusStation.builder()
+                        .stationName(node.get("id").asText())
+                        .passengerCapacity(Integer.MAX_VALUE)
+                        .stationId(0) // TODO: StationId is never used
+                        .currentWaitingPassengersNum(0)
+                        .lng(Double.parseDouble(node.get("lng").asText()))
+                        .lat(Double.parseDouble(node.get("lat").asText()))
+                        .interchangingPassengers(new ArrayDeque<>())
+                        .exitingPassengers(new ArrayList<>())
+                        .minibusRouteRandom(new Random())
+                        .build();
+
+                // Initialize stationPlatform with an empty map
+                station.setStationPlatform(new HashMap<>());
+                station.setMinibusNode(NetworkUtils.
+                        getNearestNode(networkV2.network, new Coord(station.getLng(), station.getLat())));
+                this.minibusStationMap.put(node.get("id").asText(), station);
+            }
+        } catch (IOException e) {
+            LOGGER.error("Error reading JSON file for loading station data: ", e);
+        }
+    }
+
+    /**
+     * helper method to initialize the map of routes to its corresponding running bus instances
+     */
+    public void initializeRunningBuses() {
+        // TODO: modify file path
+        String fileName = System.getProperty("user.dir")
+                + File.separator + config.getProperty("file.bus.busRouteIds");
+        try (BufferedReader reader = new BufferedReader(new FileReader(fileName))) {
+            String line;
+            while ((line = reader.readLine()) != null) {
+                // Remove commas and any unwanted whitespace
+                String processedLine = line.trim().replace(",", "");
+
+                // Use processed string as key in the map and initialize with 0 for this example
+                this.runningMinibuses.put(processedLine, new ArrayDeque<>());
+            }
+        } catch (IOException e) {
+            LOGGER.error("Error reading txt file for loadig bus routes: " + e);
+        }
+    }
+
+    /**
+     * Processing incoming passengers, handle transfer passengers, and process leaving passengers from each station
+     * Since passengers comes in as a list, at each call, this function analyzes which stations passengers should call
+     * for enterStation() using a map with String name as Key and List<Passenger> as value. Then, it checks each station
+     * for passengers qualified for interchanging, filling them into the map too.
+     * After sending the map value to each station, it collects passenger leaving the system from each station, merges
+     * results and return all passengers that leave the railway system.
+     *
+     * @param incomingPassengers a list of new passengers
+     * @return leavingPassengers The passengers leaving MTRNetwork
+     */
+    public List<Passenger> passengerUpdate(List<Passenger> incomingPassengers) {
+        // Insert passengers that just entered bus network to each station's queue
+        Map<String, List<Passenger>> incomingPassengerMap = new HashMap<>();
+        incomingPassengers.forEach(passenger -> {
+            String enterStation = passenger.getBusEnterStationQueue().poll();
+            if (!incomingPassengerMap.containsKey(enterStation)) {
+                incomingPassengerMap.put(enterStation, new ArrayList<>());
+            }
+            incomingPassengerMap.get(enterStation).add(passenger);
+            this.passengerInNetwork.put(passenger.getPassengerId(), passenger);
+        });
+
+        // 2. Unlike MTR, bus passenger getting off can directly queue for the next bus on the same platform
+        // TODO: see if we can use stationName instead of getCurrentStation, and do the same for MTR
+        this.minibusStationMap.forEach((stationName, busStation) -> {
+            busStation.getInterchangingPassengers().forEach(passenger -> {
+                if (!incomingPassengerMap.containsKey(passenger.getBusCurrentStation())) {
+                    incomingPassengerMap.put(passenger.getBusCurrentStation(), new ArrayList<>());
+                }
+                incomingPassengerMap.get(passenger.getBusCurrentStation()).add(passenger);
+            });
+        });
+        // Now everyone has been cleared out of interchange queue and ready for re-enter, clear the interchange queue
+        this.minibusStationMap.forEach((stationName, busStation) -> {
+            busStation.getInterchangingPassengers().clear();
+        });
+        incomingPassengerMap.forEach((stationName, passengers) -> {
+            this.minibusStationMap.get(stationName).enterStation(passengers);
+        });
+
+        // 3. collect each station's temp container for exiting passengers and clean the temp container
+        List<Passenger> exitingPassengers = new ArrayList<>();
+        this.minibusStationMap.forEach((stationName, busStation) -> exitingPassengers.addAll(busStation.leaveStation()));
+        exitingPassengers.forEach(passenger -> passengerInNetwork.remove(passenger.getPassengerId()));
+
+        return exitingPassengers;
+    }
+
+    /**
+     * Updates the state of all running buses within the train system.
+     * This method performs several key operations to update the status of trains:
+     * 1. Dispatches new bus as necessary using a factory pattern, which manages the bus dispatching schedule.
+     * 2. Depending on bus status, update remaining boarding time or move bus on map.
+     * 3. Handles the boarding process for buses at stations, loading and unloading passengers.
+     * 4. Removes trains from the running list once they have reached their terminal station and completed unloading
+     * i.e. buses in FINISHED status will be removed
+     */
+    public void minibusUpdate() {
+        // Dispatch new buses using a factory, which manages bus dispatch schedule, returns new buses
+        this.runningMinibuses = this.minibusFactory.dispatchMinibus(this.runningMinibuses);
+
+        this.runningMinibuses.forEach((routeId, buses) -> {
+            for (Minibus bus : buses) {
+                if (bus.getStatus() == PublicVehicleStatus.BOARDING) { // currently boarding
+                    bus.setRemainingBoardingTime(bus.getRemainingBoardingTime() - this.deltaT);
+
+                    // if bus finished boarding, load the plan to next station and switch back to !boarding
+                    if (bus.getRemainingBoardingTime() <= 0) {
+//                        // modify current station to next station
+//                        bus.setCurrentStation(bus.getNextStation());
+                        // also move nextStation forward
+                        bus.prepareMinibus();
+                    } else {
+                        // As current bus is still available for boarding, execute passenger load/unload
+                        // since there might be new passengers coming into queue
+                        try {
+                            this.minibusStationMap.get(bus.getCurrentStation()).boardPassengers(bus, this.currentTime);
+                        } catch (NullPointerException e) {
+                            LOGGER.error("Bus should be able to board at {}, but experienced NullPointerException",
+                                    bus.getCurrentStation());
+                        }
+                    }
+                } else if (bus.getStatus() == PublicVehicleStatus.RUNNING) {
+                    // move bus on the network
+                    bus.moveMinibus(this.deltaT);
+                }
+
+            }
+        });
+
+        // Destroy buses if bus is in FINISHED status. Finished will only be marked if boarding time is zero and
+        // reached terminal station
+        this.runningMinibuses.forEach((route, buses) -> {
+            while (!buses.isEmpty()) {
+                Minibus bus = buses.peek();
+                if (bus != null && bus.getStatus() == PublicVehicleStatus.FINISHED) {
+                    // remove the bus that has finished trip
+                    buses.poll();
+                } else {
+                    // all buses in the current route are not finished
+                    break;
+                }
+            }
+        });
+    }
+
+    /**
+     * speed update module of bus. reads each running bus' current link information, collect info and compute new speed of each link
+     */
+    public void speedUpdate() {
+        // FIXME: in future versions, bus should be assigned more weight in speed computation than cars
+        // TODO: use analyzeMinibusInLinks
+        analyseMinibusInLinks();
+
+        for (Map.Entry<String, Integer> link : linkWithRunningMinibusNumber.entrySet()) {
+            Link networdkLink = networkV2.network.getLinks().get(Id.createLinkId(link.getKey()));
+            double updateSpeed = networdkLink.getFreespeed() * (1 - Math.min(link.getValue() / DEFAULT_LINE_CAR_NUMBER, 0.5));
+            // 对每一辆车更新速度，道路的freeSpeed不更新
+            linkWithRunningMinibus.get(link.getKey()).forEach(bus -> {
+                bus.setSpeed(updateSpeed);
+            });
+        }
+    }
+
+    private void analyseMinibusInLinks() {
+        linkWithRunningMinibusNumber = new HashMap<>();
+        linkWithRunningMinibus = new HashMap<>();
+        this.runningMinibuses.forEach((routeId, buses) -> {
+            buses.forEach(bus -> {
+                if (bus.getCurrentNode() != null) {
+                    // Bus routing has exceptions "shortTrip", which will be activated when there does not exist the shortest path in database
+                    // and node plan can not be generated. Thus, we directly check if bus currentNode is not null furst
+                    List<Link> links = new ArrayList<>(bus.getCurrentNode().getOutLinks().values());
+                    links.forEach(link -> {
+                        if (!linkWithRunningMinibusNumber.containsKey(link.getId().toString())) {
+                            linkWithRunningMinibusNumber.put(link.getId().toString(), 1);
+                            List<Vehicle> linkWithlinkWithRunningCarList = new ArrayList<>();
+                            linkWithlinkWithRunningCarList.add(bus);
+                            linkWithRunningMinibus.put(link.getId().toString(), linkWithlinkWithRunningCarList);
+                        } else {
+                            linkWithRunningMinibusNumber.put(link.getId().toString(),
+                                    linkWithRunningMinibusNumber.get(link.getId().toString()) + 1);
+                            List<Vehicle> linkWithRunningCarList = linkWithRunningMinibus.get(link.getId().toString());
+                            linkWithRunningCarList.add(bus);
+                            linkWithRunningMinibus.put(link.getId().toString(), linkWithRunningCarList);
+                        }
+                    });
+                }
+            });
+        });
+    }
+
+    /**
+     * Update time related information
+     */
+    public void timeUpdate() {
+        this.currentTime += this.deltaT;
+        this.elapsedTimeAfterLastUpdate += this.deltaT;
+    }
+
+    public void writeMinibusStatusToCsv() {
+        // TODO: modify minibus file path
+        try (FileWriter fileWriter = new FileWriter(System.getProperty("user.dir")
+                + File.separator + config.getProperty("file.bus.busFlowOutputFileDir"), true);
+             PrintWriter printWriter = new PrintWriter(fileWriter)) {
+            this.runningMinibuses.forEach((s, buses) -> {
+                for (Minibus bus : buses) {
+                    String csvLine = String.format("%s,%s,%f,%f,%s,%s,%s%n", this.currentTime, bus.getId(),
+                            bus.getLng(), bus.getLat(), "Bus", bus.getStatus().name(), bus.getPassengerOnBoardSize());
+                    printWriter.print(csvLine);
+                }
+            });
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+
+    public List<Passenger> minibusSimulateStep(List<Passenger> incomingPassengers) {
+        List<Passenger> exitingPassengers = passengerUpdate(incomingPassengers);
+        minibusUpdate();
+        if (this.elapsedTimeAfterLastUpdate >= this.speedUpdateInterval) {
+            speedUpdate();
+            this.elapsedTimeAfterLastUpdate -= this.speedUpdateInterval;
+        }
+        timeUpdate();
+        return exitingPassengers;
+    }
+}

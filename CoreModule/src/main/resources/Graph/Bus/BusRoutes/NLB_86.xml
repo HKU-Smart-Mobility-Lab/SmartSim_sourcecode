@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_86">
+  <Station>
+    <seq>1</seq>
+    <stopId>297</stopId>
+    <stopName_c>迎東邨</stopName_c>
+    <stopName_s>迎东邨</stopName_s>
+    <stopName_e>Ying Tung Estate</stopName_e>
+    <stopLocation_c>迎東邨</stopLocation_c>
+    <stopLocation_s>迎东邨</stopLocation_s>
+    <stopLocation_e>Ying Tung Estate</stopLocation_e>
+    <lat>22.29710400</lat>
+    <lng>113.95334200</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>191</stopId>
+    <stopName_c>昇薈(南行)</stopName_c>
+    <stopName_s>升薈(南行)</stopName_s>
+    <stopName_e>The Visionary (South Bound)</stopName_e>
+    <stopLocation_c>迎東路</stopLocation_c>
+    <stopLocation_s>迎东路</stopLocation_s>
+    <stopLocation_e>Ying Tung Road</stopLocation_e>
+    <lat>22.29583500</lat>
+    <lng>113.95207700</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>298</stopId>
+    <stopName_c>映灣園二期</stopName_c>
+    <stopName_s>映湾园二期</stopName_s>
+    <stopName_e>Caribbean Coast Phase 2</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29193200</lat>
+    <lng>113.95049000</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>111</stopId>
+    <stopName_c>怡東路</stopName_c>
+    <stopName_s>怡东路</stopName_s>
+    <stopName_e>Yi Tung Road</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29094900</lat>
+    <lng>113.94801200</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>112</stopId>
+    <stopName_c>怡文中學</stopName_c>
+    <stopName_s>怡文中学</stopName_s>
+    <stopName_e>E Wun Secondary School</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29085000</lat>
+    <lng>113.94461100</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>299</stopId>
+    <stopName_c>海堤灣畔</stopName_c>
+    <stopName_s>海堤湾畔</stopName_s>
+    <stopName_e>Seaview Crescent</stopName_e>
+    <stopLocation_c>惠東路</stopLocation_c>
+    <stopLocation_s>惠东路</stopLocation_s>
+    <stopLocation_e>Wai Tung Road</stopLocation_e>
+    <lat>22.29303900</lat>
+    <lng>113.94317900</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>78</stopId>
+    <stopName_c>東涌纜車站</stopName_c>
+    <stopName_s>东涌缆车站</stopName_s>
+    <stopName_e>Tung Chung Cable Car Terminal</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28930100</lat>
+    <lng>113.93873300</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>105</stopId>
+    <stopName_c>東涌港鐵站</stopName_c>
+    <stopName_s>东涌港铁站</stopName_s>
+    <stopName_e>Tung Chung MTR Station</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28961300</lat>
+    <lng>113.94021000</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>107</stopId>
+    <stopName_c>海堤灣畔</stopName_c>
+    <stopName_s>海堤湾畔</stopName_s>
+    <stopName_e>Seaview Crescent</stopName_e>
+    <stopLocation_c>惠東路</stopLocation_c>
+    <stopLocation_s>惠东路</stopLocation_s>
+    <stopLocation_e>Wai Tung Road</stopLocation_e>
+    <lat>22.29292500</lat>
+    <lng>113.94347100</lng>
+  </Station>
+  <Station>
+    <seq>10</seq>
+    <stopId>108</stopId>
+    <stopName_c>藍天海岸</stopName_c>
+    <stopName_s>蓝天海岸</stopName_s>
+    <stopName_e>Coastal Skyline</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29094200</lat>
+    <lng>113.94593100</lng>
+  </Station>
+  <Station>
+    <seq>11</seq>
+    <stopId>186</stopId>
+    <stopName_c>映灣園三期</stopName_c>
+    <stopName_s>映湾园三期</stopName_s>
+    <stopName_e>Caribbean Coast Phase 3</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29142400</lat>
+    <lng>113.94897500</lng>
+  </Station>
+  <Station>
+    <seq>12</seq>
+    <stopId>109</stopId>
+    <stopName_c>映灣園二期</stopName_c>
+    <stopName_s>映湾园二期</stopName_s>
+    <stopName_e>Caribbean Coast Phase 2</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29188200</lat>
+    <lng>113.95001000</lng>
+  </Station>
+  <Station>
+    <seq>13</seq>
+    <stopId>194</stopId>
+    <stopName_c>映灣園一期</stopName_c>
+    <stopName_s>映湾园一期</stopName_s>
+    <stopName_e>Caribbean Coast Phase 1</stopName_e>
+    <stopLocation_c>文東路</stopLocation_c>
+    <stopLocation_s>文东路</stopLocation_s>
+    <stopLocation_e>Man Tung Road</stopLocation_e>
+    <lat>22.29349500</lat>
+    <lng>113.95181600</lng>
+  </Station>
+  <Station>
+    <seq>14</seq>
+    <stopId>190</stopId>
+    <stopName_c>昇薈(北行)</stopName_c>
+    <stopName_s>升薈(北行)</stopName_s>
+    <stopName_e>The Visionary(North Bound)</stopName_e>
+    <stopLocation_c>迎東路</stopLocation_c>
+    <stopLocation_s>迎东路</stopLocation_s>
+    <stopLocation_e>Ying Tung Road</stopLocation_e>
+    <lat>22.29582300</lat>
+    <lng>113.95190700</lng>
+  </Station>
+  <Station>
+    <seq>15</seq>
+    <stopId>193</stopId>
+    <stopName_c>迎東邨</stopName_c>
+    <stopName_s>迎东邨</stopName_s>
+    <stopName_e>Ying Tung Estate</stopName_e>
+    <stopLocation_c>迎東邨</stopLocation_c>
+    <stopLocation_s>迎东邨</stopLocation_s>
+    <stopLocation_e>Ying Tung Estate</stopLocation_e>
+    <lat>22.29710400</lat>
+    <lng>113.95334200</lng>
+  </Station>
+</Route>

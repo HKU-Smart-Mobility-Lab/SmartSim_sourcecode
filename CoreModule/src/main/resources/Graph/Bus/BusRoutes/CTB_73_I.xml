@@ -1,0 +1,410 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_73I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002305</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>赤柱監獄, 東頭灣道</name_tc>
+    <name_en>Stanley Prison, Tung Tau Wan Road</name_en>
+    <lat>22.215506742091</lat>
+    <long>114.21766010053</long>
+    <name_sc>赤柱监狱, 东头湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>002302</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖士提反書院, 東頭灣道</name_tc>
+    <name_en>St. Stephen's College, Tung Tau Wan Road</name_en>
+    <lat>22.216536362091</lat>
+    <long>114.21719449053</long>
+    <name_sc>圣士提反书院, 东头湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002277</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>赤柱村</name_tc>
+    <name_en>Stanley Village</name_en>
+    <lat>22.219212682091</lat>
+    <long>114.21300366053</long>
+    <name_sc>赤柱村</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002278</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>赤柱崗道, 赤柱村道</name_tc>
+    <name_en>Stanley Mound Road, Stanley Village Road</name_en>
+    <lat>22.221785752091</lat>
+    <long>114.21114294053</long>
+    <name_sc>赤柱岗道, 赤柱村道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002279</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>赤柱灘道, 赤柱村道</name_tc>
+    <name_en>Stanley Beach Road, Stanley Village Road</name_en>
+    <lat>22.224033782091</lat>
+    <long>114.21335388053</long>
+    <name_sc>赤柱滩道, 赤柱村道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002273</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>赤柱峽道交匯處, 赤柱峽道</name_tc>
+    <name_en>Stanley Gap Road Interchange, Stanley Gap Road</name_en>
+    <lat>22.224874892091</lat>
+    <long>114.21427843053</long>
+    <name_sc>赤柱峡道交汇处, 赤柱峡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002270</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>赤柱峽道</name_tc>
+    <name_en>Stanley Gap Road</name_en>
+    <lat>22.224972082091</lat>
+    <long>114.21015359053</long>
+    <name_sc>赤柱峡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>002271</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>衛奕信徑, 赤柱峽道</name_tc>
+    <name_en>Wilson Trail, Stanley Gap Road</name_en>
+    <lat>22.223604722091</lat>
+    <long>114.20726723053</long>
+    <name_sc>卫奕信径, 赤柱峡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>002272</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>赫蘭道, 淺水灣道</name_tc>
+    <name_en>Headland Road, Repulse Bay Road</name_en>
+    <lat>22.225869452091</lat>
+    <long>114.20314234053</long>
+    <name_sc>赫兰道, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002380</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>淺水灣道 102 號, 淺水灣道</name_tc>
+    <name_en>102 Repulse Bay Road, Repulse Bay Road</name_en>
+    <lat>22.233938732091</lat>
+    <long>114.20093324053</long>
+    <name_sc>浅水湾道 102 号, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>002242</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>淺水灣道 90 號, 淺水灣道</name_tc>
+    <name_en>90 Repulse Bay Road, Repulse Bay Road</name_en>
+    <lat>22.235555362091</lat>
+    <long>114.19964630053</long>
+    <name_sc>浅水湾道 90 号, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002257</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>淺水灣別墅, 淺水灣道</name_tc>
+    <name_en>Repulse Bay Villas, Repulse Bay Road</name_en>
+    <lat>22.238098772091</lat>
+    <long>114.19806596053</long>
+    <name_sc>浅水湾別墅, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002241</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>淺水灣海灘, 淺水灣道</name_tc>
+    <name_en>Repulse Bay Beach, Repulse Bay Road</name_en>
+    <lat>22.238580522091</lat>
+    <long>114.19490222053</long>
+    <name_sc>浅水湾海滩, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002251</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>麗景道, 淺水灣道</name_tc>
+    <name_en>Belleview Drive, Repulse Bay Road</name_en>
+    <lat>22.237393012091</lat>
+    <long>114.19266000053</long>
+    <name_sc>丽景道, 浅水湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002196</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香島小築, 香島道</name_tc>
+    <name_en>Island Club, Island Road</name_en>
+    <lat>22.237708532091</lat>
+    <long>114.18936421053</long>
+    <name_sc>香岛小筑, 香岛道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002198</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>蒲苑, 香島道</name_tc>
+    <name_en>Deepdene, Island Road</name_en>
+    <lat>22.239979112091</lat>
+    <long>114.18722259053</long>
+    <name_sc>蒲苑, 香岛道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002197</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>深水灣, 香島道</name_tc>
+    <name_en>Deep Water Bay, Island Road</name_en>
+    <lat>22.245675382091</lat>
+    <long>114.18657401053</long>
+    <name_sc>深水湾, 香岛道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002349</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>鄉村俱樂部, 黃竹坑道</name_tc>
+    <name_en>Hong Kong Country Club, Wong Chuk Hang Road</name_en>
+    <lat>22.246031282091</lat>
+    <long>114.17789029053</long>
+    <name_sc>乡村俱乐部, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002352</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹坑新圍, 黃竹坑道</name_tc>
+    <name_en>Wong Chuk Hang San Wai, Wong Chuk Hang Road</name_en>
+    <lat>22.248829442091</lat>
+    <long>114.17559659053</long>
+    <name_sc>黄竹坑新围, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002354</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹坑體育館, 黃竹坑道</name_tc>
+    <name_en>Wong Chuk Hang Sports Centre, Wong Chuk Hang Road</name_en>
+    <lat>22.249915342091</lat>
+    <long>114.17331087053</long>
+    <name_sc>黄竹坑体育馆, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>002355</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹坑遊樂場, 黃竹坑道</name_tc>
+    <name_en>Wong Chuk Hang Recreation Ground, Wong Chuk Hang Road</name_en>
+    <lat>22.250122902091</lat>
+    <long>114.16985106053</long>
+    <name_sc>黄竹坑游乐场, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>002357</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>南朗山道, 黃竹坑道</name_tc>
+    <name_en>Nam Long Shan Road, Wong Chuk Hang Road</name_en>
+    <lat>22.248327512091</lat>
+    <long>114.16606157053</long>
+    <name_sc>南朗山道, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>002358</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>勝利工廠大廈, 黃竹坑道</name_tc>
+    <name_en>Victory Factory Building, Wong Chuk Hang Road</name_en>
+    <lat>22.248392422091</lat>
+    <long>114.16314899053</long>
+    <name_sc>胜利工厂大厦, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>002160</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>逸港居, 香港仔海傍道</name_tc>
+    <name_en>Ocean Court, Aberdeen Praya Road</name_en>
+    <lat>22.247488362091</lat>
+    <long>114.15902634053</long>
+    <name_sc>逸港居, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>002161</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港仔海濱公園, 香港仔海傍道</name_tc>
+    <name_en>Aberdeen Promenade, Aberdeen Praya Road</name_en>
+    <lat>22.246983922091</lat>
+    <long>114.15584999053</long>
+    <name_sc>香港仔海滨公园, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>002162</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港仔魚類批發市場, 香港仔海傍道</name_tc>
+    <name_en>Aberdeen Wholesale Fish Market, Aberdeen Praya Road</name_en>
+    <lat>22.247980382091</lat>
+    <long>114.15243083053</long>
+    <name_sc>香港仔鱼类批发市场, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>002163</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>田灣街, 香港仔海傍道</name_tc>
+    <name_en>Tin Wan Street, Aberdeen Praya Road</name_en>
+    <lat>22.248632712091</lat>
+    <long>114.14809052053</long>
+    <name_sc>田湾街, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>002333</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>華富邨華樂樓, 華富道</name_tc>
+    <name_en>Wah Lok House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.251701562091</lat>
+    <long>114.13854444053</long>
+    <name_sc>华富邨华乐楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>002334</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>華富商場, 華富道</name_tc>
+    <name_en>Wah Fu Commercial Complex, Wah Fu Road</name_en>
+    <lat>22.250930762091</lat>
+    <long>114.13735096053</long>
+    <name_sc>华富商场, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>002335</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>華富邨華清樓, 華富道</name_tc>
+    <name_en>Wah Ching House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.251955682091</lat>
+    <long>114.13602424053</long>
+    <name_sc>华富邨华清楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>002336</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>培英中學, 華富道</name_tc>
+    <name_en>Pui Ying Secondary School, Wah Fu Road</name_en>
+    <lat>22.253517212091</lat>
+    <long>114.13564735053</long>
+    <name_sc>培英中学, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>002338</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>華富 (北)</name_tc>
+    <name_en>Wah Fu (North)</name_en>
+    <lat>22.253571802091</lat>
+    <long>114.13739086053</long>
+    <name_sc>华富 (北)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>002338</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>華富 (北)</name_tc>
+    <name_en>Wah Fu (North)</name_en>
+    <lat>22.253571802091</lat>
+    <long>114.13739086053</long>
+    <name_sc>华富 (北)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>002329</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>域多利道分區電力站, 域多利道</name_tc>
+    <name_en>Victoria Road Zone Sub-station, Victoria Road</name_en>
+    <lat>22.256229222091</lat>
+    <long>114.13441163053</long>
+    <name_sc>域多利道分区电力站, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>002696</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>貝沙灣南灣, 數碼港道</name_tc>
+    <name_en>Bel-Air on the Peak, Cyberport Road</name_en>
+    <lat>22.255717912091</lat>
+    <long>114.13371182053</long>
+    <name_sc>贝沙湾南湾, 数码港道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>36</seq>
+    <stop>002391</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>貝沙灣, 數碼港道</name_tc>
+    <name_en>Residence Bel-Air, Cyberport Road</name_en>
+    <lat>22.258219982091</lat>
+    <long>114.13291952053</long>
+    <name_sc>贝沙湾, 数码港道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>37</seq>
+    <stop>002392</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>數碼港</name_tc>
+    <name_en>Cyberport</name_en>
+    <lat>22.261996412091</lat>
+    <long>114.13067455053</long>
+    <name_sc>数码港</name_sc>
+  </Station>
+</Route>

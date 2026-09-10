@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_B3I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003208</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>深圳灣口岸</name_tc>
+    <name_en>Shenzhen Bay Port</name_en>
+    <lat>22.501662252091</lat>
+    <long>113.94518812053</long>
+    <name_sc>深圳湾口岸</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003193</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>紅橋, 屯門公路</name_tc>
+    <name_en>Hung Kiu, Tuen Mun Road</name_en>
+    <lat>22.401808972091</lat>
+    <long>113.97739842053</long>
+    <name_sc>红桥, 屯门公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003219</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>屯門市中心, 屯門鄉事會路</name_tc>
+    <name_en>Tuen Mun Town Centre, Tuen Mun Heung Sze Wui Road</name_en>
+    <lat>22.391635762091</lat>
+    <long>113.97549142053</long>
+    <name_sc>屯门市中心, 屯门乡事会路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002602</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>屯門官立中學, 屯興路</name_tc>
+    <name_en>Tuen Mun Government Secondary School, Tuen Hing Road</name_en>
+    <lat>22.390588082091</lat>
+    <long>113.97876309053</long>
+    <name_sc>屯门官立中学, 屯兴路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002041</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>恒順園, 青山公路</name_tc>
+    <name_en>Handsome Court, Castle Peak Road</name_en>
+    <lat>22.387779752091</lat>
+    <long>113.98070791053</long>
+    <name_sc>恒顺园, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002031</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>恒豐園, 青山公路</name_tc>
+    <name_en>Harvest Garden, Castle Peak Road</name_en>
+    <lat>22.385143202091</lat>
+    <long>113.98101312053</long>
+    <name_sc>恒丰园, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001923</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>恒福花園, 海榮路</name_tc>
+    <name_en>Hanford Garden, Hoi Wing Road</name_en>
+    <lat>22.382707842091</lat>
+    <long>113.97628885053</long>
+    <name_sc>恒福花园, 海荣路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003220</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>豐景園, 海珠路</name_tc>
+    <name_en>Goodview Garden, Hoi Chu Road</name_en>
+    <lat>22.383854482091</lat>
+    <long>113.97243022053</long>
+    <name_sc>丰景园, 海珠路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001935</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富健花園, 龍門路</name_tc>
+    <name_en>Glorious Garden, Lung Mun Road</name_en>
+    <lat>22.383682272091</lat>
+    <long>113.96454509053</long>
+    <name_sc>富健花园, 龙门路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001936</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新屯門中心, 龍門路</name_tc>
+    <name_en>Sun Tuen Mun Centre, Lung Mun Road</name_en>
+    <lat>22.382282552091</lat>
+    <long>113.96386549053</long>
+    <name_sc>新屯门中心, 龙门路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001937</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>兆山苑, 龍門路</name_tc>
+    <name_en>Siu Shan Court, Lung Mun Road</name_en>
+    <lat>22.377683392091</lat>
+    <long>113.96164627053</long>
+    <name_sc>兆山苑, 龙门路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002008</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>蝴蝶邨蝶心樓, 湖翠路</name_tc>
+    <name_en>Tip Sum House Butterfly Estate, Wu Chui Road</name_en>
+    <lat>22.374343712091</lat>
+    <long>113.96200785053</long>
+    <name_sc>蝴蝶邨蝶心楼, 湖翠路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002009</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>湖景邨湖碧樓, 湖翠路</name_tc>
+    <name_en>Wu Pik House Wu King Estate, Wu Chui Road</name_en>
+    <lat>22.373490332091</lat>
+    <long>113.96447831053</long>
+    <name_sc>湖景邨湖碧楼, 湖翠路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003221</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>兆禧苑, 湖翠路</name_tc>
+    <name_en>Siu Hei Court, Wu Chui Road</name_en>
+    <lat>22.373216462091</lat>
+    <long>113.96603999053</long>
+    <name_sc>兆禧苑, 湖翠路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003194</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>屯門碼頭</name_tc>
+    <name_en>Tuen Mun Ferry Pier</name_en>
+    <lat>22.372591222091</lat>
+    <long>113.96708965053</long>
+    <name_sc>屯门码头</name_sc>
+  </Station>
+</Route>

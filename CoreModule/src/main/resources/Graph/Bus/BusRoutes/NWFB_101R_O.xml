@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_101RO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002470</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>跑馬地馬場, 摩理臣山道</name_tc>
+    <name_en>Happy Valley Racecourse, Morrison Hill Road</name_en>
+    <lat>22.275360852091</lat>
+    <long>114.18042067053</long>
+    <name_sc>跑马地马场, 摩理臣山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001475</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海底隧道收費廣場</name_tc>
+    <name_en>Cross Harbour Tunnel Toll Plaza</name_en>
+    <lat>22.302817792091</lat>
+    <long>114.18008423053</long>
+    <name_sc>海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001412</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>山谷道, 漆咸道北</name_tc>
+    <name_en>Valley Road, Chatham Road North</name_en>
+    <lat>22.309305192091</lat>
+    <long>114.18379162053</long>
+    <name_sc>山谷道, 漆咸道北</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001413</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北拱街, 漆咸道北</name_tc>
+    <name_en>Pak Kung Street, Chatham Road North</name_en>
+    <lat>22.312201072091</lat>
+    <long>114.18612482053</long>
+    <name_sc>北拱街, 漆咸道北</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001534</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>落山道, 馬頭圍道</name_tc>
+    <name_en>Lok Shan Road, Ma Tau Wai Road</name_en>
+    <lat>22.316614492091</lat>
+    <long>114.18747797053</long>
+    <name_sc>落山道, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001535</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天光道, 馬頭圍道</name_tc>
+    <name_en>Tin Kwong Road, Ma Tau Wai Road</name_en>
+    <lat>22.319316112091</lat>
+    <long>114.18745764053</long>
+    <name_sc>天光道, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001772</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>馬頭圍邨洋葵樓, 馬頭涌道</name_tc>
+    <name_en>Geranium House Ma Tau Wai Estate, Ma Tau Chung Road</name_en>
+    <lat>22.322467342091</lat>
+    <long>114.18759772053</long>
+    <name_sc>马头围邨洋葵楼, 马头涌道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001529</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>亞皆老街遊樂場, 馬頭涌道</name_tc>
+    <name_en>Argyle Street Playground, Ma Tau Chung Road</name_en>
+    <lat>22.326431422091</lat>
+    <long>114.18954401053</long>
+    <name_sc>亚皆老街游乐场, 马头涌道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001572</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富豪東方酒店, 太子道東</name_tc>
+    <name_en>Regal Oriental Hotel, Prince Edward Road East</name_en>
+    <lat>22.328494832091</lat>
+    <long>114.19184067053</long>
+    <name_sc>富豪东方酒店, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001642</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天主教伍華中學, 彩虹道</name_tc>
+    <name_en>Ng Wah Catholic Secondary School, Choi Hung Road</name_en>
+    <lat>22.333238172091</lat>
+    <long>114.19538309053</long>
+    <name_sc>天主教伍华中学, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>003005</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東頭邨泰東樓, 彩虹道</name_tc>
+    <name_en>Tai Tung House Tung Tau Estate, Choi Hung Road</name_en>
+    <lat>22.335570972091</lat>
+    <long>114.19418205053</long>
+    <name_sc>东头邨泰东楼, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001689</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>黃大仙警署, 彩虹道</name_tc>
+    <name_en>Wong Tai Sin Police Station, Choi Hung Road</name_en>
+    <lat>22.339132542091</lat>
+    <long>114.19711901053</long>
+    <name_sc>黄大仙警署, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001452</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>四美街, 彩虹道</name_tc>
+    <name_en>Sze Mei Street, Choi Hung Road</name_en>
+    <lat>22.338128872091</lat>
+    <long>114.20174977053</long>
+    <name_sc>四美街, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001448</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>彩虹邨金碧樓, 彩虹邨通道</name_tc>
+    <name_en>Kam Pik House Choi Hung Estate, Choi Hung access Road</name_en>
+    <lat>22.335157802091</lat>
+    <long>114.20498066053</long>
+    <name_sc>彩虹邨金碧楼, 彩虹邨通道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001503</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>坪石邨, 太子道東</name_tc>
+    <name_en>Ping Shek Estate, Prince Edward Road East</name_en>
+    <lat>22.333081342091</lat>
+    <long>114.20723458053</long>
+    <name_sc>坪石邨, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001504</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>啟業邨, 觀塘道</name_tc>
+    <name_en>Kai Yip Estate, Kwun Tong Road</name_en>
+    <lat>22.330616082091</lat>
+    <long>114.21034329053</long>
+    <name_sc>启业邨, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001505</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>九龍灣站, 觀塘道</name_tc>
+    <name_en>Kowloon Bay Station, Kwun Tong Road</name_en>
+    <lat>22.325498272091</lat>
+    <long>114.21429538053</long>
+    <name_sc>九龙湾站, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001506</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>牛頭角下邨, 觀塘道</name_tc>
+    <name_en>Lower Ngau Tau Kok Estate, Kwun Tong Road</name_en>
+    <lat>22.321454812091</lat>
+    <long>114.21463179053</long>
+    <name_sc>牛头角下邨, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001797</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>觀塘道休憩處, 觀塘道</name_tc>
+    <name_en>Kwun Tong Road Sitting-out Area, Kwun Tong Road</name_en>
+    <lat>22.318072952091</lat>
+    <long>114.21503387053</long>
+    <name_sc>观塘道休憩处, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001508</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>牛頭角站, 觀塘道</name_tc>
+    <name_en>Ngau Tau Kok Station, Kwun Tong Road</name_en>
+    <lat>22.315130552091</lat>
+    <long>114.21954638053</long>
+    <name_sc>牛头角站, 观塘道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>002977</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>觀塘 (裕民坊)</name_tc>
+    <name_en>Kwun Tong (Yue Man Square)</name_en>
+    <lat>22.314506752091</lat>
+    <long>114.22472004053</long>
+    <name_sc>观塘 (裕民坊)</name_sc>
+  </Station>
+</Route>

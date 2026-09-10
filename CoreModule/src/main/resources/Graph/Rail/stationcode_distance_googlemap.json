@@ -1,0 +1,682 @@
+{
+    "AEL": [
+        {
+            "from": "AWE",
+            "to": "AIR",
+            "duration": 240,
+            "distance": 1167
+        },
+        {
+            "from": "AIR",
+            "to": "TSY",
+            "duration": 1020,
+            "distance": 22393
+        },
+        {
+            "from": "TSY",
+            "to": "KOW",
+            "duration": 720,
+            "distance": 8969
+        },
+        {
+            "from": "KOW",
+            "to": "HOK",
+            "duration": 180,
+            "distance": 2514
+        }
+    ],
+    "DRL": [
+        {
+            "from": "SUN",
+            "to": "DIS",
+            "duration": 360,
+            "distance": 3109
+        }
+    ],
+    "EAL": [
+        {
+            "from": "LMC",
+            "to": "SHS",
+            "duration": 600,
+            "distance": 7363
+        },
+        {
+            "from": "LOW",
+            "to": "SHS",
+            "duration": 300,
+            "distance": 3573
+        },
+        {
+            "from": "SHS",
+            "to": "FAN",
+            "duration": 120,
+            "distance": 1508
+        },
+        {
+            "from": "FAN",
+            "to": "TWO",
+            "duration": 300,
+            "distance": 6179
+        },
+        {
+            "from": "TWO",
+            "to": "TAP",
+            "duration": 120,
+            "distance": 1265
+        },
+        {
+            "from": "TAP",
+            "to": "UNI",
+            "duration": 360,
+            "distance": 6400
+        },
+        {
+            "from": "UNI",
+            "to": "FOT",
+            "duration": 180,
+            "distance": 2594
+        },
+        {
+            "from": "FOT",
+            "to": "SHT",
+            "duration": 120,
+            "distance": 1907
+        },
+        {
+            "from": "SHT",
+            "to": "TAW",
+            "duration": 120,
+            "distance": 1403
+        },
+        {
+            "from": "TAW",
+            "to": "KOT",
+            "duration": 300,
+            "distance": 4454
+        },
+        {
+            "from": "KOT",
+            "to": "MKK",
+            "duration": 120,
+            "distance": 1799
+        },
+        {
+            "from": "MKK",
+            "to": "HUH",
+            "duration": 120,
+            "distance": 2453
+        },
+        {
+            "from": "HUH",
+            "to": "EXC",
+            "duration": 180,
+            "distance": 3208
+        },
+        {
+            "from": "EXC",
+            "to": "ADM",
+            "duration": 120,
+            "distance": 1117
+        }
+    ],
+    "ISL": [
+        {
+            "from": "CHW",
+            "to": "HFC",
+            "duration": 180,
+            "distance": 1511
+        },
+        {
+            "from": "HFC",
+            "to": "SKW",
+            "duration": 180,
+            "distance": 1323
+        },
+        {
+            "from": "SKW",
+            "to": "SWH",
+            "duration": 120,
+            "distance": 806
+        },
+        {
+            "from": "SWH",
+            "to": "TAK",
+            "duration": 60,
+            "distance": 693
+        },
+        {
+            "from": "TAK",
+            "to": "QUB",
+            "duration": 120,
+            "distance": 922
+        },
+        {
+            "from": "QUB",
+            "to": "NOP",
+            "duration": 120,
+            "distance": 1157
+        },
+        {
+            "from": "NOP",
+            "to": "FOH",
+            "duration": 120,
+            "distance": 871
+        },
+        {
+            "from": "FOH",
+            "to": "TIH",
+            "duration": 60,
+            "distance": 699
+        },
+        {
+            "from": "TIH",
+            "to": "CAB",
+            "duration": 120,
+            "distance": 796
+        },
+        {
+            "from": "CAB",
+            "to": "WAC",
+            "duration": 180,
+            "distance": 1286
+        },
+        {
+            "from": "WAC",
+            "to": "ADM",
+            "duration": 120,
+            "distance": 949
+        },
+        {
+            "from": "ADM",
+            "to": "CEN",
+            "duration": 120,
+            "distance": 728
+        },
+        {
+            "from": "CEN",
+            "to": "SHW",
+            "duration": 120,
+            "distance": 876
+        },
+        {
+            "from": "SHW",
+            "to": "SYP",
+            "duration": 120,
+            "distance": 1057
+        },
+        {
+            "from": "SYP",
+            "to": "HKU",
+            "duration": 60,
+            "distance": 877
+        },
+        {
+            "from": "HKU",
+            "to": "KET",
+            "duration": 120,
+            "distance": 738
+        }
+    ],
+    "KTL": [
+        {
+            "from": "TIK",
+            "to": "YAT",
+            "duration": 240,
+            "distance": 2255
+        },
+        {
+            "from": "YAT",
+            "to": "LAT",
+            "duration": 120,
+            "distance": 1113
+        },
+        {
+            "from": "LAT",
+            "to": "KWT",
+            "duration": 120,
+            "distance": 899
+        },
+        {
+            "from": "KWT",
+            "to": "NTK",
+            "duration": 120,
+            "distance": 853
+        },
+        {
+            "from": "NTK",
+            "to": "KOB",
+            "duration": 120,
+            "distance": 1123
+        },
+        {
+            "from": "KOB",
+            "to": "CHH",
+            "duration": 180,
+            "distance": 1485
+        },
+        {
+            "from": "CHH",
+            "to": "DIH",
+            "duration": 120,
+            "distance": 956
+        },
+        {
+            "from": "DIH",
+            "to": "WTS",
+            "duration": 120,
+            "distance": 861
+        },
+        {
+            "from": "WTS",
+            "to": "LOF",
+            "duration": 120,
+            "distance": 857
+        },
+        {
+            "from": "LOF",
+            "to": "KOT",
+            "duration": 120,
+            "distance": 1175
+        },
+        {
+            "from": "KOT",
+            "to": "SKM",
+            "duration": 120,
+            "distance": 1144
+        },
+        {
+            "from": "SKM",
+            "to": "PRE",
+            "duration": 120,
+            "distance": 818
+        },
+        {
+            "from": "PRE",
+            "to": "MOK",
+            "duration": 120,
+            "distance": 676
+        },
+        {
+            "from": "MOK",
+            "to": "YMT",
+            "duration": 120,
+            "distance": 728
+        },
+        {
+            "from": "YMT",
+            "to": "HOM",
+            "duration": 180,
+            "distance": 1826
+        },
+        {
+            "from": "HOM",
+            "to": "WHA",
+            "duration": 120,
+            "distance": 867
+        }
+    ],
+    "SIL": [
+        {
+            "from": "ADM",
+            "to": "OCP",
+            "duration": 240,
+            "distance": 3928
+        },
+        {
+            "from": "OCP",
+            "to": "WCH",
+            "duration": 90,
+            "distance": 679
+        },
+        {
+            "from": "WCH",
+            "to": "LET",
+            "duration": 210,
+            "distance": 1473
+        },
+        {
+            "from": "LET",
+            "to": "SOH",
+            "duration": 120,
+            "distance": 972
+        }
+    ],
+    "TCL": [
+        {
+            "from": "TUC",
+            "to": "SUN",
+            "duration": 600,
+            "distance": 10515
+        },
+        {
+            "from": "SUN",
+            "to": "TSY",
+            "duration": 480,
+            "distance": 8850
+        },
+        {
+            "from": "TSY",
+            "to": "LAK",
+            "duration": 180,
+            "distance": 2273
+        },
+        {
+            "from": "LAK",
+            "to": "NAC",
+            "duration": 300,
+            "distance": 3900
+        },
+        {
+            "from": "NAC",
+            "to": "OLY",
+            "duration": 120,
+            "distance": 1221
+        },
+        {
+            "from": "OLY",
+            "to": "KOW",
+            "duration": 120,
+            "distance": 1605
+        },
+        {
+            "from": "KOW",
+            "to": "HOK",
+            "duration": 180,
+            "distance": 2514
+        }
+    ],
+    "TKL": [
+        {
+            "from": "LHP",
+            "to": "TKO",
+            "duration": 420,
+            "distance": 2947
+        },
+        {
+            "from": "POA",
+            "to": "HAH",
+            "duration": 120,
+            "distance": 1033
+        },
+        {
+            "from": "HAH",
+            "to": "TKO",
+            "duration": 120,
+            "distance": 1192
+        },
+        {
+            "from": "TKO",
+            "to": "TIK",
+            "duration": 240,
+            "distance": 813
+        },
+        {
+            "from": "TIK",
+            "to": "YAT",
+            "duration": 240,
+            "distance": 2255
+        },
+        {
+            "from": "YAT",
+            "to": "QUB",
+            "duration": 360,
+            "distance": 3296
+        },
+        {
+            "from": "QUB",
+            "to": "NOP",
+            "duration": 120,
+            "distance": 1152
+        }
+    ],
+    "TML": [
+        {
+            "from": "WKS",
+            "to": "MOS",
+            "duration": 120,
+            "distance": 1376
+        },
+        {
+            "from": "MOS",
+            "to": "HEO",
+            "duration": 120,
+            "distance": 1115
+        },
+        {
+            "from": "HEO",
+            "to": "TSH",
+            "duration": 120,
+            "distance": 1052
+        },
+        {
+            "from": "TSH",
+            "to": "SHM",
+            "duration": 240,
+            "distance": 2924
+        },
+        {
+            "from": "SHM",
+            "to": "CIO",
+            "duration": 120,
+            "distance": 724
+        },
+        {
+            "from": "CIO",
+            "to": "STW",
+            "duration": 120,
+            "distance": 1125
+        },
+        {
+            "from": "STW",
+            "to": "CKT",
+            "duration": 120,
+            "distance": 998
+        },
+        {
+            "from": "CKT",
+            "to": "TAW",
+            "duration": 120,
+            "distance": 811
+        },
+        {
+            "from": "TAW",
+            "to": "HIK",
+            "duration": 120,
+            "distance": 1313
+        },
+        {
+            "from": "HIK",
+            "to": "DIH",
+            "duration": 360,
+            "distance": 4508
+        },
+        {
+            "from": "DIH",
+            "to": "KAT",
+            "duration": 120,
+            "distance": 1323
+        },
+        {
+            "from": "KAT",
+            "to": "SUW",
+            "duration": 120,
+            "distance": 1008
+        },
+        {
+            "from": "SUW",
+            "to": "TKW",
+            "duration": 120,
+            "distance": 1137
+        },
+        {
+            "from": "TKW",
+            "to": "HOM",
+            "duration": 240,
+            "distance": 1096
+        },
+        {
+            "from": "HOM",
+            "to": "HUH",
+            "duration": 120,
+            "distance": 758
+        },
+        {
+            "from": "HUH",
+            "to": "ETS",
+            "duration": 120,
+            "distance": 1361
+        },
+        {
+            "from": "ETS",
+            "to": "AUS",
+            "duration": 120,
+            "distance": 1587
+        },
+        {
+            "from": "AUS",
+            "to": "NAC",
+            "duration": 240,
+            "distance": 2743
+        },
+        {
+            "from": "NAC",
+            "to": "MEF",
+            "duration": 180,
+            "distance": 2273
+        },
+        {
+            "from": "MEF",
+            "to": "TWW",
+            "duration": 360,
+            "distance": 4538
+        },
+        {
+            "from": "TWW",
+            "to": "KSR",
+            "duration": 600,
+            "distance": 8896
+        },
+        {
+            "from": "KSR",
+            "to": "YUL",
+            "duration": 240,
+            "distance": 3590
+        },
+        {
+            "from": "YUL",
+            "to": "LOP",
+            "duration": 120,
+            "distance": 992
+        },
+        {
+            "from": "LOP",
+            "to": "TIS",
+            "duration": 180,
+            "distance": 2323
+        },
+        {
+            "from": "TIS",
+            "to": "SIH",
+            "duration": 420,
+            "distance": 5016
+        },
+        {
+            "from": "SIH",
+            "to": "TUM",
+            "duration": 120,
+            "distance": 1987
+        }
+    ],
+    "TWL": [
+        {
+            "from": "TSW",
+            "to": "TWH",
+            "duration": 120,
+            "distance": 862
+        },
+        {
+            "from": "TWH",
+            "to": "KWH",
+            "duration": 120,
+            "distance": 1275
+        },
+        {
+            "from": "KWH",
+            "to": "KWF",
+            "duration": 60,
+            "distance": 814
+        },
+        {
+            "from": "KWF",
+            "to": "LAK",
+            "duration": 120,
+            "distance": 1074
+        },
+        {
+            "from": "LAK",
+            "to": "MEF",
+            "duration": 180,
+            "distance": 1750
+        },
+        {
+            "from": "MEF",
+            "to": "LCK",
+            "duration": 120,
+            "distance": 1068
+        },
+        {
+            "from": "LCK",
+            "to": "CSW",
+            "duration": 120,
+            "distance": 933
+        },
+        {
+            "from": "CSW",
+            "to": "SSP",
+            "duration": 60,
+            "distance": 841
+        },
+        {
+            "from": "SSP",
+            "to": "PRE",
+            "duration": 120,
+            "distance": 932
+        },
+        {
+            "from": "PRE",
+            "to": "MOK",
+            "duration": 120,
+            "distance": 676
+        },
+        {
+            "from": "MOK",
+            "to": "YMT",
+            "duration": 120,
+            "distance": 728
+        },
+        {
+            "from": "YMT",
+            "to": "JOR",
+            "duration": 120,
+            "distance": 899
+        },
+        {
+            "from": "JOR",
+            "to": "TST",
+            "duration": 60,
+            "distance": 806
+        },
+        {
+            "from": "TST",
+            "to": "ADM",
+            "duration": 240,
+            "distance": 2506
+        },
+        {
+            "from": "ADM",
+            "to": "CEN",
+            "duration": 120,
+            "distance": 728
+        }
+    ]
+}

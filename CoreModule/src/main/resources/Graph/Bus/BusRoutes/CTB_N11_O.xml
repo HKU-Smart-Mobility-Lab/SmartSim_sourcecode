@@ -1,0 +1,388 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_N11O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001027</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>中環 (港澳碼頭)</name_tc>
+    <name_en>Central (Macau Ferry)</name_en>
+    <lat>22.288274152091</lat>
+    <long>114.15042248053</long>
+    <name_sc>中环 (港澳码头)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001028</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>港澳碼頭, 干諾道中</name_tc>
+    <name_en>Macau Ferry, Connaught Road Central</name_en>
+    <lat>22.287714882091</lat>
+    <long>114.15133682053</long>
+    <name_sc>港澳码头, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001044</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>林士街, 德輔道中</name_tc>
+    <name_en>Rumsey Street, Des Voeux Road Central</name_en>
+    <lat>22.286050072091</lat>
+    <long>114.15372775053</long>
+    <name_sc>林士街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001046</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>中環街市, 德輔道中</name_tc>
+    <name_en>Central Market, Des Voeux Road Central</name_en>
+    <lat>22.285207892091</lat>
+    <long>114.15517314053</long>
+    <name_sc>中环街市, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001047</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>德忌利士街, 德輔道中</name_tc>
+    <name_en>Douglas Street, Des Voeux Road Central</name_en>
+    <lat>22.283301982091</lat>
+    <long>114.15683404053</long>
+    <name_sc>德忌利士街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001051</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>皇后像廣場, 德輔道中</name_tc>
+    <name_en>Statue Square, Des Voeux Road Central</name_en>
+    <lat>22.280748762091</lat>
+    <long>114.15964401053</long>
+    <name_sc>皇后像广场, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001137</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>金鐘站, 金鐘道</name_tc>
+    <name_en>Admiralty Station, Queensway</name_en>
+    <lat>22.278348592091</lat>
+    <long>114.16493918053</long>
+    <name_sc>金钟站, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>002430</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>盧押道, 軒尼詩道</name_tc>
+    <name_en>Luard Road, Hennessy Road</name_en>
+    <lat>22.277681222091</lat>
+    <long>114.17099800053</long>
+    <name_sc>卢押道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>002432</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>菲林明道, 軒尼詩道</name_tc>
+    <name_en>Fleming Road, Hennessy Road</name_en>
+    <lat>22.277753192091</lat>
+    <long>114.17369502053</long>
+    <name_sc>菲林明道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002434</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>史釗域道, 軒尼詩道</name_tc>
+    <name_en>Stewart Road, Hennessy Road</name_en>
+    <lat>22.278009642091</lat>
+    <long>114.17617122053</long>
+    <name_sc>史钊域道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>002435</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>杜老誌道, 軒尼詩道</name_tc>
+    <name_en>Tonnochy Road, Hennessy Road</name_en>
+    <lat>22.278720922091</lat>
+    <long>114.17909682053</long>
+    <name_sc>杜老志道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002437</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>灣仔消防局, 軒尼詩道</name_tc>
+    <name_en>Wan Chai Fire Station, Hennessy Road</name_en>
+    <lat>22.279686862091</lat>
+    <long>114.18178779053</long>
+    <name_sc>湾仔消防局, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002555</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>百德新街, 怡和街</name_tc>
+    <name_en>Paterson Street, Yee Wo Street</name_en>
+    <lat>22.279935442091</lat>
+    <long>114.18558549053</long>
+    <name_sc>百德新街, 怡和街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002535</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>聖保祿醫院, 銅鑼灣道</name_tc>
+    <name_en>St. Paul's Hospital, Tung Lo Wan Road</name_en>
+    <lat>22.278919992091</lat>
+    <long>114.18806171053</long>
+    <name_sc>圣保禄医院, 铜锣湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002414</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>景隆街, 告士打道</name_tc>
+    <name_en>Cannon Street, Gloucester Road</name_en>
+    <lat>22.281732142091</lat>
+    <long>114.18280892053</long>
+    <name_sc>景隆街, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001475</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>海底隧道收費廣場</name_tc>
+    <name_en>Cross Harbour Tunnel Toll Plaza</name_en>
+    <lat>22.302817792091</lat>
+    <long>114.18008423053</long>
+    <name_sc>海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001480</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍佑寧堂, 佐敦道</name_tc>
+    <name_en>Kowloon Union Church, Jordan Road</name_en>
+    <lat>22.305712482091</lat>
+    <long>114.17260305053</long>
+    <name_sc>九龙佑宁堂, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001481</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>吳松街, 佐敦道</name_tc>
+    <name_en>Woosung Street, Jordan Road</name_en>
+    <lat>22.305239392091</lat>
+    <long>114.16990756053</long>
+    <name_sc>吴松街, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001482</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>炮台街, 佐敦道</name_tc>
+    <name_en>Battery Street, Jordan Road</name_en>
+    <lat>22.305531742091</lat>
+    <long>114.16858691053</long>
+    <name_sc>炮台街, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001586</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>柯士甸站, 佐敦道</name_tc>
+    <name_en>Austin Station, Jordan Road</name_en>
+    <lat>22.306171312091</lat>
+    <long>114.16463931053</long>
+    <name_sc>柯士甸站, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001853</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>青嶼幹線巴士轉乘站</name_tc>
+    <name_en>Lantau Link Bus-Bus Interchange</name_en>
+    <lat>22.338232802091</lat>
+    <long>114.04196854053</long>
+    <name_sc>青屿干线巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001856</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>東涌消防局, 順東路</name_tc>
+    <name_en>Tung Chung Fire Station, Shun Tung Road</name_en>
+    <lat>22.286159532091</lat>
+    <long>113.94102948053</long>
+    <name_sc>东涌消防局, 顺东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001855</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>東堤灣畔, 順東路</name_tc>
+    <name_en>Tung Chung Crescent, Shun Tung Road</name_en>
+    <lat>22.287329312091</lat>
+    <long>113.93922233053</long>
+    <name_sc>东堤湾畔, 顺东路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001864</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>赤鱲角南路</name_tc>
+    <name_en>Chek Lap Kok South Road</name_en>
+    <lat>22.291892082091</lat>
+    <long>113.92840376053</long>
+    <name_sc>赤鱲角南路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001842</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>亞洲空運中心, 駿坪路</name_tc>
+    <name_en>Asia Airfreight Terminal, Chun Ping Road</name_en>
+    <lat>22.295849412091</lat>
+    <long>113.92082136053</long>
+    <name_sc>亚洲空运中心, 骏坪路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001839</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>機場空運中心, 駿運路</name_tc>
+    <name_en>Airport Freight Forwarding Centre, Chun Wan Road</name_en>
+    <lat>22.294954752091</lat>
+    <long>113.92331355053</long>
+    <name_sc>机场空运中心, 骏运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>001863</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>香港空運貨站, 駿運路</name_tc>
+    <name_en>HACTL, Chun Wan Road</name_en>
+    <lat>22.297087112091</lat>
+    <long>113.92984635053</long>
+    <name_sc>香港空运货站, 骏运路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>001830</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>空郵中心, 航膳西路</name_tc>
+    <name_en>Air Mail Centre, Catering Road West</name_en>
+    <lat>22.301900012091</lat>
+    <long>113.93105841053</long>
+    <name_sc>空邮中心, 航膳西路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>001844</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>國泰城, 觀景路</name_tc>
+    <name_en>Cathay Pacific City, Scenic Road</name_en>
+    <lat>22.297636222091</lat>
+    <long>113.93331853053</long>
+    <name_sc>国泰城, 观景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>002657</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>國泰城 (東), 東岸路</name_tc>
+    <name_en>Cathay Pacific City (East), East Coast Road</name_en>
+    <lat>22.298727102091</lat>
+    <long>113.93468702053</long>
+    <name_sc>国泰城 (东), 东岸路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>001832</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>二號檢查閘, 暢連路</name_tc>
+    <name_en>Gate House No.2, Cheong Lin Road</name_en>
+    <lat>22.310769292091</lat>
+    <long>113.93645407053</long>
+    <name_sc>二号检查闸, 畅连路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>001833</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>一號客運大樓, 暢達路</name_tc>
+    <name_en>Terminal 1, Cheong Tat Road</name_en>
+    <lat>22.313054432091</lat>
+    <long>113.93705021053</long>
+    <name_sc>一号客运大楼, 畅达路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>001834</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>暢達路</name_tc>
+    <name_en>Cheong Tat Road</name_en>
+    <lat>22.316924932091</lat>
+    <long>113.93566252053</long>
+    <name_sc>畅达路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>001836</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>富豪機場酒店,  暢達路</name_tc>
+    <name_en>Regal Airport Hotel, Cheong Tat Road</name_en>
+    <lat>22.319353342091</lat>
+    <long>113.93396777053</long>
+    <name_sc>富豪机场酒店,  畅达路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>001837</stop>
+    <data_timestamp>2023-02-15T05:00:04+08:00</data_timestamp>
+    <name_tc>機場 (地面運輸中心)</name_tc>
+    <name_en>Airport (Ground Transportation Centre)</name_en>
+    <lat>22.314155382091</lat>
+    <long>113.93690708053</long>
+    <name_sc>机场 (地面运输中心)</name_sc>
+  </Station>
+</Route>

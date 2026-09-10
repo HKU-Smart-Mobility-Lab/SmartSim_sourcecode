@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_27I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001368</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>張祝珊英文中學, 雲景道</name_tc>
+    <name_en>Cheung Chuk Shan College, Cloud View Road</name_en>
+    <lat>22.285712672091</lat>
+    <long>114.19561147053</long>
+    <name_sc>张祝珊英文中学, 云景道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001239</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>雲景道配水庫遊樂場, 雲景道</name_tc>
+    <name_en>Cloud View Road Service Reservoir Playground, Cloud View Road</name_en>
+    <lat>22.284614152091</lat>
+    <long>114.19489288053</long>
+    <name_sc>云景道配水库游乐场, 云景道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001240</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海景台, 雲景道</name_tc>
+    <name_en>Seaview Garden, Cloud View Road</name_en>
+    <lat>22.285153832091</lat>
+    <long>114.19621281053</long>
+    <name_sc>海景台, 云景道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001241</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>恆景園, 雲景道</name_tc>
+    <name_en>Hanking Court, Cloud View Road</name_en>
+    <lat>22.287080422091</lat>
+    <long>114.19704530053</long>
+    <name_sc>恒景园, 云景道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001242</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>雲峰大廈, 雲景道</name_tc>
+    <name_en>Summit Court, Cloud View Road</name_en>
+    <lat>22.287161292091</lat>
+    <long>114.19894215053</long>
+    <name_sc>云峰大厦, 云景道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001211</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>賽西湖大廈, 寶馬山道</name_tc>
+    <name_en>Braemar Hill Mansions, Braemar Hill Road</name_en>
+    <lat>22.285458182091</lat>
+    <long>114.19968480053</long>
+    <name_sc>赛西湖大厦, 宝马山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001250</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寶馬山</name_tc>
+    <name_en>Braemar Hill</name_en>
+    <lat>22.283570742091</lat>
+    <long>114.19887561053</long>
+    <name_sc>宝马山</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001208</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>豐林閣, 寶馬山道</name_tc>
+    <name_en>Oxford Court, Braemar Hill Road</name_en>
+    <lat>22.285277372091</lat>
+    <long>114.19954957053</long>
+    <name_sc>丰林阁, 宝马山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001209</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蘇浙公學, 寶馬山道</name_tc>
+    <name_en>Kiangsu-Chekiang College, Braemar Hill Road</name_en>
+    <lat>22.287079392091</lat>
+    <long>114.20121196053</long>
+    <name_sc>苏浙公学, 宝马山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001210</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>豪景, 寶馬山道</name_tc>
+    <name_en>Ho King View, Braemar Hill Road</name_en>
+    <lat>22.287635422091</lat>
+    <long>114.20207163053</long>
+    <name_sc>豪景, 宝马山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001324</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>百福道, 天后廟道</name_tc>
+    <name_en>Pak Fuk Road, Tin Hau Temple Road</name_en>
+    <lat>22.288638982091</lat>
+    <long>114.20240686053</long>
+    <name_sc>百福道, 天后庙道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001388</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北角配水庫遊樂場, 天后廟道</name_tc>
+    <name_en>North Point Service Reservoir Playground, Tin Hau Temple Road</name_en>
+    <lat>22.288204272091</lat>
+    <long>114.20116354053</long>
+    <name_sc>北角配水库游乐场, 天后庙道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001325</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>雲峰大廈, 天后廟道</name_tc>
+    <name_en>Summit Court, Tin Hau Temple Road</name_en>
+    <lat>22.287698762091</lat>
+    <long>114.19937946053</long>
+    <name_sc>云峰大厦, 天后庙道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001326</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>珊瑚閣, 天后廟道</name_tc>
+    <name_en>Coral Court, Tin Hau Temple Road</name_en>
+    <lat>22.288018642091</lat>
+    <long>114.19723560053</long>
+    <name_sc>珊瑚阁, 天后庙道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001327</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>衡峰閣, 天后廟道</name_tc>
+    <name_en>Hacienda, Tin Hau Temple Road</name_en>
+    <lat>22.287155742091</lat>
+    <long>114.19584675053</long>
+    <name_sc>衡峰阁, 天后庙道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001247</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>金文泰中學, 炮台山道</name_tc>
+    <name_en>Clementi Secondary School, Fortress Hill Road</name_en>
+    <lat>22.287441792091</lat>
+    <long>114.19543648053</long>
+    <name_sc>金文泰中学, 炮台山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001261</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>電廠街, 英皇道</name_tc>
+    <name_en>Tin Chong Street, King's Road</name_en>
+    <lat>22.290056622091</lat>
+    <long>114.19505769053</long>
+    <name_sc>电厂街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001262</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>糖水道, 英皇道</name_tc>
+    <name_en>Tong Shui Road, King's Road</name_en>
+    <lat>22.290808072091</lat>
+    <long>114.19810570053</long>
+    <name_sc>糖水道, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001310</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新光戲院, 書局街</name_tc>
+    <name_en>Sunbeam Theatre, Shu Kuk Street</name_en>
+    <lat>22.291615512091</lat>
+    <long>114.20012532053</long>
+    <name_sc>新光戏院, 书局街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001249</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北角碼頭</name_tc>
+    <name_en>North Point Ferry Pier</name_en>
+    <lat>22.293287872091</lat>
+    <long>114.20149753053</long>
+    <name_sc>北角码头</name_sc>
+  </Station>
+</Route>

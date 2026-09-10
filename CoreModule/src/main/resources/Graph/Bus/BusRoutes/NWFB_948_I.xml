@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_948I" Direction="I">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001363</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>天后站</name_tc>
+    <name_en>Tin Hau Station</name_en>
+    <lat>22.282838422091</lat>
+    <long>114.19185190053</long>
+    <name_sc>天后站</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001215</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港中央圖書館, 高士威道</name_tc>
+    <name_en>Hong Kong Central Library, Causeway Road</name_en>
+    <lat>22.280082042091</lat>
+    <long>114.18887826053</long>
+    <name_sc>香港中央图书馆, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>002554</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>怡和街</name_tc>
+    <name_en>Yee Wo Street</name_en>
+    <lat>22.279929702091</lat>
+    <long>114.18500787053</long>
+    <name_sc>怡和街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>002440</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅拿道東, 軒尼詩道</name_tc>
+    <name_en>Canal Road East, Hennessy Road</name_en>
+    <lat>22.279528242091</lat>
+    <long>114.18192401053</long>
+    <name_sc>坚拿道东, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002442</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北海中心, 軒尼詩道</name_tc>
+    <name_en>CNT Tower, Hennessy Road</name_en>
+    <lat>22.278327962091</lat>
+    <long>114.17845458053</long>
+    <name_sc>北海中心, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>002444</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>軒尼詩道官立小學, 軒尼詩道</name_tc>
+    <name_en>Hennessy Road Government Primary School, Hennessy Road</name_en>
+    <lat>22.277744552091</lat>
+    <long>114.17543474053</long>
+    <name_sc>轩尼诗道官立小学, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>002446</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>修頓球場, 軒尼詩道</name_tc>
+    <name_en>Southorn Playground, Hennessy Road</name_en>
+    <lat>22.277433042091</lat>
+    <long>114.17187855053</long>
+    <name_sc>修顿球场, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001141</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>高等法院, 金鐘道</name_tc>
+    <name_en>High Court, Queensway</name_en>
+    <lat>22.278413762091</lat>
+    <long>114.16387262053</long>
+    <name_sc>高等法院, 金钟道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001053</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>滙豐總行大廈, 德輔道中</name_tc>
+    <name_en>HSBC Main Building, Des Voeux Road Central</name_en>
+    <lat>22.280739462091</lat>
+    <long>114.15905007053</long>
+    <name_sc>滙丰总行大厦, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001057</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>永吉街, 德輔道中</name_tc>
+    <name_en>Wing Kut Street, Des Voeux Road Central</name_en>
+    <lat>22.285679522091</lat>
+    <long>114.15410704053</long>
+    <name_sc>永吉街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001193</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>皇后街, 干諾道西</name_tc>
+    <name_en>Queen Street, Connaught Road West</name_en>
+    <lat>22.288404102091</lat>
+    <long>114.14734488053</long>
+    <name_sc>皇后街, 干诺道西</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001628</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.305020162091</lat>
+    <long>114.15920401053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>003139</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長青邨青桃樓, 青衣路</name_tc>
+    <name_en>Ching Tao House Cheung Ching Estate, Tsing Yi Road</name_en>
+    <lat>22.344901932091</lat>
+    <long>114.10986737053</long>
+    <name_sc>长青邨青桃楼, 青衣路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>003120</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>美景花園, 青康路</name_tc>
+    <name_en>Mayfair Gardens, Ching Hong Road</name_en>
+    <lat>22.344847852091</lat>
+    <long>114.10773833053</long>
+    <name_sc>美景花园, 青康路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>003121</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長青邨, 青康路</name_tc>
+    <name_en>Cheung Ching Estate, Ching Hong Road</name_en>
+    <lat>22.348183272091</lat>
+    <long>114.10580045053</long>
+    <name_sc>长青邨, 青康路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>003122</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>青盛苑, 青康路</name_tc>
+    <name_en>Ching Shing Court, Ching Hong Road</name_en>
+    <lat>22.348928592091</lat>
+    <long>114.10311255053</long>
+    <name_sc>青盛苑, 青康路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>003123</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長康邨康順樓, 涌美路</name_tc>
+    <name_en>Hong Shun House Cheung Hong Estate, Chung Mei Road</name_en>
+    <lat>22.350061452091</lat>
+    <long>114.10054431053</long>
+    <name_sc>长康邨康顺楼, 涌美路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>003124</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>職安健學院, 涌美路</name_tc>
+    <name_en>OSH Academy, Chung Mei Road</name_en>
+    <lat>22.350950522091</lat>
+    <long>114.10291233053</long>
+    <name_sc>职安健学院, 涌美路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>003129</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長康邨康富樓, 涌美路</name_tc>
+    <name_en>Hong Fu House Cheung Hong Estate, Chung Mei Road</name_en>
+    <lat>22.350509812091</lat>
+    <long>114.10596592053</long>
+    <name_sc>长康邨康富楼, 涌美路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>003125</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>青衣警署, 青衣鄉事會路</name_tc>
+    <name_en>Tsing Yi Police Station, Tsing Yi Heung Sze Wui Road</name_en>
+    <lat>22.351904242091</lat>
+    <long>114.10740101053</long>
+    <name_sc>青衣警署, 青衣乡事会路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>003126</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>綠悠雅苑, 楓樹窩路</name_tc>
+    <name_en>Greenview Villa, Fung Shue Wo Road</name_en>
+    <lat>22.352445792091</lat>
+    <long>114.10504684053</long>
+    <name_sc>绿悠雅苑, 枫树窝路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>003127</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>青衣邨宜業樓, 楓樹窩路</name_tc>
+    <name_en>Yee Yip House Tsing Yi Estate, Fung Shue Wo Road</name_en>
+    <lat>22.354145492091</lat>
+    <long>114.10222114053</long>
+    <name_sc>青衣邨宜业楼, 枫树窝路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>23</seq>
+    <stop>003128</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>楓樹窩體育館, 楓樹窩路</name_tc>
+    <name_en>Fung Shue Wo Sports Centre, Fung Shue Wo Road</name_en>
+    <lat>22.355749782091</lat>
+    <long>114.10210712053</long>
+    <name_sc>枫树窝体育馆, 枫树窝路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>24</seq>
+    <stop>002006</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長亨邨亨翠樓, 青衣西路</name_tc>
+    <name_en>Hang Chui House Cheung Hang Estate, Tsing Yi Road West</name_en>
+    <lat>22.353272642091</lat>
+    <long>114.09885265053</long>
+    <name_sc>长亨邨亨翠楼, 青衣西路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>25</seq>
+    <stop>003317</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>曉峰園, 寮肚路</name_tc>
+    <name_en>Mount Haven, Liu To Road</name_en>
+    <lat>22.353950912091</lat>
+    <long>114.09746752053</long>
+    <name_sc>晓峰园, 寮肚路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>26</seq>
+    <stop>003318</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長亨邨停車場, 寮肚路</name_tc>
+    <name_en>Cheung Hang Estate Car Park, Liu To Road</name_en>
+    <lat>22.356063042091</lat>
+    <long>114.09739830053</long>
+    <name_sc>长亨邨停车场, 寮肚路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>27</seq>
+    <stop>003319</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長宏邨</name_tc>
+    <name_en>Cheung Wang Estate</name_en>
+    <lat>22.357352502091</lat>
+    <long>114.09614481053</long>
+    <name_sc>长宏邨</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>28</seq>
+    <stop>003108</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>長安邨</name_tc>
+    <name_en>Cheung On Estate</name_en>
+    <lat>22.361614492091</lat>
+    <long>114.10334104053</long>
+    <name_sc>长安邨</name_sc>
+  </Station>
+</Route>

@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_102">
+  <Station>
+    <seq>1</seq>
+    <stopId>328</stopId>
+    <stopName_c>迪士尼樂園</stopName_c>
+    <stopName_s>迪士尼乐园</stopName_s>
+    <stopName_e>Disneyland</stopName_e>
+    <stopLocation_c>幻想道</stopLocation_c>
+    <stopLocation_s>幻想道</stopLocation_s>
+    <stopLocation_e>Fantasy Road</stopLocation_e>
+    <lat>22.31635600</lat>
+    <lng>114.04573200</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>293</stopId>
+    <stopName_c>小蠔灣</stopName_c>
+    <stopName_s>小蚝湾</stopName_s>
+    <stopName_e>Siu Ho Wan</stopName_e>
+    <stopLocation_c>深豐路</stopLocation_c>
+    <stopLocation_s>深丰路</stopLocation_s>
+    <stopLocation_e>Shum Fung Road</stopLocation_e>
+    <lat>22.31551900</lat>
+    <lng>113.99797500</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>96</stopId>
+    <stopName_c>小蠔灣濾水廠</stopName_c>
+    <stopName_s>小蚝湾滤水厂</stopName_s>
+    <stopName_e>Siu Ho Wan Water Treatment Works</stopName_e>
+    <stopLocation_c>翔東路</stopLocation_c>
+    <stopLocation_s>翔东路</stopLocation_s>
+    <stopLocation_e>Cheung Tung Road</stopLocation_e>
+    <lat>22.31359500</lat>
+    <lng>113.99573400</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>97</stopId>
+    <stopName_c>愉景灣隧道</stopName_c>
+    <stopName_s>愉景湾隧道</stopName_s>
+    <stopName_e>Discovery Bay Tunnel</stopName_e>
+    <stopLocation_c>翔東路</stopLocation_c>
+    <stopLocation_s>翔东路</stopLocation_s>
+    <stopLocation_e>Cheung Tung Road</stopLocation_e>
+    <lat>22.31002200</lat>
+    <lng>113.99058400</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>294</stopId>
+    <stopName_c>政府維修廠</stopName_c>
+    <stopName_s>政府维修厂</stopName_s>
+    <stopName_e>Government Maintenance Depot</stopName_e>
+    <stopLocation_c>翔東路</stopLocation_c>
+    <stopLocation_s>翔东路</stopLocation_s>
+    <stopLocation_e>Cheung Tung Road</stopLocation_e>
+    <lat>22.30928300</lat>
+    <lng>113.98925400</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>99</stopId>
+    <stopName_c>白芒</stopName_c>
+    <stopName_s>白芒</stopName_s>
+    <stopName_e>Pak Mong</stopName_e>
+    <stopLocation_c>翔東路</stopLocation_c>
+    <stopLocation_s>翔东路</stopLocation_s>
+    <stopLocation_e>Cheung Tung Road</stopLocation_e>
+    <lat>22.29796400</lat>
+    <lng>113.96758000</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>80</stopId>
+    <stopName_c>富東廣場</stopName_c>
+    <stopName_s>富东广场</stopName_s>
+    <stopName_e>Fu Tung Plaza</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28887000</lat>
+    <lng>113.94210500</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>321</stopId>
+    <stopName_c>東涌纜車站</stopName_c>
+    <stopName_s>东涌缆车站</stopName_s>
+    <stopName_e>Tung Chung Cable Car Terminal</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28930100</lat>
+    <lng>113.93873300</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>318</stopId>
+    <stopName_c>東涌達東路巴士總站</stopName_c>
+    <stopName_s>东涌达东路巴士总站</stopName_s>
+    <stopName_e>Tung Chung Tat Tung Road Bus Terminus</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.29058000</lat>
+    <lng>113.93935200</lng>
+  </Station>
+</Route>

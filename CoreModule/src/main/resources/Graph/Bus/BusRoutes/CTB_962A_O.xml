@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_962AO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002038</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>悅湖山莊, 湖秀街</name_tc>
+    <name_en>Yuet Wu Villa, Wu Sau Street</name_en>
+    <lat>22.375033332091</lat>
+    <long>113.96852853053</long>
+    <name_sc>悅湖山庄, 湖秀街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>002039</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>邁亞美海灣, 湖翠路</name_tc>
+    <name_en>Miami Beach Towers, Wu Chui Road</name_en>
+    <lat>22.372679092091</lat>
+    <long>113.97017573053</long>
+    <name_sc>迈亚美海湾, 湖翠路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002040</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>屯門碼頭, 湖翠路</name_tc>
+    <name_en>Tuen Mun Pier Head, Wu Chui Road</name_en>
+    <lat>22.372833012091</lat>
+    <long>113.96699345053</long>
+    <name_sc>屯门码头, 湖翠路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002011</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>湖景邨湖畔樓, 湖景路</name_tc>
+    <name_en>Wu Boon House Wu King Estate, Wu King Road</name_en>
+    <lat>22.374598372091</lat>
+    <long>113.96566277053</long>
+    <name_sc>湖景邨湖畔楼, 湖景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002012</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>湖景邨湖翠樓, 湖景路</name_tc>
+    <name_en>Wu Tsui House Wu King Estate, Wu King Road</name_en>
+    <lat>22.376824242091</lat>
+    <long>113.96628250053</long>
+    <name_sc>湖景邨湖翠楼, 湖景路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003732</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>屯門泳池, 海皇路</name_tc>
+    <name_en>Tuen Mun Swimming Pool, Hoi Wong Road</name_en>
+    <lat>22.381950872091</lat>
+    <long>113.97015021053</long>
+    <name_sc>屯门泳池, 海皇路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001027</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環 (港澳碼頭)</name_tc>
+    <name_en>Central (Macau Ferry)</name_en>
+    <lat>22.288274152091</lat>
+    <long>114.15042248053</long>
+    <name_sc>中环 (港澳码头)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001107</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中區政府碼頭, 民光街</name_tc>
+    <name_en>Central Government Pier, Man Kwong Street</name_en>
+    <lat>22.287395152091</lat>
+    <long>114.15457705053</long>
+    <name_sc>中区政府码头, 民光街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001170</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環 3 號碼頭, 民光街</name_tc>
+    <name_en>Central Pier 3, Man Kwong Street</name_en>
+    <lat>22.287492242091</lat>
+    <long>114.15733493053</long>
+    <name_sc>中环 3 号码头, 民光街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001195</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環 5 號碼頭</name_tc>
+    <name_en>Central Pier 5</name_en>
+    <lat>22.286879172091</lat>
+    <long>114.15919907053</long>
+    <name_sc>中环 5 号码头</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001180</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>郵政總局, 康樂廣場</name_tc>
+    <name_en>General Post Office, Connaught Place</name_en>
+    <lat>22.283258052091</lat>
+    <long>114.15961761053</long>
+    <name_sc>邮政总局, 康乐广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001174</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>力寶中心, 紅棉路</name_tc>
+    <name_en>Lippo Centre, Cotton Tree Drive</name_en>
+    <lat>22.279675002091</lat>
+    <long>114.16307119053</long>
+    <name_sc>力宝中心, 红棉路</name_sc>
+  </Station>
+</Route>

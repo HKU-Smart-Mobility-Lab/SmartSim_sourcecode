@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_106AO" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>002980</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>黃大仙</name_tc>
+    <name_en>Wong Tai Sin</name_en>
+    <lat>22.340790172091</lat>
+    <long>114.19521553053</long>
+    <name_sc>黄大仙</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001450</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>彩虹道遊樂場, 彩虹道</name_tc>
+    <name_en>Choi Hung Road Playground, Choi Hung Road</name_en>
+    <lat>22.337495022091</lat>
+    <long>114.19561951053</long>
+    <name_sc>彩虹道游乐场, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001451</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>寧遠街, 彩虹道</name_tc>
+    <name_en>Ning Yuen Street, Choi Hung Road</name_en>
+    <lat>22.334144962091</lat>
+    <long>114.19475521053</long>
+    <name_sc>宁远街, 彩虹道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001577</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>富豪東方酒店, 太子道東</name_tc>
+    <name_en>Regal Oriental Hotel, Prince Edward Road East</name_en>
+    <lat>22.327146622091</lat>
+    <long>114.19053280053</long>
+    <name_sc>富豪东方酒店, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>002981</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>宋皇臺道, 馬頭涌道</name_tc>
+    <name_en>Sung Wong Toi Road, Ma Tau Chung Road</name_en>
+    <lat>22.324129252091</lat>
+    <long>114.18864144053</long>
+    <name_sc>宋皇台道, 马头涌道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001809</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北帝街, 木廠街</name_tc>
+    <name_en>Pak Tai Street, Mok Cheong Street</name_en>
+    <lat>22.322934342091</lat>
+    <long>114.19009001053</long>
+    <name_sc>北帝街, 木厂街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001810</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港盲人輔導會, 木廠街</name_tc>
+    <name_en>The HK Society for the Blind, Mok Cheong Street</name_en>
+    <lat>22.321440002091</lat>
+    <long>114.19356059053</long>
+    <name_sc>香港盲人辅导会, 木厂街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001811</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>翔龍灣, 土瓜灣道</name_tc>
+    <name_en>Grand Waterfront, To Kwa Wan Road</name_en>
+    <lat>22.319877362091</lat>
+    <long>114.19312049053</long>
+    <name_sc>翔龙湾, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001812</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>貴州街, 土瓜灣道</name_tc>
+    <name_en>Kwei Chow Street, To Kwa Wan Road</name_en>
+    <lat>22.318293832091</lat>
+    <long>114.19163321053</long>
+    <name_sc>贵州街, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001813</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>落山道, 土瓜灣道</name_tc>
+    <name_en>Lok Shan Road, To Kwa Wan Road</name_en>
+    <lat>22.317070972091</lat>
+    <long>114.19047281053</long>
+    <name_sc>落山道, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001600</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>啟明街, 土瓜灣道</name_tc>
+    <name_en>Kai Ming Street, To Kwa Wan Road</name_en>
+    <lat>22.314264292091</lat>
+    <long>114.18781552053</long>
+    <name_sc>启明街, 土瓜湾道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001531</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>庇利街, 馬頭圍道</name_tc>
+    <name_en>Bailey Street, Ma Tau Wai Road</name_en>
+    <lat>22.311418312091</lat>
+    <long>114.18767538053</long>
+    <name_sc>庇利街, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001532</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鶴園街, 馬頭圍道</name_tc>
+    <name_en>Hok Yuen Street, Ma Tau Wai Road</name_en>
+    <lat>22.309983642091</lat>
+    <long>114.18765941053</long>
+    <name_sc>鹤园街, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001533</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>紅磡街市, 馬頭圍道</name_tc>
+    <name_en>Hung Hom Market, Ma Tau Wai Road</name_en>
+    <lat>22.307334072091</lat>
+    <long>114.18707158053</long>
+    <name_sc>红磡街市, 马头围道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002982</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>獲嘉道, 蕪湖街</name_tc>
+    <name_en>Walker Road, Wuhu Street</name_en>
+    <lat>22.308058412091</lat>
+    <long>114.18453525053</long>
+    <name_sc>获嘉道, 芜湖街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001476</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海底隧道收費廣場</name_tc>
+    <name_en>Cross Harbour Tunnel Toll Plaza</name_en>
+    <lat>22.303015922091</lat>
+    <long>114.18084154053</long>
+    <name_sc>海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001258</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北角消防局, 渣華道</name_tc>
+    <name_en>North Point Fire Station, Java Road</name_en>
+    <lat>22.292126752091</lat>
+    <long>114.20781923053</long>
+    <name_sc>北角消防局, 渣华道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001267</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>北角官立小學, 英皇道</name_tc>
+    <name_en>North Point Government Primary School, King's Road</name_en>
+    <lat>22.288825782091</lat>
+    <long>114.20986716053</long>
+    <name_sc>北角官立小学, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>001268</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>新威園, 英皇道</name_tc>
+    <name_en>Sunway Gardens, King's Road</name_en>
+    <lat>22.285544382091</lat>
+    <long>114.21133814053</long>
+    <name_sc>新威园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>001393</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>船塢里, 英皇道</name_tc>
+    <name_en>Shipyard Lane, King's Road</name_en>
+    <lat>22.284773752091</lat>
+    <long>114.21420833053</long>
+    <name_sc>船坞里, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>001287</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>康怡廣場, 康山道</name_tc>
+    <name_en>Kornhill Plaza, Kornhill Road</name_en>
+    <lat>22.284744092091</lat>
+    <long>114.21617625053</long>
+    <name_sc>康怡广场, 康山道</name_sc>
+  </Station>
+</Route>

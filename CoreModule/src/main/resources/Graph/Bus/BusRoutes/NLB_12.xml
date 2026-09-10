@@ -1,0 +1,435 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_12">
+  <Station>
+    <seq>1</seq>
+    <stopId>1</stopId>
+    <stopName_c>梅窩碼頭</stopName_c>
+    <stopName_s>梅窝码头</stopName_s>
+    <stopName_e>Mui Wo Ferry Pier</stopName_e>
+    <stopLocation_c>梅窩碼頭</stopLocation_c>
+    <stopLocation_s>梅窝码头</stopLocation_s>
+    <stopLocation_e>Mui Wo Ferry Pier</stopLocation_e>
+    <lat>22.26466400</lat>
+    <lng>114.00155400</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>2</stopId>
+    <stopName_c>梅窩熟食市場</stopName_c>
+    <stopName_s>梅窝熟食市场</stopName_s>
+    <stopName_e>Mui Wo Cooked Food Market</stopName_e>
+    <stopLocation_c>銀礦灣道</stopLocation_c>
+    <stopLocation_s>银矿湾道</stopLocation_s>
+    <stopLocation_e>Ngan Kwong Wan Road</stopLocation_e>
+    <lat>22.26614300</lat>
+    <lng>114.00004900</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>3</stopId>
+    <stopName_c>銀灣邨</stopName_c>
+    <stopName_s>银湾邨</stopName_s>
+    <stopName_e>Ngan Wan Estate</stopName_e>
+    <stopLocation_c>銀礦灣道</stopLocation_c>
+    <stopLocation_s>银矿湾道</stopLocation_s>
+    <stopLocation_e>Ngan Kwong Wan Road</stopLocation_e>
+    <lat>22.26540600</lat>
+    <lng>113.99707400</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>4</stopId>
+    <stopName_c>梅窩街市</stopName_c>
+    <stopName_s>梅窝街市</stopName_s>
+    <stopName_e>Mui Wo Market</stopName_e>
+    <stopLocation_c>銀石街</stopLocation_c>
+    <stopLocation_s>银石街</stopLocation_s>
+    <stopLocation_e>Ngan Shek Street</stopLocation_e>
+    <lat>22.26675900</lat>
+    <lng>113.99699900</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>5</stopId>
+    <stopName_c>銀景中心</stopName_c>
+    <stopName_s>银景中心</stopName_s>
+    <stopName_e>Ngan King Centre</stopName_e>
+    <stopLocation_c>銀礦灣道</stopLocation_c>
+    <stopLocation_s>银矿湾道</stopLocation_s>
+    <stopLocation_e>Ngan Kwong Wan Road</stopLocation_e>
+    <lat>22.26553700</lat>
+    <lng>113.99696500</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>6</stopId>
+    <stopName_c>銀鑛灣濾水廠</stopName_c>
+    <stopName_s>银鑛湾滤水厂</stopName_s>
+    <stopName_e>Silver Mine Bay Water Treatment Works</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.26296600</lat>
+    <lng>113.99782600</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>7</stopId>
+    <stopName_c>荔枝園</stopName_c>
+    <stopName_s>荔枝园</stopName_s>
+    <stopName_e>Lai Chi Yuen</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.26075800</lat>
+    <lng>113.99647700</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>8</stopId>
+    <stopName_c>南山三屋村</stopName_c>
+    <stopName_s>南山三屋村</stopName_s>
+    <stopName_e>Nam Shan Sam Uk Tsuen</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.25707200</lat>
+    <lng>113.99010800</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>9</stopId>
+    <stopName_c>南山營地</stopName_c>
+    <stopName_s>南山营地</stopName_s>
+    <stopName_e>Nam Shan Camp Site</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.25545100</lat>
+    <lng>113.98681100</lng>
+  </Station>
+  <Station>
+    <seq>10</seq>
+    <stopId>10</stopId>
+    <stopName_c>太古職員宿舍</stopName_c>
+    <stopName_s>太古职员宿舍</stopName_s>
+    <stopName_e>Swire Staff Holiday House</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.25191800</lat>
+    <lng>113.98488700</lng>
+  </Station>
+  <Station>
+    <seq>11</seq>
+    <stopId>11</stopId>
+    <stopName_c>貝澳油站</stopName_c>
+    <stopName_s>贝澳油站</stopName_s>
+    <stopName_e>Pui O Petrol Station</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.24731100</lat>
+    <lng>113.98098500</lng>
+  </Station>
+  <Station>
+    <seq>12</seq>
+    <stopId>12</stopId>
+    <stopName_c>老圍村</stopName_c>
+    <stopName_s>老围村</stopName_s>
+    <stopName_e>Lo Wai Tsuen</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.24425200</lat>
+    <lng>113.97923600</lng>
+  </Station>
+  <Station>
+    <seq>13</seq>
+    <stopId>13</stopId>
+    <stopName_c>新圍村</stopName_c>
+    <stopName_s>新围村</stopName_s>
+    <stopName_e>Sun Wai Tsuen</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.24347600</lat>
+    <lng>113.97817800</lng>
+  </Station>
+  <Station>
+    <seq>14</seq>
+    <stopId>14</stopId>
+    <stopName_c>羅屋村</stopName_c>
+    <stopName_s>罗屋村</stopName_s>
+    <stopName_e>Lo Uk Tsuen</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.24319200</lat>
+    <lng>113.97488500</lng>
+  </Station>
+  <Station>
+    <seq>15</seq>
+    <stopId>15</stopId>
+    <stopName_c>牛坳園</stopName_c>
+    <stopName_s>牛坳园</stopName_s>
+    <stopName_e>Ngau Au Yuen</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.24304100</lat>
+    <lng>113.97254500</lng>
+  </Station>
+  <Station>
+    <seq>16</seq>
+    <stopId>16</stopId>
+    <stopName_c>散石灣中蘆</stopName_c>
+    <stopName_s>散石湾中芦</stopName_s>
+    <stopName_e>San Shek Wan 3 1/4 Milestone</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.24124400</lat>
+    <lng>113.96910500</lng>
+  </Station>
+  <Station>
+    <seq>17</seq>
+    <stopId>17</stopId>
+    <stopName_c>散石灣村</stopName_c>
+    <stopName_s>散石湾村</stopName_s>
+    <stopName_e>San Shek Wan Village</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23892800</lat>
+    <lng>113.96677200</lng>
+  </Station>
+  <Station>
+    <seq>18</seq>
+    <stopId>18</stopId>
+    <stopName_c>女青年會梁紹榮度假村</stopName_c>
+    <stopName_s>女青年会梁绍荣度假村</stopName_s>
+    <stopName_e>YWCA Sydney Leong Holiday Lodge</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23748400</lat>
+    <lng>113.96400100</lng>
+  </Station>
+  <Station>
+    <seq>19</seq>
+    <stopId>83</stopId>
+    <stopName_c>散石灣迴旋處</stopName_c>
+    <stopName_s>散石湾回旋处</stopName_s>
+    <stopName_e>San Shek Wan Roundabout</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23654400</lat>
+    <lng>113.96255000</lng>
+  </Station>
+  <Station>
+    <seq>20</seq>
+    <stopId>19</stopId>
+    <stopName_c>長沙上村</stopName_c>
+    <stopName_s>长沙上村</stopName_s>
+    <stopName_e>Cheung Sha Sheung Tsuen</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23523800</lat>
+    <lng>113.96173900</lng>
+  </Station>
+  <Station>
+    <seq>21</seq>
+    <stopId>20</stopId>
+    <stopName_c>長沙警署</stopName_c>
+    <stopName_s>长沙警署</stopName_s>
+    <stopName_e>Cheung Sha Police Headquarters</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23377200</lat>
+    <lng>113.96021100</lng>
+  </Station>
+  <Station>
+    <seq>22</seq>
+    <stopId>21</stopId>
+    <stopName_c>長沙下村</stopName_c>
+    <stopName_s>长沙下村</stopName_s>
+    <stopName_e>Cheung Sha Ha Tsuen</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23478700</lat>
+    <lng>113.95723200</lng>
+  </Station>
+  <Station>
+    <seq>23</seq>
+    <stopId>22</stopId>
+    <stopName_c>長沙消防局</stopName_c>
+    <stopName_s>长沙消防局</stopName_s>
+    <stopName_e>Cheung Sha Fire Station</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23663200</lat>
+    <lng>113.95434900</lng>
+  </Station>
+  <Station>
+    <seq>24</seq>
+    <stopId>23</stopId>
+    <stopName_c>麗濱別墅</stopName_c>
+    <stopName_s>丽滨别墅</stopName_s>
+    <stopName_e>Leyburn Villas</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23621700</lat>
+    <lng>113.95191600</lng>
+  </Station>
+  <Station>
+    <seq>25</seq>
+    <stopId>24</stopId>
+    <stopName_c>蝶崗</stopName_c>
+    <stopName_s>蝶岗</stopName_s>
+    <stopName_e>Butterfly Crest</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23454000</lat>
+    <lng>113.94884100</lng>
+  </Station>
+  <Station>
+    <seq>26</seq>
+    <stopId>25</stopId>
+    <stopName_c>長沙大橋</stopName_c>
+    <stopName_s>长沙大桥</stopName_s>
+    <stopName_e>Cheung Sha Bridge</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23338900</lat>
+    <lng>113.94697700</lng>
+  </Station>
+  <Station>
+    <seq>27</seq>
+    <stopId>26</stopId>
+    <stopName_c>上長沙海灘</stopName_c>
+    <stopName_s>上长沙海滩</stopName_s>
+    <stopName_e>Upper Cheung Sha Beach</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.23087700</lat>
+    <lng>113.94152500</lng>
+  </Station>
+  <Station>
+    <seq>28</seq>
+    <stopId>27</stopId>
+    <stopName_c>塘福海灘</stopName_c>
+    <stopName_s>塘福海滩</stopName_s>
+    <stopName_e>Tong Fuk Beach</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22850900</lat>
+    <lng>113.93533900</lng>
+  </Station>
+  <Station>
+    <seq>29</seq>
+    <stopId>28</stopId>
+    <stopName_c>塘福村</stopName_c>
+    <stopName_s>塘福村</stopName_s>
+    <stopName_e>Tong Fuk Village</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22756500</lat>
+    <lng>113.93270600</lng>
+  </Station>
+  <Station>
+    <seq>30</seq>
+    <stopId>32</stopId>
+    <stopName_c>塘福懲教所</stopName_c>
+    <stopName_s>塘福惩教所</stopName_s>
+    <stopName_e>Tong Fuk Correctional Institution</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22876400</lat>
+    <lng>113.92608400</lng>
+  </Station>
+  <Station>
+    <seq>31</seq>
+    <stopId>30</stopId>
+    <stopName_c>麻埔坪村</stopName_c>
+    <stopName_s>麻埔坪村</stopName_s>
+    <stopName_e>Ma Po Ping Village</stopName_e>
+    <stopLocation_c>麻埔坪道</stopLocation_c>
+    <stopLocation_s>麻埔坪道</stopLocation_s>
+    <stopLocation_e>Ma Po Ping Road</stopLocation_e>
+    <lat>22.22992600</lat>
+    <lng>113.92805000</lng>
+  </Station>
+  <Station>
+    <seq>32</seq>
+    <stopId>31</stopId>
+    <stopName_c>麻埔坪道口</stopName_c>
+    <stopName_s>麻埔坪道口</stopName_s>
+    <stopName_e>Ma Po Ping Road Junction</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22601800</lat>
+    <lng>113.92949500</lng>
+  </Station>
+  <Station>
+    <seq>33</seq>
+    <stopId>178</stopId>
+    <stopName_c>南大嶼山海底電纜站</stopName_c>
+    <stopName_s>南大屿山海底电缆站</stopName_s>
+    <stopName_e>South Lantau Sea Cable Station</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22527200</lat>
+    <lng>113.92866100</lng>
+  </Station>
+  <Station>
+    <seq>34</seq>
+    <stopId>33</stopId>
+    <stopName_c>上橫壟</stopName_c>
+    <stopName_s>上横垄</stopName_s>
+    <stopName_e>Upper Wan Lung</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22334800</lat>
+    <lng>113.92062400</lng>
+  </Station>
+  <Station>
+    <seq>35</seq>
+    <stopId>34</stopId>
+    <stopName_c>下橫壟</stopName_c>
+    <stopName_s>下横垄</stopName_s>
+    <stopName_e>Lower Wan Lung</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22230500</lat>
+    <lng>113.91974100</lng>
+  </Station>
+  <Station>
+    <seq>36</seq>
+    <stopId>240</stopId>
+    <stopName_c>水口村(東)</stopName_c>
+    <stopName_s>水口村(东)</stopName_s>
+    <stopName_e>Shui Hau Village (East)</stopName_e>
+    <stopLocation_c>嶼南道</stopLocation_c>
+    <stopLocation_s>屿南道</stopLocation_s>
+    <stopLocation_e>South Lantau Road</stopLocation_e>
+    <lat>22.22184100</lat>
+    <lng>113.91576300</lng>
+  </Station>
+</Route>

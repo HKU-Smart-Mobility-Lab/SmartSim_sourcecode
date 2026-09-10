@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_82">
+  <Station>
+    <seq>1</seq>
+    <stopId>297</stopId>
+    <stopName_c>迎東邨</stopName_c>
+    <stopName_s>迎东邨</stopName_s>
+    <stopName_e>Ying Tung Estate</stopName_e>
+    <stopLocation_c>迎東邨</stopLocation_c>
+    <stopLocation_s>迎东邨</stopLocation_s>
+    <stopLocation_e>Ying Tung Estate</stopLocation_e>
+    <lat>22.29710400</lat>
+    <lng>113.95334200</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>191</stopId>
+    <stopName_c>昇薈(南行)</stopName_c>
+    <stopName_s>升薈(南行)</stopName_s>
+    <stopName_e>The Visionary (South Bound)</stopName_e>
+    <stopLocation_c>迎東路</stopLocation_c>
+    <stopLocation_s>迎东路</stopLocation_s>
+    <stopLocation_e>Ying Tung Road</stopLocation_e>
+    <lat>22.29583500</lat>
+    <lng>113.95207700</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>192</stopId>
+    <stopName_c>迎禧路</stopName_c>
+    <stopName_s>迎禧路</stopName_s>
+    <stopName_e>Ying Hei Road</stopName_e>
+    <stopLocation_c>迎禧路</stopLocation_c>
+    <stopLocation_s>迎禧路</stopLocation_s>
+    <stopLocation_e>Ying Hei Road</stopLocation_e>
+    <lat>22.29431000</lat>
+    <lng>113.94999600</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>78</stopId>
+    <stopName_c>東涌纜車站</stopName_c>
+    <stopName_s>东涌缆车站</stopName_s>
+    <stopName_e>Tung Chung Cable Car Terminal</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28930100</lat>
+    <lng>113.93873300</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>79</stopId>
+    <stopName_c>東涌站巴士總站</stopName_c>
+    <stopName_s>东涌站巴士总站</stopName_s>
+    <stopName_e>Tung Chung Station Bus Terminus</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28986200</lat>
+    <lng>113.93961600</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>324</stopId>
+    <stopName_c>裕雅苑</stopName_c>
+    <stopName_s>裕雅苑</stopName_s>
+    <stopName_e>Yu Nga Court</stopName_e>
+    <stopLocation_c>迎禧路</stopLocation_c>
+    <stopLocation_s>迎禧路</stopLocation_s>
+    <stopLocation_e>Ying Hei Road</stopLocation_e>
+    <lat>22.29419400</lat>
+    <lng>113.94725400</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>303</stopId>
+    <stopName_c>東環</stopName_c>
+    <stopName_s>东环</stopName_s>
+    <stopName_e>Century Link</stopName_e>
+    <stopLocation_c>迎康街6號</stopLocation_c>
+    <stopLocation_s>迎康街6号</stopLocation_s>
+    <stopLocation_e>Ying Hong Street No.6</stopLocation_e>
+    <lat>22.29439800</lat>
+    <lng>113.94907100</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>190</stopId>
+    <stopName_c>昇薈(北行)</stopName_c>
+    <stopName_s>升薈(北行)</stopName_s>
+    <stopName_e>The Visionary(North Bound)</stopName_e>
+    <stopLocation_c>迎東路</stopLocation_c>
+    <stopLocation_s>迎东路</stopLocation_s>
+    <stopLocation_e>Ying Tung Road</stopLocation_e>
+    <lat>22.29582300</lat>
+    <lng>113.95190700</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>193</stopId>
+    <stopName_c>迎東邨</stopName_c>
+    <stopName_s>迎东邨</stopName_s>
+    <stopName_e>Ying Tung Estate</stopName_e>
+    <stopLocation_c>迎東邨</stopLocation_c>
+    <stopLocation_s>迎东邨</stopLocation_s>
+    <stopLocation_e>Ying Tung Estate</stopLocation_e>
+    <lat>22.29710400</lat>
+    <lng>113.95334200</lng>
+  </Station>
+</Route>

@@ -1,0 +1,399 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_8XO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001382</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>小西灣 (藍灣半島)</name_tc>
+    <name_en>Siu Sai Wan (Island Resort)</name_en>
+    <lat>22.266350942091</lat>
+    <long>114.25095264053</long>
+    <name_sc>小西湾 (蓝湾半岛)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001311</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富景花園, 小西灣道</name_tc>
+    <name_en>Fullview Garden, Siu Sai Wan Road</name_en>
+    <lat>22.262616282091</lat>
+    <long>114.25113785053</long>
+    <name_sc>富景花园, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001366</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>小西灣邨</name_tc>
+    <name_en>Siu Sai Wan Estate</name_en>
+    <lat>22.262691022091</lat>
+    <long>114.24914783053</long>
+    <name_sc>小西湾邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001312</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>曉翠街, 小西灣道</name_tc>
+    <name_en>Hiu Tsui Street, Siu Sai Wan Road</name_en>
+    <lat>22.264667222091</lat>
+    <long>114.24796685053</long>
+    <name_sc>晓翠街, 小西湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001226</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富城閣, 柴灣道</name_tc>
+    <name_en>Fu Shing Court, Chai Wan Road</name_en>
+    <lat>22.265804172091</lat>
+    <long>114.24535768053</long>
+    <name_sc>富城阁, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001227</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>樂軒臺, 柴灣道</name_tc>
+    <name_en>Lok Hin Terrace, Chai Wan Road</name_en>
+    <lat>22.264883822091</lat>
+    <long>114.24156861053</long>
+    <name_sc>乐轩台, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001228</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>環翠商場, 柴灣道</name_tc>
+    <name_en>Wan Tsui Shopping Centre, Chai Wan Road</name_en>
+    <lat>22.263138192091</lat>
+    <long>114.23878619053</long>
+    <name_sc>环翠商场, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001339</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>環翠邨澤翠樓, 環翠道</name_tc>
+    <name_en>Chak Tsui House Wan Tsui Estate, Wan Tsui Road</name_en>
+    <lat>22.262518442091</lat>
+    <long>114.23664512053</long>
+    <name_sc>环翠邨泽翠楼, 环翠道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001340</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>興華邨卓華樓, 環翠道</name_tc>
+    <name_en>Cheuk Wah House Hing Wah Estate, Wan Tsui Road</name_en>
+    <lat>22.261748512091</lat>
+    <long>114.23498678053</long>
+    <name_sc>兴华邨卓华楼, 环翠道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001341</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>興華邨豐興樓, 環翠道</name_tc>
+    <name_en>Fung Hing House Hing Wah Estate, Wan Tsui Road</name_en>
+    <lat>22.262516262091</lat>
+    <long>114.23426978053</long>
+    <name_sc>兴华邨丰兴楼, 环翠道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001387</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>興華邨裕興樓, 柴灣道</name_tc>
+    <name_en>Yu Hing House Hing Wah Estate, Chai Wan Road</name_en>
+    <lat>22.264334082091</lat>
+    <long>114.23446855053</long>
+    <name_sc>兴华邨裕兴楼, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001229</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天主教海星堂, 柴灣道</name_tc>
+    <name_en>Star of the Sea Catholic Church, Chai Wan Road</name_en>
+    <lat>22.265027152091</lat>
+    <long>114.23373522053</long>
+    <name_sc>天主教海星堂, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001230</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>興民邨, 柴灣道</name_tc>
+    <name_en>Hing Man Estate, Chai Wan Road</name_en>
+    <lat>22.267894132091</lat>
+    <long>114.23341093053</long>
+    <name_sc>兴民邨, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001231</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>山翠苑, 柴灣道</name_tc>
+    <name_en>Shan Tsui Court, Chai Wan Road</name_en>
+    <lat>22.269331482091</lat>
+    <long>114.23354147053</long>
+    <name_sc>山翠苑, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001232</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>筲箕灣東官立中學, 柴灣道</name_tc>
+    <name_en>Shau Kei Wan East Government Secondary School, Chai Wan Road</name_en>
+    <lat>22.272471812091</lat>
+    <long>114.23263770053</long>
+    <name_sc>筲箕湾东官立中学, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>001233</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>阿公岩道, 柴灣道</name_tc>
+    <name_en>A Kung Ngam Road, Chai Wan Road</name_en>
+    <lat>22.274719782091</lat>
+    <long>114.23085406053</long>
+    <name_sc>阿公岩道, 柴湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001277</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>健威花園, 英皇道</name_tc>
+    <name_en>Healthy Gardens, King's Road</name_en>
+    <lat>22.291810122091</lat>
+    <long>114.20389006053</long>
+    <name_sc>健威花园, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001278</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港運城, 英皇道</name_tc>
+    <name_en>Island Place, King's Road</name_en>
+    <lat>22.291505782091</lat>
+    <long>114.20241339053</long>
+    <name_sc>港运城, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001280</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新都城大廈, 英皇道</name_tc>
+    <name_en>Metropole Building, King's Road</name_en>
+    <lat>22.290876932091</lat>
+    <long>114.19937984053</long>
+    <name_sc>新都城大厦, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001364</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>長康街, 英皇道</name_tc>
+    <name_en>Cheung Hong Street, King's Road</name_en>
+    <lat>22.290176642091</lat>
+    <long>114.19594569053</long>
+    <name_sc>长康街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>001283</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>炮台山站, 英皇道</name_tc>
+    <name_en>Fortress Hill Station, King's Road</name_en>
+    <lat>22.288146742091</lat>
+    <long>114.19355472053</long>
+    <name_sc>炮台山站, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001286</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>清風街, 英皇道</name_tc>
+    <name_en>Tsing Fung Street, King's Road</name_en>
+    <lat>22.284713662091</lat>
+    <long>114.19291666053</long>
+    <name_sc>清风街, 英皇道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001214</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>皇仁書院, 高士威道</name_tc>
+    <name_en>Queen's College, Causeway Road</name_en>
+    <lat>22.281286912091</lat>
+    <long>114.19065162053</long>
+    <name_sc>皇仁书院, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>002406</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>摩頓台, 高士威道</name_tc>
+    <name_en>Moreton Terrace, Causeway Road</name_en>
+    <lat>22.279766192091</lat>
+    <long>114.18846556053</long>
+    <name_sc>摩顿台, 高士威道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>002457</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>加路連山道, 禮頓道</name_tc>
+    <name_en>Caroline Hill Road, Leighton Road</name_en>
+    <lat>22.277432082091</lat>
+    <long>114.18577553053</long>
+    <name_sc>加路连山道, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>002567</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>禮頓中心, 禮頓道</name_tc>
+    <name_en>Leighton Centre, Leighton Road</name_en>
+    <lat>22.277364802091</lat>
+    <long>114.18298954053</long>
+    <name_sc>礼顿中心, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>002547</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>體育道, 黃泥涌道</name_tc>
+    <name_en>Sports Road, Wong Nai Chung Road</name_en>
+    <lat>22.276258492091</lat>
+    <long>114.18256067053</long>
+    <name_sc>体育道, 黄泥涌道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>002548</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>樂活道, 黃泥涌道</name_tc>
+    <name_en>Broadwood Road, Wong Nai Chung Road</name_en>
+    <lat>22.274365592091</lat>
+    <long>114.18345343053</long>
+    <name_sc>乐活道, 黄泥涌道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>002549</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>雅谷大廈, 黃泥涌道</name_tc>
+    <name_en>Amigo Mansion, Wong Nai Chung Road</name_en>
+    <lat>22.272085332091</lat>
+    <long>114.18455363053</long>
+    <name_sc>雅谷大厦, 黄泥涌道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>002550</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>跑馬地 (下)</name_tc>
+    <name_en>Happy Valley (Lower)</name_en>
+    <lat>22.270337792091</lat>
+    <long>114.18483108053</long>
+    <name_sc>跑马地 (下)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>002490</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>奕蔭街, 成和道</name_tc>
+    <name_en>Yik Yam Street, Sing Woo Road</name_en>
+    <lat>22.269795072091</lat>
+    <long>114.18484684053</long>
+    <name_sc>奕荫街, 成和道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>002491</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>昇平樓, 成和道</name_tc>
+    <name_en>Shing Ping Mansion, Sing Woo Road</name_en>
+    <lat>22.267818852091</lat>
+    <long>114.18685370053</long>
+    <name_sc>升平楼, 成和道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>002957</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>箕璉坊, 藍塘道</name_tc>
+    <name_en>Green Lane, Blue Pool Road</name_en>
+    <lat>22.265161372091</lat>
+    <long>114.18879506053</long>
+    <name_sc>箕琏坊, 蓝塘道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>002958</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>金碧別墅, 藍塘道</name_tc>
+    <name_en>Villa Dorada, Blue Pool Road</name_en>
+    <lat>22.264094382091</lat>
+    <long>114.19000349053</long>
+    <name_sc>金碧別墅, 蓝塘道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>002959</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>千葉居, 藍塘道</name_tc>
+    <name_en>Billion Terrace, Blue Pool Road</name_en>
+    <lat>22.263235322091</lat>
+    <long>114.18948828053</long>
+    <name_sc>千叶居, 蓝塘道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>36</seq>
+    <stop>002972</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>跑馬地 (上), 大坑道</name_tc>
+    <name_en>Happy Valley (Upper), Tai Hang Road</name_en>
+    <lat>22.263240892091</lat>
+    <long>114.18588277053</long>
+    <name_sc>跑马地 (上), 大坑道</name_sc>
+  </Station>
+</Route>

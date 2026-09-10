@@ -1,0 +1,234 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_22O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003519</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>啟德郵輪碼頭</name_tc>
+    <name_en>Kai Tak Cruise Terminal</name_en>
+    <lat>22.306345962091</lat>
+    <long>114.21319488053</long>
+    <name_sc>启德邮轮码头</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003790</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>承景街, 承豐道</name_tc>
+    <name_en>Shing King Street, Shing Fung Road</name_en>
+    <lat>22.309903852091</lat>
+    <long>114.20979377053</long>
+    <name_sc>承景街, 承丰道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003520</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>承豐道</name_tc>
+    <name_en>Shing Fung Road</name_en>
+    <lat>22.311739462091</lat>
+    <long>114.20778315053</long>
+    <name_sc>承丰道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>003521</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港兒童醫院, 承昌道</name_tc>
+    <name_en>Hong Kong Children's Hospital, Shing Cheong Road</name_en>
+    <lat>22.315803942091</lat>
+    <long>114.20988562053</long>
+    <name_sc>香港儿童医院, 承昌道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001649</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>常悅道, 宏照道</name_tc>
+    <name_en>Sheung Yuet Road, Wang Chiu Road</name_en>
+    <lat>22.321241952091</lat>
+    <long>114.20897841053</long>
+    <name_sc>常悅道, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001607</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>臨華街, 宏照道</name_tc>
+    <name_en>Lam Wah Street, Wang Chiu Road</name_en>
+    <lat>22.322591022091</lat>
+    <long>114.20883070053</long>
+    <name_sc>临华街, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001608</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍灣運動場, 宏照道</name_tc>
+    <name_en>Kowloon Bay Sports Ground, Wang Chiu Road</name_en>
+    <lat>22.326599152091</lat>
+    <long>114.20842271053</long>
+    <name_sc>九龙湾运动场, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001645</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>麗晶花園第 18 座, 宏照道</name_tc>
+    <name_en>Block 18 Richland Gardens, Wang Chiu Road</name_en>
+    <lat>22.329777772091</lat>
+    <long>114.20810420053</long>
+    <name_sc>丽晶花园第 18 座, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001609</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>麗晶花園第 13 座, 宏照道</name_tc>
+    <name_en>Block 13 Richland Gardens, Wang Chiu Road</name_en>
+    <lat>22.330826612091</lat>
+    <long>114.20684023053</long>
+    <name_sc>丽晶花园第 13 座, 宏照道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003505</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>沐虹街, 承啟道</name_tc>
+    <name_en>Muk Hung Street, Shing Kai Road</name_en>
+    <lat>22.332201092091</lat>
+    <long>114.20465053053</long>
+    <name_sc>沐虹街, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001576</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>譽港灣, 太子道東</name_tc>
+    <name_en>The Latitude, Prince Edward Road East</name_en>
+    <lat>22.332077002091</lat>
+    <long>114.19680000053</long>
+    <name_sc>誉港湾, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001577</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富豪東方酒店, 太子道東</name_tc>
+    <name_en>Regal Oriental Hotel, Prince Edward Road East</name_en>
+    <lat>22.327146622091</lat>
+    <long>114.19053280053</long>
+    <name_sc>富豪东方酒店, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003522</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>侯王道, 太子道西</name_tc>
+    <name_en>Hau Wong Road, Prince Edward Road West</name_en>
+    <lat>22.327374722091</lat>
+    <long>114.18856947053</long>
+    <name_sc>侯王道, 太子道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003012</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>喇沙利道, 太子道西</name_tc>
+    <name_en>La Salle Road, Prince Edward Road West</name_en>
+    <lat>22.326509252091</lat>
+    <long>114.18310233053</long>
+    <name_sc>喇沙利道, 太子道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003523</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>喇沙書院, 喇沙利道</name_tc>
+    <name_en>La Salle College, La Salle Road</name_en>
+    <lat>22.328488192091</lat>
+    <long>114.18189744053</long>
+    <name_sc>喇沙书院, 喇沙利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>003525</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>牛津道, 蘭開夏道</name_tc>
+    <name_en>Oxford Road, Lancashire Road</name_en>
+    <lat>22.330194652091</lat>
+    <long>114.18143064053</long>
+    <name_sc>牛津道, 兰开夏道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>001619</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>基督中心堂, 窩打老道</name_tc>
+    <name_en>Christian Central Church, Waterloo Road</name_en>
+    <lat>22.331951342091</lat>
+    <long>114.17864036053</long>
+    <name_sc>基督中心堂, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001620</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍塘官立小學, 窩打老道</name_tc>
+    <name_en>Kowloon Tong Government Primary School, Waterloo Road</name_en>
+    <lat>22.335892832091</lat>
+    <long>114.17886262053</long>
+    <name_sc>九龙塘官立小学, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>003526</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>多實街</name_tc>
+    <name_en>Dorset Crescent</name_en>
+    <lat>22.338919462091</lat>
+    <long>114.17762036053</long>
+    <name_sc>多实街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001457</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>根德道, 歌和老街</name_tc>
+    <name_en>Kent Road, Cornwall Street</name_en>
+    <lat>22.340030252091</lat>
+    <long>114.17664627053</long>
+    <name_sc>根德道, 歌和老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>003065</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>又一城</name_tc>
+    <name_en>Festival Walk</name_en>
+    <lat>22.336638782091</lat>
+    <long>114.17521292053</long>
+    <name_sc>又一城</name_sc>
+  </Station>
+</Route>

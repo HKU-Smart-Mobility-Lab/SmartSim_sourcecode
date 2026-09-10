@@ -1,0 +1,366 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_952PO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003484</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>掃管笏</name_tc>
+    <name_en>So Kwun Wat</name_en>
+    <lat>22.371838802091</lat>
+    <long>114.00360027053</long>
+    <name_sc>扫管笏</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003543</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>掃管笏路 88 號, 掃管笏路</name_tc>
+    <name_en>88 So Kwun Wat Road, So Kwun Wat Road</name_en>
+    <lat>22.374301082091</lat>
+    <long>114.00222662053</long>
+    <name_sc>扫管笏路 88 号, 扫管笏路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003485</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>星堤, 掃管笏路</name_tc>
+    <name_en>Avignon, So Kwun Wat Road</name_en>
+    <lat>22.375540622091</lat>
+    <long>113.99951058053</long>
+    <name_sc>星堤, 扫管笏路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>003486</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>管翠路, 掃管笏路</name_tc>
+    <name_en>Kwun Chui Road, So Kwun Wat Road</name_en>
+    <lat>22.374961652091</lat>
+    <long>113.99752248053</long>
+    <name_sc>管翠路, 扫管笏路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>003487</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>愛琴海岸, 掃管笏路</name_tc>
+    <name_en>Aegean Coast, So Kwun Wat Road</name_en>
+    <lat>22.371349122091</lat>
+    <long>113.99523908053</long>
+    <name_sc>爱琴海岸, 扫管笏路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001913</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>置樂花園</name_tc>
+    <name_en>Chi Lok Fa Yuen</name_en>
+    <lat>22.386980222091</lat>
+    <long>113.97907948053</long>
+    <name_sc>置乐花园</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002031</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>恒豐園, 青山公路</name_tc>
+    <name_en>Harvest Garden, Castle Peak Road</name_en>
+    <lat>22.385143202091</lat>
+    <long>113.98101312053</long>
+    <name_sc>恒丰园, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001885</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>三聖邨, 青山公路</name_tc>
+    <name_en>Sam Shing Estate, Castle Peak Road</name_en>
+    <lat>22.381796872091</lat>
+    <long>113.97878411053</long>
+    <name_sc>三圣邨, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001886</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>青山灣, 青山公路</name_tc>
+    <name_en>Castle Peak Beach, Castle Peak Road</name_en>
+    <lat>22.378968672091</lat>
+    <long>113.98070427053</long>
+    <name_sc>青山湾, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001887</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海景花園, 青山公路</name_tc>
+    <name_en>Seaview Garden, Castle Peak Road</name_en>
+    <lat>22.377714962091</lat>
+    <long>113.98373810053</long>
+    <name_sc>海景花园, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001888</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>咖啡灣, 青山公路</name_tc>
+    <name_en>Cafeteria Beach, Castle Peak Road</name_en>
+    <lat>22.375547652091</lat>
+    <long>113.98612562053</long>
+    <name_sc>咖啡湾, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001889</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃金泳灘, 青山公路</name_tc>
+    <name_en>Golden Beach, Castle Peak Road</name_en>
+    <lat>22.373768332091</lat>
+    <long>113.99066569053</long>
+    <name_sc>黄金泳滩, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001890</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港黃金海岸, 青山公路</name_tc>
+    <name_en>Hong Kong Gold Coast, Castle Peak Road</name_en>
+    <lat>22.371958012091</lat>
+    <long>113.99360308053</long>
+    <name_sc>香港黄金海岸, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001891</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>嘉和里村, 青山公路</name_tc>
+    <name_en>Kar Wo Lei Tsuen, Castle Peak Road</name_en>
+    <lat>22.369464482091</lat>
+    <long>113.99535738053</long>
+    <name_sc>嘉和里村, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001892</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>小秀村, 青山公路</name_tc>
+    <name_en>Siu Sau Tsuen, Castle Peak Road</name_en>
+    <lat>22.368120842091</lat>
+    <long>113.99915158053</long>
+    <name_sc>小秀村, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002048</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>愛琴灣, 青山公路</name_tc>
+    <name_en>The Aegean, Castle Peak Road</name_en>
+    <lat>22.366255022091</lat>
+    <long>114.00334253053</long>
+    <name_sc>爱琴湾, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002049</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>小欖新村, 青山公路</name_tc>
+    <name_en>Siu Lam San Tsuen, Castle Peak Road</name_en>
+    <lat>22.366366032091</lat>
+    <long>114.00640610053</long>
+    <name_sc>小榄新村, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>001893</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>小欖村, 青山公路</name_tc>
+    <name_en>Siu Lam Tsuen, Castle Peak Road</name_en>
+    <lat>22.366295772091</lat>
+    <long>114.01120932053</long>
+    <name_sc>小榄村, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>001894</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>澄麗路, 青山公路</name_tc>
+    <name_en>Ching Lai Road, Castle Peak Road</name_en>
+    <lat>22.364976592091</lat>
+    <long>114.01332304053</long>
+    <name_sc>澄丽路, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002050</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大欖涌, 青山公路</name_tc>
+    <name_en>Tai Lam Chung, Castle Peak Road</name_en>
+    <lat>22.362195442091</lat>
+    <long>114.01902937053</long>
+    <name_sc>大榄涌, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>003363</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>屯門公路巴士轉乘站, 青山公路</name_tc>
+    <name_en>Tuen Mun Road Bus-Bus Interchange, Castle Peak Road</name_en>
+    <lat>22.362673552091</lat>
+    <long>114.01583572053</long>
+    <name_sc>屯门公路巴士转乘站, 青山公路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001027</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環 (港澳碼頭)</name_tc>
+    <name_en>Central (Macau Ferry)</name_en>
+    <lat>22.288274152091</lat>
+    <long>114.15042248053</long>
+    <name_sc>中环 (港澳码头)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>001029</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海港政府大樓, 統一碼頭道</name_tc>
+    <name_en>Harbour Building, Pier Road</name_en>
+    <lat>22.286703242091</lat>
+    <long>114.15535823053</long>
+    <name_sc>海港政府大楼, 统一码头道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>001031</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大會堂, 干諾道中</name_tc>
+    <name_en>City Hall, Connaught Road Central</name_en>
+    <lat>22.281868122091</lat>
+    <long>114.16153245053</long>
+    <name_sc>大会堂, 干诺道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>001174</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>力寶中心, 紅棉路</name_tc>
+    <name_en>Lippo Centre, Cotton Tree Drive</name_en>
+    <lat>22.279675002091</lat>
+    <long>114.16307119053</long>
+    <name_sc>力宝中心, 红棉路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>002427</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>軍器廠街, 軒尼詩道</name_tc>
+    <name_en>Arsenal Street, Hennessy Road</name_en>
+    <lat>22.277848662091</lat>
+    <long>114.16894462053</long>
+    <name_sc>军器厂街, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>002432</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>菲林明道, 軒尼詩道</name_tc>
+    <name_en>Fleming Road, Hennessy Road</name_en>
+    <lat>22.277753192091</lat>
+    <long>114.17369502053</long>
+    <name_sc>菲林明道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>002435</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>杜老誌道, 軒尼詩道</name_tc>
+    <name_en>Tonnochy Road, Hennessy Road</name_en>
+    <lat>22.278720922091</lat>
+    <long>114.17909682053</long>
+    <name_sc>杜老志道, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>002437</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>灣仔消防局, 軒尼詩道</name_tc>
+    <name_en>Wan Chai Fire Station, Hennessy Road</name_en>
+    <lat>22.279686862091</lat>
+    <long>114.18178779053</long>
+    <name_sc>湾仔消防局, 轩尼诗道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>002555</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>百德新街, 怡和街</name_tc>
+    <name_en>Paterson Street, Yee Wo Street</name_en>
+    <lat>22.279935442091</lat>
+    <long>114.18558549053</long>
+    <name_sc>百德新街, 怡和街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>002535</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖保祿醫院, 銅鑼灣道</name_tc>
+    <name_en>St. Paul's Hospital, Tung Lo Wan Road</name_en>
+    <lat>22.278919992091</lat>
+    <long>114.18806171053</long>
+    <name_sc>圣保禄医院, 铜锣湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>002536</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>銅鑼灣 (摩頓台)</name_tc>
+    <name_en>Causeway Bay (Moreton Terrace)</name_en>
+    <lat>22.278739572091</lat>
+    <long>114.18998843053</long>
+    <name_sc>铜锣湾 (摩顿台)</name_sc>
+  </Station>
+</Route>

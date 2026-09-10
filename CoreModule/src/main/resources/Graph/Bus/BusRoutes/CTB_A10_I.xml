@@ -1,0 +1,520 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_A10I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001837</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>機場 (地面運輸中心)</name_tc>
+    <name_en>Airport (Ground Transportation Centre)</name_en>
+    <lat>22.314155382091</lat>
+    <long>113.93690708053</long>
+    <name_sc>机场 (地面运输中心)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001854</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>青嶼幹線巴士轉乘站</name_tc>
+    <name_en>Lantau Link Bus-Bus Interchange</name_en>
+    <lat>22.339339292091</lat>
+    <long>114.04211697053</long>
+    <name_sc>青屿干线巴士转乘站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001191</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>高樂花園, 干諾道西</name_tc>
+    <name_en>Connaught Garden, Connaught Road West</name_en>
+    <lat>22.288542812091</lat>
+    <long>114.14171663053</long>
+    <name_sc>高乐花园, 干诺道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001132</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>朝光街, 皇后大道西</name_tc>
+    <name_en>Chiu Kwong Street, Queen's Road West</name_en>
+    <lat>22.286757962091</lat>
+    <long>114.13975003053</long>
+    <name_sc>朝光街, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001133</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>石塘咀市政大廈, 皇后大道西</name_tc>
+    <name_en>Shek Tong Tsui Complex, Queen's Road West</name_en>
+    <lat>22.285969012091</lat>
+    <long>114.13561606053</long>
+    <name_sc>石塘咀市政大厦, 皇后大道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001002</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西寶城, 卑路乍街</name_tc>
+    <name_en>The Westwood, Belcher's Street</name_en>
+    <lat>22.286057592091</lat>
+    <long>114.13262448053</long>
+    <name_sc>西宝城, 卑路乍街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001003</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>山市街, 卑路乍街</name_tc>
+    <name_en>Sands Street, Belcher's Street</name_en>
+    <lat>22.283632272091</lat>
+    <long>114.13063421053</long>
+    <name_sc>山市街, 卑路乍街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001004</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北街, 卑路乍街</name_tc>
+    <name_en>North Street, Belcher's Street</name_en>
+    <lat>22.282646942091</lat>
+    <long>114.12866820053</long>
+    <name_sc>北街, 卑路乍街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001005</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聯邦新樓, 卑路乍街</name_tc>
+    <name_en>Luen Bong Apartment, Belcher's Street</name_en>
+    <lat>22.282463392091</lat>
+    <long>114.12760792053</long>
+    <name_sc>联邦新楼, 卑路乍街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001164</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>加惠民道, 域多利道</name_tc>
+    <name_en>Ka Wai Man Road, Victoria Road</name_en>
+    <lat>22.282072692091</lat>
+    <long>114.12493465053</long>
+    <name_sc>加惠民道, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001165</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西寧閣, 域多利道</name_tc>
+    <name_en>Serene Court, Victoria Road</name_en>
+    <lat>22.281063612091</lat>
+    <long>114.12080737053</long>
+    <name_sc>西宁阁, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>001166</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>港島西廢物轉運站, 域多利道</name_tc>
+    <name_en>Island West Transfer Station, Victoria Road</name_en>
+    <lat>22.280253272091</lat>
+    <long>114.11868249053</long>
+    <name_sc>港岛西废物转运站, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001167</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>明愛賽馬會宿舍, 域多利道</name_tc>
+    <name_en>Caritas Jockey Club Hostel, Victoria Road</name_en>
+    <lat>22.278603752091</lat>
+    <long>114.11778908053</long>
+    <name_sc>明爱赛马会宿舍, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>001168</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>摩星嶺徑, 域多利道</name_tc>
+    <name_en>Mount Davis Path, Victoria Road</name_en>
+    <lat>22.275760642091</lat>
+    <long>114.11752426053</long>
+    <name_sc>摩星岭径, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002691</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>域多利道, 摩星嶺道</name_tc>
+    <name_en>Victoria Road, Mount Davis Road</name_en>
+    <lat>22.273633972091</lat>
+    <long>114.11914747053</long>
+    <name_sc>域多利道, 摩星岭道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002689</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>翠海別墅, 摩星嶺道</name_tc>
+    <name_en>Cape Mansions, Mount Davis Road</name_en>
+    <lat>22.272927072091</lat>
+    <long>114.12088768053</long>
+    <name_sc>翠海別墅, 摩星岭道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002687</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖嘉勒女書院, 摩星嶺道</name_tc>
+    <name_en>St. Clare's Girls' School, Mount Davis Road</name_en>
+    <lat>22.272498472091</lat>
+    <long>114.12187561053</long>
+    <name_sc>圣嘉勒女书院, 摩星岭道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002684</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>怡林閣, 摩星嶺道</name_tc>
+    <name_en>Greenery Garden, Mount Davis Road</name_en>
+    <lat>22.274853452091</lat>
+    <long>114.12835904053</long>
+    <name_sc>怡林阁, 摩星岭道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002682</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>安利別墅, 摩星嶺道</name_tc>
+    <name_en>On Lee, Mount Davis Road</name_en>
+    <lat>22.275739162091</lat>
+    <long>114.12931552053</long>
+    <name_sc>安利別墅, 摩星岭道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>002234</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港華人基督教聯會薄扶林道墳場, 薄扶林道</name_tc>
+    <name_en>HKCCCU Pok Fu Lam Road Cemetery, Pok Fu Lam Road</name_en>
+    <lat>22.273395592091</lat>
+    <long>114.13030688053</long>
+    <name_sc>香港华人基督教联会薄扶林道坟场, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>002236</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>瑪麗醫院, 薄扶林道</name_tc>
+    <name_en>Queen Mary Hospital, Pok Fu Lam Road</name_en>
+    <lat>22.269871512091</lat>
+    <long>114.13046423053</long>
+    <name_sc>玛丽医院, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>002237</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>心光學校, 薄扶林道</name_tc>
+    <name_en>Ebenezer School, Pok Fu Lam Road</name_en>
+    <lat>22.266653792091</lat>
+    <long>114.13277936053</long>
+    <name_sc>心光学校, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>002238</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>明德村, 薄扶林道</name_tc>
+    <name_en>Middleton Towers, Pok Fu Lam Road</name_en>
+    <lat>22.264310562091</lat>
+    <long>114.13374006053</long>
+    <name_sc>明德村, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>002239</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>薄扶林水塘道, 薄扶林道</name_tc>
+    <name_en>Pok Fu Lam Reservoir Road, Pok Fu Lam Road</name_en>
+    <lat>22.262572552091</lat>
+    <long>114.13555996053</long>
+    <name_sc>薄扶林水塘道, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>002240</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>薄扶林村, 薄扶林道</name_tc>
+    <name_en>Pok Fu Lam Village, Pok Fu Lam Road</name_en>
+    <lat>22.260617742091</lat>
+    <long>114.13650277053</long>
+    <name_sc>薄扶林村, 薄扶林道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>002188</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富明苑, 置富道</name_tc>
+    <name_en>Fu Ming Yuen, Chi Fu Road</name_en>
+    <lat>22.259047752091</lat>
+    <long>114.13793962053</long>
+    <name_sc>富明苑, 置富道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>002189</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富仁苑, 置富道</name_tc>
+    <name_en>Fu Yan Yuen, Chi Fu Road</name_en>
+    <lat>22.257086322091</lat>
+    <long>114.13985908053</long>
+    <name_sc>富仁苑, 置富道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>002190</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>雅緻洋房, 置富道</name_tc>
+    <name_en>Yar Chee Villas, Chi Fu Road</name_en>
+    <lat>22.255219652091</lat>
+    <long>114.13987808053</long>
+    <name_sc>雅致洋房, 置富道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>002328</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>薄扶林消防局, 域多利道</name_tc>
+    <name_en>Pok Fu Lam Fire Station, Victoria Road</name_en>
+    <lat>22.253384012091</lat>
+    <long>114.13827310053</long>
+    <name_sc>薄扶林消防局, 域多利道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>002338</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>華富 (北)</name_tc>
+    <name_en>Wah Fu (North)</name_en>
+    <lat>22.253571802091</lat>
+    <long>114.13739086053</long>
+    <name_sc>华富 (北)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>002339</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>華富邨華生樓, 華富道</name_tc>
+    <name_en>Wah Sang House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.252877362091</lat>
+    <long>114.13596269053</long>
+    <name_sc>华富邨华生楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>002340</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>華富邨華泰樓, 華富道</name_tc>
+    <name_en>Wah Tai House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.251814702091</lat>
+    <long>114.13621962053</long>
+    <name_sc>华富邨华泰楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>34</seq>
+    <stop>002342</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>華富邨華安樓, 華富道</name_tc>
+    <name_en>Wah On House Wah Fu Estate, Wah Fu Road</name_en>
+    <lat>22.251818402091</lat>
+    <long>114.13866375053</long>
+    <name_sc>华富邨华安楼, 华富道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>35</seq>
+    <stop>002388</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>田灣街, 石排灣道</name_tc>
+    <name_en>Tin Wan Street, Shek Pai Wan Road</name_en>
+    <lat>22.248937592091</lat>
+    <long>114.14912956053</long>
+    <name_sc>田湾街, 石排湾道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>36</seq>
+    <stop>002363</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港仔</name_tc>
+    <name_en>Aberdeen</name_en>
+    <lat>22.247404462091</lat>
+    <long>114.15549585053</long>
+    <name_sc>香港仔</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>37</seq>
+    <stop>002159</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>業漁大廈, 香港仔大道</name_tc>
+    <name_en>Yip Yee Mansion, Aberdeen Main Road</name_en>
+    <lat>22.247578892091</lat>
+    <long>114.15849066053</long>
+    <name_sc>业渔大厦, 香港仔大道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>38</seq>
+    <stop>002213</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港真光書院, 利東邨道</name_tc>
+    <name_en>Hong Kong True Light College, Lei Tung Estate Road</name_en>
+    <lat>22.241680522091</lat>
+    <long>114.15792123053</long>
+    <name_sc>香港真光书院, 利东邨道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>39</seq>
+    <stop>002210</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>利東邨東興樓, 利東邨道</name_tc>
+    <name_en>Tung Hing House Lei Tung Estate, Lei Tung Estate Road</name_en>
+    <lat>22.240572052091</lat>
+    <long>114.15491479053</long>
+    <name_sc>利东邨东兴楼, 利东邨道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>40</seq>
+    <stop>002211</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>利東街市, 利東邨道</name_tc>
+    <name_en>Lei Tung Market, Lei Tung Estate Road</name_en>
+    <lat>22.241479512091</lat>
+    <long>114.15483183053</long>
+    <name_sc>利东街市, 利东邨道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>41</seq>
+    <stop>002167</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>鴨脷洲徑, 鴨脷洲橋道</name_tc>
+    <name_en>Ap Lei Chau Drive, Ap Lei Chau Bridge Road</name_en>
+    <lat>22.243437112091</lat>
+    <long>114.15652985053</long>
+    <name_sc>鸭脷洲径, 鸭脷洲桥道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>42</seq>
+    <stop>002168</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>利枝道, 鴨脷洲橋道</name_tc>
+    <name_en>Lee Chi Road, Ap Lei Chau Bridge Road</name_en>
+    <lat>22.243012942091</lat>
+    <long>114.15500259053</long>
+    <name_sc>利枝道, 鸭脷洲桥道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>43</seq>
+    <stop>002169</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>御庭園, 鴨脷洲橋道</name_tc>
+    <name_en>The Oasis, Ap Lei Chau Bridge Road</name_en>
+    <lat>22.244095462091</lat>
+    <long>114.14969945053</long>
+    <name_sc>御庭园, 鸭脷洲桥道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>44</seq>
+    <stop>002936</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海怡半島怡韻閣, 海怡路</name_tc>
+    <name_en>Yee Wan Court South Horizons, South Horizon Drive</name_en>
+    <lat>22.243391432091</lat>
+    <long>114.14632115053</long>
+    <name_sc>海怡半岛怡韵阁, 海怡路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>45</seq>
+    <stop>002263</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>海怡半島海韻閣, 海怡路</name_tc>
+    <name_en>Hoi Wan Court South Horizons, South Horizon Drive</name_en>
+    <lat>22.244439312091</lat>
+    <long>114.14732855053</long>
+    <name_sc>海怡半岛海韵阁, 海怡路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>46</seq>
+    <stop>002171</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>鴨脷洲邨, 鴨脷洲橋道</name_tc>
+    <name_en>Ap Lei Chau Estate, Ap Lei Chau Bridge Road</name_en>
+    <lat>22.244050472091</lat>
+    <long>114.15065886053</long>
+    <name_sc>鸭脷洲邨, 鸭脷洲桥道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>47</seq>
+    <stop>002202</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>鴨脷洲 (利樂街)</name_tc>
+    <name_en>Ap Lei Chau (Lee Lok Street)</name_en>
+    <lat>22.237456962091</lat>
+    <long>114.15333495053</long>
+    <name_sc>鸭脷洲 (利乐街)</name_sc>
+  </Station>
+</Route>

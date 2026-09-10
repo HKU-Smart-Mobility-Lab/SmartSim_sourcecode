@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_20">
+  <Station>
+    <seq>1</seq>
+    <stopId>221</stopId>
+    <stopName_c>大澳</stopName_c>
+    <stopName_s>大澳</stopName_s>
+    <stopName_e>Tai O</stopName_e>
+    <stopLocation_c>大澳道</stopLocation_c>
+    <stopLocation_s>大澳道</stopLocation_s>
+    <stopLocation_e>Tai O Road</stopLocation_e>
+    <lat>22.25278300</lat>
+    <lng>113.86216000</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>222</stopId>
+    <stopName_c>龍田邨</stopName_c>
+    <stopName_s>龙田邨</stopName_s>
+    <stopName_e>Lung Tin Estate</stopName_e>
+    <stopLocation_c>大澳道</stopLocation_c>
+    <stopLocation_s>大澳道</stopLocation_s>
+    <stopLocation_e>Tai O Road</stopLocation_e>
+    <lat>22.25252100</lat>
+    <lng>113.86500500</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>224</stopId>
+    <stopName_c>坑尾</stopName_c>
+    <stopName_s>坑尾</stopName_s>
+    <stopName_e>Hang Mei</stopName_e>
+    <stopLocation_c>大澳道</stopLocation_c>
+    <stopLocation_s>大澳道</stopLocation_s>
+    <stopLocation_e>Tai O Road</stopLocation_e>
+    <lat>22.25083200</lat>
+    <lng>113.86930600</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>225</stopId>
+    <stopName_c>靈隱寺</stopName_c>
+    <stopName_s>灵隐寺</stopName_s>
+    <stopName_e>Ling Yan Monastery</stopName_e>
+    <stopLocation_c>大澳道</stopLocation_c>
+    <stopLocation_s>大澳道</stopLocation_s>
+    <stopLocation_e>Tai O Road</stopLocation_e>
+    <lat>22.24428700</lat>
+    <lng>113.87510700</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>226</stopId>
+    <stopName_c>新鳳村</stopName_c>
+    <stopName_s>新凤村</stopName_s>
+    <stopName_e>Sun Fung Tsuen</stopName_e>
+    <stopLocation_c>大澳道</stopLocation_c>
+    <stopLocation_s>大澳道</stopLocation_s>
+    <stopLocation_e>Tai O Road</stopLocation_e>
+    <lat>22.24390000</lat>
+    <lng>113.87700600</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>227</stopId>
+    <stopName_c>羌山管理站</stopName_c>
+    <stopName_s>羌山管理站</stopName_s>
+    <stopName_e>Keung Shan Management Centre</stopName_e>
+    <stopLocation_c>大澳道</stopLocation_c>
+    <stopLocation_s>大澳道</stopLocation_s>
+    <stopLocation_e>Tai O Road</stopLocation_e>
+    <lat>22.24218200</lat>
+    <lng>113.87905100</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>228</stopId>
+    <stopName_c>龍仔</stopName_c>
+    <stopName_s>龙仔</stopName_s>
+    <stopName_e>Lung Chai</stopName_e>
+    <stopLocation_c>大澳道</stopLocation_c>
+    <stopLocation_s>大澳道</stopLocation_s>
+    <stopLocation_e>Tai O Road</stopLocation_e>
+    <lat>22.24137000</lat>
+    <lng>113.88139200</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>229</stopId>
+    <stopName_c>成輝果園</stopName_c>
+    <stopName_s>成辉果园</stopName_s>
+    <stopName_e>Shing Fai Orchard</stopName_e>
+    <stopLocation_c>姜山道</stopLocation_c>
+    <stopLocation_s>姜山道</stopLocation_s>
+    <stopLocation_e>Keung Shan Road</stopLocation_e>
+    <lat>22.24400100</lat>
+    <lng>113.88399500</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>230</stopId>
+    <stopName_c>三緣精舍</stopName_c>
+    <stopName_s>三缘精舍</stopName_s>
+    <stopName_e>Sam Yuen Ching Shea</stopName_e>
+    <stopLocation_c>姜山道</stopLocation_c>
+    <stopLocation_s>姜山道</stopLocation_s>
+    <stopLocation_e>Keung Shan Road</stopLocation_e>
+    <lat>22.24671100</lat>
+    <lng>113.88596800</lng>
+  </Station>
+  <Station>
+    <seq>10</seq>
+    <stopId>232</stopId>
+    <stopName_c>法華苑</stopName_c>
+    <stopName_s>法华苑</stopName_s>
+    <stopName_e>Fat Hwa Yuen</stopName_e>
+    <stopLocation_c>姜山道</stopLocation_c>
+    <stopLocation_s>姜山道</stopLocation_s>
+    <stopLocation_e>Keung Shan Road</stopLocation_e>
+    <lat>22.24622100</lat>
+    <lng>113.88887200</lng>
+  </Station>
+  <Station>
+    <seq>11</seq>
+    <stopId>233</stopId>
+    <stopName_c>深屈道</stopName_c>
+    <stopName_s>深屈道</stopName_s>
+    <stopName_e>Sham Wat Road</stopName_e>
+    <stopLocation_c>深屈道</stopLocation_c>
+    <stopLocation_s>深屈道</stopLocation_s>
+    <stopLocation_e>Sham Wat Road</stopLocation_e>
+    <lat>22.24459200</lat>
+    <lng>113.89187900</lng>
+  </Station>
+  <Station>
+    <seq>12</seq>
+    <stopId>59</stopId>
+    <stopName_c>山海亭</stopName_c>
+    <stopName_s>山海亭</stopName_s>
+    <stopName_e>San Hoi Ting</stopName_e>
+    <stopLocation_c>深屈道</stopLocation_c>
+    <stopLocation_s>深屈道</stopLocation_s>
+    <stopLocation_e>Sham Wat Road</stopLocation_e>
+    <lat>22.24947700</lat>
+    <lng>113.89305300</lng>
+  </Station>
+  <Station>
+    <seq>13</seq>
+    <stopId>60</stopId>
+    <stopName_c>昂坪市集</stopName_c>
+    <stopName_s>昂坪市集</stopName_s>
+    <stopName_e>Ngong Ping Village</stopName_e>
+    <stopLocation_c>昂坪道</stopLocation_c>
+    <stopLocation_s>昂坪道</stopLocation_s>
+    <stopLocation_e>Ngong Ping Road</stopLocation_e>
+    <lat>22.25546100</lat>
+    <lng>113.90398100</lng>
+  </Station>
+  <Station>
+    <seq>14</seq>
+    <stopId>62</stopId>
+    <stopName_c>昂坪</stopName_c>
+    <stopName_s>昂坪</stopName_s>
+    <stopName_e>Ngong Ping</stopName_e>
+    <stopLocation_c>寶昂路</stopLocation_c>
+    <stopLocation_s>宝昂路</stopLocation_s>
+    <stopLocation_e>Po Ngong Road</stopLocation_e>
+    <lat>22.25561200</lat>
+    <lng>113.90286200</lng>
+  </Station>
+</Route>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration monitorInterval="60">
+
+	<Appenders>
+		<Console name="stdout" target="SYSTEM_OUT">
+			<PatternLayout pattern="%d{ISO8601} %5p %C{1}:%L %m%n" />
+			<Filters>
+				<ThresholdFilter level="WARN" onMatch="DENY" onMismatch="ACCEPT" />
+			</Filters>
+		</Console>
+		<Console name="stderr" target="SYSTEM_ERR">
+			<PatternLayout pattern="%d{ISO8601} %5p %C{1}:%L %m%n" />
+			<Filters>
+				<ThresholdFilter level="WARN" onMatch="ACCEPT" />
+			</Filters>
+		</Console>
+		<File name="log" fileName="${sys:smartsim.outputDir:-CoreModule/src/main/resources/Output}/run_improve_matching.log" append="false">
+			<PatternLayout pattern="%d{HH:mm:ss.SSS} %-5level %class{36} %L %M - %msg%xEx%n"/>
+		</File>
+		<File name="MTRStatisticsLog" fileName="${sys:smartsim.outputDir:-CoreModule/src/main/resources/Output}/mtr_statistics.log" append="false">
+			<PatternLayout pattern="%d{HH:mm:ss.SSS} %-5level %class{36} %L %M - %msg%xEx%n"/>
+		</File>
+		<File name="BusStatisticsLog" fileName="${sys:smartsim.outputDir:-CoreModule/src/main/resources/Output}/bus_statistics.log" append="false">
+			<PatternLayout pattern="%d{HH:mm:ss.SSS} %-5level %class{36} %L %M - %msg%xEx%n"/>
+		</File>
+		<File name="SpringBootApplicationLog" fileName="${sys:smartsim.outputDir:-CoreModule/src/main/resources/Output}/SpringBootApplicationLog.log" append="false">
+			<PatternLayout pattern="%d{HH:mm:ss.SSS} %-5level %class{36} %L %M - %msg%xEx%n"/>
+		</File>
+	</Appenders>
+
+	<Loggers>
+		<Root level="error">
+<!--			<AppenderRef ref="stdout" />-->
+<!--			<AppenderRef ref="stderr" />-->
+			<AppenderRef ref="log" />
+		</Root>
+		<Logger name="EntityModule.Facilities.MTRNetwork" level="debug" additivity="false">
+			<AppenderRef ref="MTRStatisticsLog" />
+			<AppenderRef ref="stdout" />
+		</Logger>
+		<Logger name="EntityModule.Facilities.BusNetwork" level="debug" additivity="false">
+			<AppenderRef ref="BusStatisticsLog" />
+			<AppenderRef ref="stdout" />
+		</Logger>
+		<Logger name="GUIModule" level="debug" additivity="false">
+			<AppenderRef ref="SpringBootApplicationLog" />
+			<AppenderRef ref="stdout" />
+		</Logger>
+	</Loggers>
+
+</Configuration>

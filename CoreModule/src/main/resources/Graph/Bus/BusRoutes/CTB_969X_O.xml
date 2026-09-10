@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_969XO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002003</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天水圍市中心</name_tc>
+    <name_en>Tin Shui Wai Town Centre</name_en>
+    <lat>22.458893972091</lat>
+    <long>114.00192243053</long>
+    <name_sc>天水围市中心</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>002062</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天頌苑, 天華路</name_tc>
+    <name_en>Tin Chung Court, Tin Wah Road</name_en>
+    <lat>22.461874322091</lat>
+    <long>113.99991377053</long>
+    <name_sc>天颂苑, 天华路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002063</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天頌苑, 天瑞路</name_tc>
+    <name_en>Tin Chung Court, Tin Shui Road</name_en>
+    <lat>22.460368862091</lat>
+    <long>113.99721464053</long>
+    <name_sc>天颂苑, 天瑞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001991</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天瑞邨, 天瑞路</name_tc>
+    <name_en>Tin Shui Estate, Tin Shui Road</name_en>
+    <lat>22.456389052091</lat>
+    <long>113.99942977053</long>
+    <name_sc>天瑞邨, 天瑞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001992</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天水圍公園, 天瑞路</name_tc>
+    <name_en>Tin Shui Wai Park, Tin Shui Road</name_en>
+    <lat>22.454526502091</lat>
+    <long>114.00295133053</long>
+    <name_sc>天水围公园, 天瑞路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001998</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天耀邨耀盛樓, 天湖路</name_tc>
+    <name_en>Yiu Shing House Tin Yiu Estate, Tin Wu Road</name_en>
+    <lat>22.452288962091</lat>
+    <long>114.00221005053</long>
+    <name_sc>天耀邨耀盛楼, 天湖路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002001</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天耀邨耀民樓, 天耀路</name_tc>
+    <name_en>Yiu Man House Tin Yiu Estate, Tin Yiu Road</name_en>
+    <lat>22.449808912091</lat>
+    <long>114.00296780053</long>
+    <name_sc>天耀邨耀民楼, 天耀路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001946</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天盛苑, 屏廈路</name_tc>
+    <name_en>Tin Shing Court, Ping Ha Road</name_en>
+    <lat>22.446795952091</lat>
+    <long>114.00300851053</long>
+    <name_sc>天盛苑, 屏厦路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001629</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.304233652091</lat>
+    <long>114.15979682053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002423</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>入境事務大樓, 告士打道</name_tc>
+    <name_en>Immigration Tower, Gloucester Road</name_en>
+    <lat>22.279435952091</lat>
+    <long>114.17270317053</long>
+    <name_sc>入境事务大楼, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>002568</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>百德新街, 告士打道</name_tc>
+    <name_en>Paterson Street, Gloucester Road</name_en>
+    <lat>22.282502402091</lat>
+    <long>114.18503389053</long>
+    <name_sc>百德新街, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002475</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>利舞臺廣場, 波斯富街</name_tc>
+    <name_en>Lee Theatre Plaza, Percival Street</name_en>
+    <lat>22.278848092091</lat>
+    <long>114.18319116053</long>
+    <name_sc>利舞台广场, 波斯富街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002458</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>紀利華木球會, 禮頓道</name_tc>
+    <name_en>Craigengower Cricket Club, Leighton Road</name_en>
+    <lat>22.276970692091</lat>
+    <long>114.18220985053</long>
+    <name_sc>纪利华木球会, 礼顿道</name_sc>
+  </Station>
+</Route>

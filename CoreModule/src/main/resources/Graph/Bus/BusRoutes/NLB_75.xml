@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_75">
+  <Station>
+    <seq>1</seq>
+    <stopId>106</stopId>
+    <stopName_c>東涌發展碼頭</stopName_c>
+    <stopName_s>东涌发展码头</stopName_s>
+    <stopName_e>Tung Chung Development Ferry Pier</stopName_e>
+    <stopLocation_c>東涌海濱路</stopLocation_c>
+    <stopLocation_s>东涌海滨路</stopLocation_s>
+    <stopLocation_e>Tung Chung Waterfront Road</stopLocation_e>
+    <lat>22.29384600</lat>
+    <lng>113.94044900</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>78</stopId>
+    <stopName_c>東涌纜車站</stopName_c>
+    <stopName_s>东涌缆车站</stopName_s>
+    <stopName_e>Tung Chung Cable Car Terminal</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28930100</lat>
+    <lng>113.93873300</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>105</stopId>
+    <stopName_c>東涌港鐵站</stopName_c>
+    <stopName_s>东涌港铁站</stopName_s>
+    <stopName_e>Tung Chung MTR Station</stopName_e>
+    <stopLocation_c>達東路</stopLocation_c>
+    <stopLocation_s>达东路</stopLocation_s>
+    <stopLocation_e>Tat Tung Road</stopLocation_e>
+    <lat>22.28961300</lat>
+    <lng>113.94021000</lng>
+  </Station>
+</Route>

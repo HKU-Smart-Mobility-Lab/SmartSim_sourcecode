@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_302O" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001757</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>慈雲山 (北)</name_tc>
+    <name_en>Tsz Wan Shan (North)</name_en>
+    <lat>22.351141972091</lat>
+    <long>114.19806638053</long>
+    <name_sc>慈云山 (北)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>003032</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>慈愛苑愛富閣, 慈雲山道</name_tc>
+    <name_en>Oi Fu House Tsz Oi Court, Tsz Wan Shan Road</name_en>
+    <lat>22.350724002091</lat>
+    <long>114.19943445053</long>
+    <name_sc>慈爱苑爱富阁, 慈云山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>003028</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>慈雲山 (中)</name_tc>
+    <name_en>Tsz Wan Shan (Central)</name_en>
+    <lat>22.348597652091</lat>
+    <long>114.20018681053</long>
+    <name_sc>慈云山 (中)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001702</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>慈正邨正康樓, 慈雲山道</name_tc>
+    <name_en>Ching Hong House Tsz Ching Estate, Tsz Wan Shan Road</name_en>
+    <lat>22.348658942091</lat>
+    <long>114.20301440053</long>
+    <name_sc>慈正邨正康楼, 慈云山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001703</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>德愛中學, 慈雲山道</name_tc>
+    <name_en>Tak Oi Secondary School, Tsz Wan Shan Road</name_en>
+    <lat>22.347405502091</lat>
+    <long>114.20422544053</long>
+    <name_sc>德爱中学, 慈云山道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>003034</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鳳德邨硃鳳樓, 蒲崗村道</name_tc>
+    <name_en>Chu Fung House Fung Tak Estate, Po Kong Village Road</name_en>
+    <lat>22.346037692091</lat>
+    <long>114.20096236053</long>
+    <name_sc>凤德邨朱凤楼, 蒲岗村道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>003035</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鳳鑽苑, 蒲崗村道</name_tc>
+    <name_en>Fung Chuen Court, Po Kong Village Road</name_en>
+    <lat>22.344247902091</lat>
+    <long>114.19894094053</long>
+    <name_sc>凤钻苑, 蒲岗村道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001469</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>鳳德商場, 鳳德道</name_tc>
+    <name_en>Fung Tak Shopping Centre, Fung Tak Road</name_en>
+    <lat>22.343185252091</lat>
+    <long>114.20001329053</long>
+    <name_sc>凤德商场, 凤德道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001708</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>志蓮淨苑, 鳳德道</name_tc>
+    <name_en>Chi Lin Nunnery, Fung Tak Road</name_en>
+    <lat>22.339966572091</lat>
+    <long>114.20453329053</long>
+    <name_sc>志莲净苑, 凤德道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001448</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>彩虹邨金碧樓, 彩虹邨通道</name_tc>
+    <name_en>Kam Pik House Choi Hung Estate, Choi Hung access Road</name_en>
+    <lat>22.335157802091</lat>
+    <long>114.20498066053</long>
+    <name_sc>彩虹邨金碧楼, 彩虹邨通道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001503</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>坪石邨, 太子道東</name_tc>
+    <name_en>Ping Shek Estate, Prince Edward Road East</name_en>
+    <lat>22.333081342091</lat>
+    <long>114.20723458053</long>
+    <name_sc>坪石邨, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>003036</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港輔助警察隊總部, 啟祥道</name_tc>
+    <name_en>HK Auxiliary Police Force Headquarters, Kai Cheung Road</name_en>
+    <lat>22.325209412091</lat>
+    <long>114.20694292053</long>
+    <name_sc>香港辅助警察队总部, 启祥道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001463</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東區海底隧道收費廣場</name_tc>
+    <name_en>Eastern Harbour Crossing Toll Plaza</name_en>
+    <lat>22.300498232091</lat>
+    <long>114.23351297053</long>
+    <name_sc>东区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>002417</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>舊灣仔警署, 告士打道</name_tc>
+    <name_en>Old Wan Chai Police Station, Gloucester Road</name_en>
+    <lat>22.279365262091</lat>
+    <long>114.17502194053</long>
+    <name_sc>旧湾仔警署, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>002421</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>分域街, 告士打道</name_tc>
+    <name_en>Fenwick Street, Gloucester Road</name_en>
+    <lat>22.279171322091</lat>
+    <long>114.17096442053</long>
+    <name_sc>分域街, 告士打道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001074</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>海富中心, 夏慤道</name_tc>
+    <name_en>Admiralty Centre, Harcourt Road</name_en>
+    <lat>22.279523082091</lat>
+    <long>114.16514437053</long>
+    <name_sc>海富中心, 夏悫道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001053</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>滙豐總行大廈, 德輔道中</name_tc>
+    <name_en>HSBC Main Building, Des Voeux Road Central</name_en>
+    <lat>22.280739462091</lat>
+    <long>114.15905007053</long>
+    <name_sc>滙丰总行大厦, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>001055</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>利源東街, 德輔道中</name_tc>
+    <name_en>Li Yuen Street East, Des Voeux Road Central</name_en>
+    <lat>22.283055002091</lat>
+    <long>114.15686516053</long>
+    <name_sc>利源东街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>002735</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>金龍中心, 德輔道中</name_tc>
+    <name_en>Golden Tower, Des Voeux Road Central</name_en>
+    <lat>22.286042042091</lat>
+    <long>114.15348257053</long>
+    <name_sc>金龙中心, 德辅道中</name_sc>
+  </Station>
+</Route>

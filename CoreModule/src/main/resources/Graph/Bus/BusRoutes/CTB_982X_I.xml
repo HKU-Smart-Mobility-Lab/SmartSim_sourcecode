@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_982XI" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>001138</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>金鐘站</name_tc>
+    <name_en>Admiralty Station</name_en>
+    <lat>22.278641252091</lat>
+    <long>114.16563501053</long>
+    <name_sc>金钟站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001054</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>置地廣場, 德輔道中</name_tc>
+    <name_en>The Landmark, Des Voeux Road Central</name_en>
+    <lat>22.281316152091</lat>
+    <long>114.15825054053</long>
+    <name_sc>置地广场, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001184</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>中環街市, 德輔道中</name_tc>
+    <name_en>Central Market, Des Voeux Road Central</name_en>
+    <lat>22.284417902091</lat>
+    <long>114.15575187053</long>
+    <name_sc>中环街市, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001175</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>急庇利街, 德輔道中</name_tc>
+    <name_en>Cleverly Street, Des Voeux Road Central</name_en>
+    <lat>22.286597682091</lat>
+    <long>114.15157623053</long>
+    <name_sc>急庇利街, 德辅道中</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001628</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>西區海底隧道收費廣場</name_tc>
+    <name_en>Western Harbour Crossing Toll Plaza</name_en>
+    <lat>22.305020162091</lat>
+    <long>114.15920401053</long>
+    <name_sc>西区海底隧道收费广场</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001908</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大圍站, 車公廟路</name_tc>
+    <name_en>Tai Wai Station, Che Kung Miu Road</name_en>
+    <lat>22.372602942091</lat>
+    <long>114.18037944053</long>
+    <name_sc>大围站, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001909</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>車公廟, 車公廟路</name_tc>
+    <name_en>Che Kung Temple, Che Kung Miu Road</name_en>
+    <lat>22.374610892091</lat>
+    <long>114.18401355053</long>
+    <name_sc>车公庙, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001910</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>秦石邨, 車公廟路</name_tc>
+    <name_en>Chun Shek Estate, Che Kung Miu Road</name_en>
+    <lat>22.374475262091</lat>
+    <long>114.18663344053</long>
+    <name_sc>秦石邨, 车公庙路</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001928</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>乙明邨,  乙明邨街</name_tc>
+    <name_en>Jat Min Chuen, Jat Min Chuen Street</name_en>
+    <lat>22.376165782091</lat>
+    <long>114.19165496053</long>
+    <name_sc>乙明邨,  乙明邨街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003442</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>博康邨, 逸泰街</name_tc>
+    <name_en>Pok Hong Estate, Yat Tai Street</name_en>
+    <lat>22.376978192091</lat>
+    <long>114.19516872053</long>
+    <name_sc>博康邨, 逸泰街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>003447</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>水泉澳邨城泉樓, 博泉街</name_tc>
+    <name_en>Shing Chuen House Shui Chuen O Estate, Pok Chuen Street</name_en>
+    <lat>22.372683192091</lat>
+    <long>114.19665598053</long>
+    <name_sc>水泉澳邨城泉楼, 博泉街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>003391</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>水泉澳邨</name_tc>
+    <name_en>Shui Chuen O Estate</name_en>
+    <lat>22.374454022091</lat>
+    <long>114.19741724053</long>
+    <name_sc>水泉澳邨</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003613</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>多石街</name_tc>
+    <name_en>To Shek Street</name_en>
+    <lat>22.377453312091</lat>
+    <long>114.20154900053</long>
+    <name_sc>多石街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002052</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>愉翠苑</name_tc>
+    <name_en>Yu Chui Court</name_en>
+    <lat>22.382175142091</lat>
+    <long>114.20517003053</long>
+    <name_sc>愉翠苑</name_sc>
+  </Station>
+</Route>

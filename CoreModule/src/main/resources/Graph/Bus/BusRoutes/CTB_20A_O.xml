@@ -1,0 +1,333 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_20AO" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003549</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>高鐵西九龍站</name_tc>
+    <name_en>HSR West Kowloon Station</name_en>
+    <lat>22.307713022091</lat>
+    <long>114.16452094053</long>
+    <name_sc>高铁西九龙站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>001403</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>柯士甸道, 廣東道</name_tc>
+    <name_en>Austin Road, Canton Road</name_en>
+    <lat>22.301518502091</lat>
+    <long>114.16811772053</long>
+    <name_sc>柯士甸道, 广东道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>001401</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>新港中心, 廣東道</name_tc>
+    <name_en>Silvercord, Canton Road</name_en>
+    <lat>22.297466402091</lat>
+    <long>114.16897955053</long>
+    <name_sc>新港中心, 广东道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001402</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>北京道, 廣東道</name_tc>
+    <name_en>Peking Road, Canton Road</name_en>
+    <lat>22.295743602091</lat>
+    <long>114.16936782053</long>
+    <name_sc>北京道, 广东道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002630</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍公園徑</name_tc>
+    <name_en>Kowloon Park Drive</name_en>
+    <lat>22.295957122091</lat>
+    <long>114.17023938053</long>
+    <name_sc>九龙公园径</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>001399</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>柯士甸站, 廣東道</name_tc>
+    <name_en>Austin Station, Canton Road</name_en>
+    <lat>22.303839682091</lat>
+    <long>114.16770178053</long>
+    <name_sc>柯士甸站, 广东道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>001483</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>上海街, 佐敦道</name_tc>
+    <name_en>Shanghai Street, Jordan Road</name_en>
+    <lat>22.305642122091</lat>
+    <long>114.16884751053</long>
+    <name_sc>上海街, 佐敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>001546</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>南京街, 彌敦道</name_tc>
+    <name_en>Nanking Street, Nathan Road</name_en>
+    <lat>22.306137342091</lat>
+    <long>114.17144709053</long>
+    <name_sc>南京街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>001817</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍中央郵政局, 彌敦道</name_tc>
+    <name_en>Kowloon Central Post Office, Nathan Road</name_en>
+    <lat>22.308834622091</lat>
+    <long>114.17118148053</long>
+    <name_sc>九龙中央邮政局, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>003152</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>文明里, 彌敦道</name_tc>
+    <name_en>Man Ming Lane, Nathan Road</name_en>
+    <lat>22.311453112091</lat>
+    <long>114.17084894053</long>
+    <name_sc>文明里, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001551</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>長沙街, 彌敦道</name_tc>
+    <name_en>Changsha Street, Nathan Road</name_en>
+    <lat>22.315714242091</lat>
+    <long>114.16999996053</long>
+    <name_sc>长沙街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>001553</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>雅蘭中心, 彌敦道</name_tc>
+    <name_en>Grand Plaza, Nathan Road</name_en>
+    <lat>22.317926322091</lat>
+    <long>114.16954519053</long>
+    <name_sc>雅兰中心, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003696</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>快富街, 彌敦道</name_tc>
+    <name_en>Fife Street, Nathan Road</name_en>
+    <lat>22.320124902091</lat>
+    <long>114.16909323053</long>
+    <name_sc>快富街, 弥敦道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>001774</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>基榮小學, 荔枝角道</name_tc>
+    <name_en>Kei Wing Primary School, Lai Chi Kok Road</name_en>
+    <lat>22.322691082091</lat>
+    <long>114.16797085053</long>
+    <name_sc>基荣小学, 荔枝角道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>003693</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>白楊街, 界限街</name_tc>
+    <name_en>Poplar Street, Boundary Street</name_en>
+    <lat>22.326507792091</lat>
+    <long>114.16688202053</long>
+    <name_sc>白杨街, 界限街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>003694</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>警察體育遊樂會, 界限街</name_tc>
+    <name_en>Police Sports and Recreation Club, Boundary Street</name_en>
+    <lat>22.326712972091</lat>
+    <long>114.16986355053</long>
+    <name_sc>警察体育游乐会, 界限街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>003695</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>花墟公園, 界限街</name_tc>
+    <name_en>Fa Hui Park, Boundary Street</name_en>
+    <lat>22.326794862091</lat>
+    <long>114.17318919053</long>
+    <name_sc>花墟公园, 界限街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>003017</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>明愛太子宿舍, 界限街</name_tc>
+    <name_en>Caritas Dormitory Prince Edward, Boundary Street</name_en>
+    <lat>22.326951232091</lat>
+    <long>114.17713847053</long>
+    <name_sc>明爱太子宿舍, 界限街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>003531</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>碧華花園, 界限街</name_tc>
+    <name_en>Beverly Villas, Boundary Street</name_en>
+    <lat>22.327184282091</lat>
+    <long>114.18268195053</long>
+    <name_sc>碧华花园, 界限街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>003019</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>聖德肋撒醫院, 界限街</name_tc>
+    <name_en>St. Teresa's Hospital, Boundary Street</name_en>
+    <lat>22.327312562091</lat>
+    <long>114.18559238053</long>
+    <name_sc>圣德肋撒医院, 界限街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>003532</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>侯王道, 太子道西</name_tc>
+    <name_en>Hau Wong Road, Prince Edward Road West</name_en>
+    <lat>22.327689372091</lat>
+    <long>114.18886001053</long>
+    <name_sc>侯王道, 太子道西</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>001572</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富豪東方酒店, 太子道東</name_tc>
+    <name_en>Regal Oriental Hotel, Prince Edward Road East</name_en>
+    <lat>22.328494832091</lat>
+    <long>114.19184067053</long>
+    <name_sc>富豪东方酒店, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>001573</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>譽港灣, 太子道東</name_tc>
+    <name_en>The Latitude, Prince Edward Road East</name_en>
+    <lat>22.332716012091</lat>
+    <long>114.19630742053</long>
+    <name_sc>誉港湾, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>002976</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>景泰街, 太子道東</name_tc>
+    <name_en>King Tai Street, Prince Edward Road East</name_en>
+    <lat>22.334041842091</lat>
+    <long>114.19883754053</long>
+    <name_sc>景泰街, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>003506</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>工業貿易大樓, 協調道</name_tc>
+    <name_en>Trade and Industry Tower, Concorde Road</name_en>
+    <lat>22.332065062091</lat>
+    <long>114.19804771053</long>
+    <name_sc>工业贸易大楼, 协调道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>003370</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>啟德 (啟晴邨)</name_tc>
+    <name_en>Kai Tak (Kai Ching Estate)</name_en>
+    <lat>22.331936732091</lat>
+    <long>114.20380015053</long>
+    <name_sc>启德 (启晴邨)</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>003537</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德朗邨, 承啟道</name_tc>
+    <name_en>Tak Long Estate, Shing Kai Road</name_en>
+    <lat>22.329424582091</lat>
+    <long>114.20487963053</long>
+    <name_sc>德朗邨, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>003507</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天寰, 沐安街</name_tc>
+    <name_en>Victoria Skye, Muk On Street</name_en>
+    <lat>22.328876902091</lat>
+    <long>114.20198678053</long>
+    <name_sc>天寰, 沐安街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>003504</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天寰, 沐安街</name_tc>
+    <name_en>Victoria Skye, Muk On Street</name_en>
+    <lat>22.328841932091</lat>
+    <long>114.20220607053</long>
+    <name_sc>天寰, 沐安街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>003369</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德朗邨, 承啟道</name_tc>
+    <name_en>Tak Long Estate, Shing Kai Road</name_en>
+    <lat>22.330536462091</lat>
+    <long>114.20469159053</long>
+    <name_sc>德朗邨, 承启道</name_sc>
+  </Station>
+</Route>

@@ -1,0 +1,245 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NWFB_13O" Direction="O">
+  <Station>
+    <co>NWFB</co>
+    <seq>1</seq>
+    <stop>001157</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>金鐘 (添馬街)</name_tc>
+    <name_en>Admiralty (Tamar Street)</name_en>
+    <lat>22.279161072091</lat>
+    <long>114.16399066053</long>
+    <name_sc>金钟 (添马街)</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>2</seq>
+    <stop>001122</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>滙豐總行大廈, 皇后大道中</name_tc>
+    <name_en>HSBC Main Building, Queen's Road Central</name_en>
+    <lat>22.279919512091</lat>
+    <long>114.15903769053</long>
+    <name_sc>滙丰总行大厦, 皇后大道中</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>3</seq>
+    <stop>001106</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>畢打街</name_tc>
+    <name_en>Pedder Street</name_en>
+    <lat>22.281823852091</lat>
+    <long>114.15738082053</long>
+    <name_sc>毕打街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>4</seq>
+    <stop>001041</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>香港公園, 紅棉路</name_tc>
+    <name_en>Hong Kong Park, Cotton Tree Drive</name_en>
+    <lat>22.277664742091</lat>
+    <long>114.16044539053</long>
+    <name_sc>香港公园, 红棉路</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>5</seq>
+    <stop>001078</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>堅麗閣, 堅尼地道</name_tc>
+    <name_en>Kennedy Heights, Kennedy Road</name_en>
+    <lat>22.276481502091</lat>
+    <long>114.15748729053</long>
+    <name_sc>坚丽阁, 坚尼地道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>6</seq>
+    <stop>001042</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>蘭桂坊, 德己立街</name_tc>
+    <name_en>Lan Kwai Fong, D'Aguilar Street</name_en>
+    <lat>22.281516532091</lat>
+    <long>114.15613926053</long>
+    <name_sc>兰桂坊, 德己立街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>7</seq>
+    <stop>001084</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>擺花街</name_tc>
+    <name_en>Lyndhurst Terrace</name_en>
+    <lat>22.282471302091</lat>
+    <long>114.15429220053</long>
+    <name_sc>摆花街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>8</seq>
+    <stop>001075</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>大館, 荷李活道</name_tc>
+    <name_en>Tai Kwun, Hollywood Road</name_en>
+    <lat>22.281907662091</lat>
+    <long>114.15431591053</long>
+    <name_sc>大馆, 荷李活道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>9</seq>
+    <stop>001001</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>中央廣場, 亞畢諾道</name_tc>
+    <name_en>The Centrium, Arbuthnot Road</name_en>
+    <lat>22.279916732091</lat>
+    <long>114.15458450053</long>
+    <name_sc>中央广场, 亚毕诺道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>10</seq>
+    <stop>001018</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>明愛中心, 堅道</name_tc>
+    <name_en>Caritas Centre, Caine Road</name_en>
+    <lat>22.279434502091</lat>
+    <long>114.15420482053</long>
+    <name_sc>明爱中心, 坚道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>11</seq>
+    <stop>001019</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>孫中山紀念館, 堅道</name_tc>
+    <name_en>Dr Sun Yat-sen Museum, Caine Road</name_en>
+    <lat>22.281336102091</lat>
+    <long>114.15190655053</long>
+    <name_sc>孙中山纪念馆, 坚道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>12</seq>
+    <stop>001020</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>樓梯街, 堅道</name_tc>
+    <name_en>Ladder Street, Caine Road</name_en>
+    <lat>22.282821442091</lat>
+    <long>114.14949489053</long>
+    <name_sc>楼梯街, 坚道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>13</seq>
+    <stop>001021</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>西摩道, 堅道</name_tc>
+    <name_en>Seymour Road, Caine Road</name_en>
+    <lat>22.283159702091</lat>
+    <long>114.14786353053</long>
+    <name_sc>西摩道, 坚道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>14</seq>
+    <stop>001011</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>豫苑, 般咸道</name_tc>
+    <name_en>Euston Court, Bonham Road</name_en>
+    <lat>22.284879112091</lat>
+    <long>114.14515677053</long>
+    <name_sc>豫苑, 般咸道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>15</seq>
+    <stop>001013</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>東邊街, 般咸道</name_tc>
+    <name_en>Eastern Street, Bonham Road</name_en>
+    <lat>22.284209702091</lat>
+    <long>114.14433785053</long>
+    <name_sc>东边街, 般咸道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>16</seq>
+    <stop>001092</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聖士提反女子中學, 柏道</name_tc>
+    <name_en>St. Stephen's Girls' College, Park Road</name_en>
+    <lat>22.283869362091</lat>
+    <long>114.14350996053</long>
+    <name_sc>圣士提反女子中学, 柏道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>17</seq>
+    <stop>001091</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>豫苑, 柏道</name_tc>
+    <name_en>Euston Court, Park Road</name_en>
+    <lat>22.284372122091</lat>
+    <long>114.14469393053</long>
+    <name_sc>豫苑, 柏道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>18</seq>
+    <stop>002751</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>聖士提反女子中學, 列堤頓道</name_tc>
+    <name_en>St. Stephen's Girls' College, Lyttelton Road</name_en>
+    <lat>22.283172742091</lat>
+    <long>114.14377712053</long>
+    <name_sc>圣士提反女子中学, 列堤顿道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>19</seq>
+    <stop>002757</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>威都閣, 屋蘭士街</name_tc>
+    <name_en>Villa Veneto, Oaklands Avenue</name_en>
+    <lat>22.282490812091</lat>
+    <long>114.14362249053</long>
+    <name_sc>威都阁, 屋兰士街</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>20</seq>
+    <stop>002748</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>嘉賢大廈, 旭龢道</name_tc>
+    <name_en>Alpine Court, Kotewall Road</name_en>
+    <lat>22.281636232091</lat>
+    <long>114.14184282053</long>
+    <name_sc>嘉贤大厦, 旭龢道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>21</seq>
+    <stop>002747</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>克頓道, 旭龢道</name_tc>
+    <name_en>Hatton Road, Kotewall Road</name_en>
+    <lat>22.281071912091</lat>
+    <long>114.14003747053</long>
+    <name_sc>克顿道, 旭龢道</name_sc>
+  </Station>
+  <Station>
+    <co>NWFB</co>
+    <seq>22</seq>
+    <stop>002763</stop>
+    <data_timestamp>2023-02-22T05:00:05+08:00</data_timestamp>
+    <name_tc>旭龢道</name_tc>
+    <name_en>Kotewall Road</name_en>
+    <lat>22.281208202091</lat>
+    <long>114.14022190053</long>
+    <name_sc>旭龢道</name_sc>
+  </Station>
+</Route>

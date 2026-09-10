@@ -1,0 +1,1884 @@
+{
+  "AEL": {
+    "AWE": {
+      "HOK": ["AIR", "TSY", "KOW", "HOK"],
+      "AWE": []
+    },
+    "AIR": {
+      "HOK": ["TSY", "KOW", "HOK"],
+      "AWE": ["AWE"]
+    },
+    "TSY": {
+      "HOK": ["KOW", "HOK"],
+      "AWE": ["AIR", "AWE"]
+    },
+    "KOW": {
+      "HOK": ["HOK"],
+      "AWE": ["TSY", "AIR", "AWE"]
+    },
+    "HOK": {
+      "HOK": [],
+      "AWE": ["KOW", "TSY", "AIR", "AWE"]
+    }
+  },
+  "DRL": {
+    "SUN": {
+      "DIS": ["DIS"],
+      "SUN": []
+    },
+    "DIS": {
+      "DIS": [],
+      "SUN": ["SUN"]
+    }
+  },
+  "EAL": {
+    "LMC": {
+      "ADM": [
+        "SHS",
+        "FAN",
+        "TWO",
+        "TAP",
+        "UNI",
+        "FOT",
+        "SHT",
+        "TAW",
+        "KOT",
+        "MKK",
+        "HUH",
+        "EXC",
+        "ADM"
+      ],
+      "LMC": []
+    },
+    "LOW": {
+      "ADM": [
+        "SHS",
+        "FAN",
+        "TWO",
+        "TAP",
+        "UNI",
+        "FOT",
+        "SHT",
+        "TAW",
+        "KOT",
+        "MKK",
+        "HUH",
+        "EXC",
+        "ADM"
+      ],
+      "LOW": []
+    },
+    "SHS": {
+      "ADM": [
+        "FAN",
+        "TWO",
+        "TAP",
+        "UNI",
+        "FOT",
+        "SHT",
+        "TAW",
+        "KOT",
+        "MKK",
+        "HUH",
+        "EXC",
+        "ADM"
+      ],
+      "LMC": ["LMC"],
+      "LOW": ["LOW"]
+    },
+    "FAN": {
+      "ADM": [
+        "TWO",
+        "TAP",
+        "UNI",
+        "FOT",
+        "SHT",
+        "TAW",
+        "KOT",
+        "MKK",
+        "HUH",
+        "EXC",
+        "ADM"
+      ],
+      "LMC": ["SHS", "LMC"],
+      "LOW": ["SHS", "LOW"]
+    },
+    "TWO": {
+      "ADM": [
+        "TAP",
+        "UNI",
+        "FOT",
+        "SHT",
+        "TAW",
+        "KOT",
+        "MKK",
+        "HUH",
+        "EXC",
+        "ADM"
+      ],
+      "LMC": ["FAN", "SHS", "LMC"],
+      "LOW": ["FAN", "SHS", "LOW"]
+    },
+    "TAP": {
+      "ADM": ["UNI", "FOT", "SHT", "TAW", "KOT", "MKK", "HUH", "EXC", "ADM"],
+      "LMC": ["TWO", "FAN", "SHS", "LMC"],
+      "LOW": ["TWO", "FAN", "SHS", "LOW"]
+    },
+    "UNI": {
+      "ADM": ["FOT", "SHT", "TAW", "KOT", "MKK", "HUH", "EXC", "ADM"],
+      "LMC": ["TAP", "TWO", "FAN", "SHS", "LMC"],
+      "LOW": ["TAP", "TWO", "FAN", "SHS", "LOW"]
+    },
+    "FOT": {
+      "ADM": ["SHT", "TAW", "KOT", "MKK", "HUH", "EXC", "ADM"],
+      "LMC": ["UNI", "TAP", "TWO", "FAN", "SHS", "LMC"],
+      "LOW": ["UNI", "TAP", "TWO", "FAN", "SHS", "LOW"]
+    },
+    "SHT": {
+      "ADM": ["TAW", "KOT", "MKK", "HUH", "EXC", "ADM"],
+      "LMC": ["FOT", "UNI", "TAP", "TWO", "FAN", "SHS", "LMC"],
+      "LOW": ["FOT", "UNI", "TAP", "TWO", "FAN", "SHS", "LOW"]
+    },
+    "TAW": {
+      "ADM": ["KOT", "MKK", "HUH", "EXC", "ADM"],
+      "LMC": ["SHT", "FOT", "UNI", "TAP", "TWO", "FAN", "SHS", "LMC"],
+      "LOW": ["SHT", "FOT", "UNI", "TAP", "TWO", "FAN", "SHS", "LOW"]
+    },
+    "KOT": {
+      "ADM": ["MKK", "HUH", "EXC", "ADM"],
+      "LMC": ["TAW", "SHT", "FOT", "UNI", "TAP", "TWO", "FAN", "SHS", "LMC"],
+      "LOW": ["TAW", "SHT", "FOT", "UNI", "TAP", "TWO", "FAN", "SHS", "LOW"]
+    },
+    "MKK": {
+      "ADM": ["HUH", "EXC", "ADM"],
+      "LMC": [
+        "KOT",
+        "TAW",
+        "SHT",
+        "FOT",
+        "UNI",
+        "TAP",
+        "TWO",
+        "FAN",
+        "SHS",
+        "LMC"
+      ],
+      "LOW": [
+        "KOT",
+        "TAW",
+        "SHT",
+        "FOT",
+        "UNI",
+        "TAP",
+        "TWO",
+        "FAN",
+        "SHS",
+        "LOW"
+      ]
+    },
+    "HUH": {
+      "ADM": ["EXC", "ADM"],
+      "LMC": [
+        "MKK",
+        "KOT",
+        "TAW",
+        "SHT",
+        "FOT",
+        "UNI",
+        "TAP",
+        "TWO",
+        "FAN",
+        "SHS",
+        "LMC"
+      ],
+      "LOW": [
+        "MKK",
+        "KOT",
+        "TAW",
+        "SHT",
+        "FOT",
+        "UNI",
+        "TAP",
+        "TWO",
+        "FAN",
+        "SHS",
+        "LOW"
+      ]
+    },
+    "EXC": {
+      "ADM": ["ADM"],
+      "LMC": [
+        "HUH",
+        "MKK",
+        "KOT",
+        "TAW",
+        "SHT",
+        "FOT",
+        "UNI",
+        "TAP",
+        "TWO",
+        "FAN",
+        "SHS",
+        "LMC"
+      ],
+      "LOW": [
+        "HUH",
+        "MKK",
+        "KOT",
+        "TAW",
+        "SHT",
+        "FOT",
+        "UNI",
+        "TAP",
+        "TWO",
+        "FAN",
+        "SHS",
+        "LOW"
+      ]
+    },
+    "ADM": {
+      "ADM": [],
+      "LMC": [
+        "EXC",
+        "HUH",
+        "MKK",
+        "KOT",
+        "TAW",
+        "SHT",
+        "FOT",
+        "UNI",
+        "TAP",
+        "TWO",
+        "FAN",
+        "SHS",
+        "LMC"
+      ],
+      "LOW": [
+        "EXC",
+        "HUH",
+        "MKK",
+        "KOT",
+        "TAW",
+        "SHT",
+        "FOT",
+        "UNI",
+        "TAP",
+        "TWO",
+        "FAN",
+        "SHS",
+        "LOW"
+      ]
+    }
+  },
+  "ISL": {
+    "CHW": {
+      "KET": [
+        "HFC",
+        "SKW",
+        "SWH",
+        "TAK",
+        "QUB",
+        "NOP",
+        "FOH",
+        "TIH",
+        "CAB",
+        "WAC",
+        "ADM",
+        "CEN",
+        "SHW",
+        "SYP",
+        "HKU",
+        "KET"
+      ],
+      "CHW": []
+    },
+    "HFC": {
+      "KET": [
+        "SKW",
+        "SWH",
+        "TAK",
+        "QUB",
+        "NOP",
+        "FOH",
+        "TIH",
+        "CAB",
+        "WAC",
+        "ADM",
+        "CEN",
+        "SHW",
+        "SYP",
+        "HKU",
+        "KET"
+      ],
+      "CHW": ["CHW"]
+    },
+    "SKW": {
+      "KET": [
+        "SWH",
+        "TAK",
+        "QUB",
+        "NOP",
+        "FOH",
+        "TIH",
+        "CAB",
+        "WAC",
+        "ADM",
+        "CEN",
+        "SHW",
+        "SYP",
+        "HKU",
+        "KET"
+      ],
+      "CHW": ["HFC", "CHW"]
+    },
+    "SWH": {
+      "KET": [
+        "TAK",
+        "QUB",
+        "NOP",
+        "FOH",
+        "TIH",
+        "CAB",
+        "WAC",
+        "ADM",
+        "CEN",
+        "SHW",
+        "SYP",
+        "HKU",
+        "KET"
+      ],
+      "CHW": ["SKW", "HFC", "CHW"]
+    },
+    "TAK": {
+      "KET": [
+        "QUB",
+        "NOP",
+        "FOH",
+        "TIH",
+        "CAB",
+        "WAC",
+        "ADM",
+        "CEN",
+        "SHW",
+        "SYP",
+        "HKU",
+        "KET"
+      ],
+      "CHW": ["SWH", "SKW", "HFC", "CHW"]
+    },
+    "QUB": {
+      "KET": [
+        "NOP",
+        "FOH",
+        "TIH",
+        "CAB",
+        "WAC",
+        "ADM",
+        "CEN",
+        "SHW",
+        "SYP",
+        "HKU",
+        "KET"
+      ],
+      "CHW": ["TAK", "SWH", "SKW", "HFC", "CHW"]
+    },
+    "NOP": {
+      "KET": [
+        "FOH",
+        "TIH",
+        "CAB",
+        "WAC",
+        "ADM",
+        "CEN",
+        "SHW",
+        "SYP",
+        "HKU",
+        "KET"
+      ],
+      "CHW": ["QUB", "TAK", "SWH", "SKW", "HFC", "CHW"]
+    },
+    "FOH": {
+      "KET": ["TIH", "CAB", "WAC", "ADM", "CEN", "SHW", "SYP", "HKU", "KET"],
+      "CHW": ["NOP", "QUB", "TAK", "SWH", "SKW", "HFC", "CHW"]
+    },
+    "TIH": {
+      "KET": ["CAB", "WAC", "ADM", "CEN", "SHW", "SYP", "HKU", "KET"],
+      "CHW": ["FOH", "NOP", "QUB", "TAK", "SWH", "SKW", "HFC", "CHW"]
+    },
+    "CAB": {
+      "KET": ["WAC", "ADM", "CEN", "SHW", "SYP", "HKU", "KET"],
+      "CHW": ["TIH", "FOH", "NOP", "QUB", "TAK", "SWH", "SKW", "HFC", "CHW"]
+    },
+    "WAC": {
+      "KET": ["ADM", "CEN", "SHW", "SYP", "HKU", "KET"],
+      "CHW": [
+        "CAB",
+        "TIH",
+        "FOH",
+        "NOP",
+        "QUB",
+        "TAK",
+        "SWH",
+        "SKW",
+        "HFC",
+        "CHW"
+      ]
+    },
+    "ADM": {
+      "KET": ["CEN", "SHW", "SYP", "HKU", "KET"],
+      "CHW": [
+        "WAC",
+        "CAB",
+        "TIH",
+        "FOH",
+        "NOP",
+        "QUB",
+        "TAK",
+        "SWH",
+        "SKW",
+        "HFC",
+        "CHW"
+      ]
+    },
+    "CEN": {
+      "KET": ["SHW", "SYP", "HKU", "KET"],
+      "CHW": [
+        "ADM",
+        "WAC",
+        "CAB",
+        "TIH",
+        "FOH",
+        "NOP",
+        "QUB",
+        "TAK",
+        "SWH",
+        "SKW",
+        "HFC",
+        "CHW"
+      ]
+    },
+    "SHW": {
+      "KET": ["SYP", "HKU", "KET"],
+      "CHW": [
+        "CEN",
+        "ADM",
+        "WAC",
+        "CAB",
+        "TIH",
+        "FOH",
+        "NOP",
+        "QUB",
+        "TAK",
+        "SWH",
+        "SKW",
+        "HFC",
+        "CHW"
+      ]
+    },
+    "SYP": {
+      "KET": ["HKU", "KET"],
+      "CHW": [
+        "SHW",
+        "CEN",
+        "ADM",
+        "WAC",
+        "CAB",
+        "TIH",
+        "FOH",
+        "NOP",
+        "QUB",
+        "TAK",
+        "SWH",
+        "SKW",
+        "HFC",
+        "CHW"
+      ]
+    },
+    "HKU": {
+      "KET": ["KET"],
+      "CHW": [
+        "SYP",
+        "SHW",
+        "CEN",
+        "ADM",
+        "WAC",
+        "CAB",
+        "TIH",
+        "FOH",
+        "NOP",
+        "QUB",
+        "TAK",
+        "SWH",
+        "SKW",
+        "HFC",
+        "CHW"
+      ]
+    },
+    "KET": {
+      "KET": [],
+      "CHW": [
+        "HKU",
+        "SYP",
+        "SHW",
+        "CEN",
+        "ADM",
+        "WAC",
+        "CAB",
+        "TIH",
+        "FOH",
+        "NOP",
+        "QUB",
+        "TAK",
+        "SWH",
+        "SKW",
+        "HFC",
+        "CHW"
+      ]
+    }
+  },
+  "KTL": {
+    "TIK": {
+      "WHA": [
+        "YAT",
+        "LAT",
+        "KWT",
+        "NTK",
+        "KOB",
+        "CHH",
+        "DIH",
+        "WTS",
+        "LOF",
+        "KOT",
+        "SKM",
+        "PRE",
+        "MOK",
+        "YMT",
+        "HOM",
+        "WHA"
+      ],
+      "TIK": []
+    },
+    "YAT": {
+      "WHA": [
+        "LAT",
+        "KWT",
+        "NTK",
+        "KOB",
+        "CHH",
+        "DIH",
+        "WTS",
+        "LOF",
+        "KOT",
+        "SKM",
+        "PRE",
+        "MOK",
+        "YMT",
+        "HOM",
+        "WHA"
+      ],
+      "TIK": ["TIK"]
+    },
+    "LAT": {
+      "WHA": [
+        "KWT",
+        "NTK",
+        "KOB",
+        "CHH",
+        "DIH",
+        "WTS",
+        "LOF",
+        "KOT",
+        "SKM",
+        "PRE",
+        "MOK",
+        "YMT",
+        "HOM",
+        "WHA"
+      ],
+      "TIK": ["YAT", "TIK"]
+    },
+    "KWT": {
+      "WHA": [
+        "NTK",
+        "KOB",
+        "CHH",
+        "DIH",
+        "WTS",
+        "LOF",
+        "KOT",
+        "SKM",
+        "PRE",
+        "MOK",
+        "YMT",
+        "HOM",
+        "WHA"
+      ],
+      "TIK": ["LAT", "YAT", "TIK"]
+    },
+    "NTK": {
+      "WHA": [
+        "KOB",
+        "CHH",
+        "DIH",
+        "WTS",
+        "LOF",
+        "KOT",
+        "SKM",
+        "PRE",
+        "MOK",
+        "YMT",
+        "HOM",
+        "WHA"
+      ],
+      "TIK": ["KWT", "LAT", "YAT", "TIK"]
+    },
+    "KOB": {
+      "WHA": [
+        "CHH",
+        "DIH",
+        "WTS",
+        "LOF",
+        "KOT",
+        "SKM",
+        "PRE",
+        "MOK",
+        "YMT",
+        "HOM",
+        "WHA"
+      ],
+      "TIK": ["NTK", "KWT", "LAT", "YAT", "TIK"]
+    },
+    "CHH": {
+      "WHA": [
+        "DIH",
+        "WTS",
+        "LOF",
+        "KOT",
+        "SKM",
+        "PRE",
+        "MOK",
+        "YMT",
+        "HOM",
+        "WHA"
+      ],
+      "TIK": ["KOB", "NTK", "KWT", "LAT", "YAT", "TIK"]
+    },
+    "DIH": {
+      "WHA": ["WTS", "LOF", "KOT", "SKM", "PRE", "MOK", "YMT", "HOM", "WHA"],
+      "TIK": ["CHH", "KOB", "NTK", "KWT", "LAT", "YAT", "TIK"]
+    },
+    "WTS": {
+      "WHA": ["LOF", "KOT", "SKM", "PRE", "MOK", "YMT", "HOM", "WHA"],
+      "TIK": ["DIH", "CHH", "KOB", "NTK", "KWT", "LAT", "YAT", "TIK"]
+    },
+    "LOF": {
+      "WHA": ["KOT", "SKM", "PRE", "MOK", "YMT", "HOM", "WHA"],
+      "TIK": ["WTS", "DIH", "CHH", "KOB", "NTK", "KWT", "LAT", "YAT", "TIK"]
+    },
+    "KOT": {
+      "WHA": ["SKM", "PRE", "MOK", "YMT", "HOM", "WHA"],
+      "TIK": [
+        "LOF",
+        "WTS",
+        "DIH",
+        "CHH",
+        "KOB",
+        "NTK",
+        "KWT",
+        "LAT",
+        "YAT",
+        "TIK"
+      ]
+    },
+    "SKM": {
+      "WHA": ["PRE", "MOK", "YMT", "HOM", "WHA"],
+      "TIK": [
+        "KOT",
+        "LOF",
+        "WTS",
+        "DIH",
+        "CHH",
+        "KOB",
+        "NTK",
+        "KWT",
+        "LAT",
+        "YAT",
+        "TIK"
+      ]
+    },
+    "PRE": {
+      "WHA": ["MOK", "YMT", "HOM", "WHA"],
+      "TIK": [
+        "SKM",
+        "KOT",
+        "LOF",
+        "WTS",
+        "DIH",
+        "CHH",
+        "KOB",
+        "NTK",
+        "KWT",
+        "LAT",
+        "YAT",
+        "TIK"
+      ]
+    },
+    "MOK": {
+      "WHA": ["YMT", "HOM", "WHA"],
+      "TIK": [
+        "PRE",
+        "SKM",
+        "KOT",
+        "LOF",
+        "WTS",
+        "DIH",
+        "CHH",
+        "KOB",
+        "NTK",
+        "KWT",
+        "LAT",
+        "YAT",
+        "TIK"
+      ]
+    },
+    "YMT": {
+      "WHA": ["HOM", "WHA"],
+      "TIK": [
+        "MOK",
+        "PRE",
+        "SKM",
+        "KOT",
+        "LOF",
+        "WTS",
+        "DIH",
+        "CHH",
+        "KOB",
+        "NTK",
+        "KWT",
+        "LAT",
+        "YAT",
+        "TIK"
+      ]
+    },
+    "HOM": {
+      "WHA": ["WHA"],
+      "TIK": [
+        "YMT",
+        "MOK",
+        "PRE",
+        "SKM",
+        "KOT",
+        "LOF",
+        "WTS",
+        "DIH",
+        "CHH",
+        "KOB",
+        "NTK",
+        "KWT",
+        "LAT",
+        "YAT",
+        "TIK"
+      ]
+    },
+    "WHA": {
+      "WHA": [],
+      "TIK": [
+        "HOM",
+        "YMT",
+        "MOK",
+        "PRE",
+        "SKM",
+        "KOT",
+        "LOF",
+        "WTS",
+        "DIH",
+        "CHH",
+        "KOB",
+        "NTK",
+        "KWT",
+        "LAT",
+        "YAT",
+        "TIK"
+      ]
+    }
+  },
+  "TML": {
+    "WKS": {
+      "TUM": [
+        "MOS",
+        "HEO",
+        "TSH",
+        "SHM",
+        "CIO",
+        "STW",
+        "CKT",
+        "TAW",
+        "HIK",
+        "DIH",
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": []
+    },
+    "MOS": {
+      "TUM": [
+        "HEO",
+        "TSH",
+        "SHM",
+        "CIO",
+        "STW",
+        "CKT",
+        "TAW",
+        "HIK",
+        "DIH",
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": ["WKS"]
+    },
+    "HEO": {
+      "TUM": [
+        "TSH",
+        "SHM",
+        "CIO",
+        "STW",
+        "CKT",
+        "TAW",
+        "HIK",
+        "DIH",
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": ["MOS", "WKS"]
+    },
+    "TSH": {
+      "TUM": [
+        "SHM",
+        "CIO",
+        "STW",
+        "CKT",
+        "TAW",
+        "HIK",
+        "DIH",
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": ["HEO", "MOS", "WKS"]
+    },
+    "SHM": {
+      "TUM": [
+        "CIO",
+        "STW",
+        "CKT",
+        "TAW",
+        "HIK",
+        "DIH",
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": ["TSH", "HEO", "MOS", "WKS"]
+    },
+    "CIO": {
+      "TUM": [
+        "STW",
+        "CKT",
+        "TAW",
+        "HIK",
+        "DIH",
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": ["SHM", "TSH", "HEO", "MOS", "WKS"]
+    },
+    "STW": {
+      "TUM": [
+        "CKT",
+        "TAW",
+        "HIK",
+        "DIH",
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": ["CIO", "SHM", "TSH", "HEO", "MOS", "WKS"]
+    },
+    "CKT": {
+      "TUM": [
+        "TAW",
+        "HIK",
+        "DIH",
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": ["STW", "CIO", "SHM", "TSH", "HEO", "MOS", "WKS"]
+    },
+    "TAW": {
+      "TUM": [
+        "HIK",
+        "DIH",
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": ["CKT", "STW", "CIO", "SHM", "TSH", "HEO", "MOS", "WKS"]
+    },
+    "HIK": {
+      "TUM": [
+        "DIH",
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": ["TAW", "CKT", "STW", "CIO", "SHM", "TSH", "HEO", "MOS", "WKS"]
+    },
+    "DIH": {
+      "TUM": [
+        "KAT",
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": [
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "KAT": {
+      "TUM": [
+        "SUW",
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": [
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "SUW": {
+      "TUM": [
+        "TKW",
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": [
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "TKW": {
+      "TUM": [
+        "HOM",
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": [
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "HOM": {
+      "TUM": [
+        "HUH",
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": [
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "HUH": {
+      "TUM": [
+        "ETS",
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": [
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "ETS": {
+      "TUM": [
+        "AUS",
+        "NAC",
+        "MEF",
+        "TWW",
+        "KSR",
+        "YUL",
+        "LOP",
+        "TIS",
+        "SIH",
+        "TUM"
+      ],
+      "WKS": [
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "AUS": {
+      "TUM": ["NAC", "MEF", "TWW", "KSR", "YUL", "LOP", "TIS", "SIH", "TUM"],
+      "WKS": [
+        "ETS",
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "NAC": {
+      "TUM": ["MEF", "TWW", "KSR", "YUL", "LOP", "TIS", "SIH", "TUM"],
+      "WKS": [
+        "AUS",
+        "ETS",
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "MEF": {
+      "TUM": ["TWW", "KSR", "YUL", "LOP", "TIS", "SIH", "TUM"],
+      "WKS": [
+        "NAC",
+        "AUS",
+        "ETS",
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "TWW": {
+      "TUM": ["KSR", "YUL", "LOP", "TIS", "SIH", "TUM"],
+      "WKS": [
+        "MEF",
+        "NAC",
+        "AUS",
+        "ETS",
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "KSR": {
+      "TUM": ["YUL", "LOP", "TIS", "SIH", "TUM"],
+      "WKS": [
+        "TWW",
+        "MEF",
+        "NAC",
+        "AUS",
+        "ETS",
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "YUL": {
+      "TUM": ["LOP", "TIS", "SIH", "TUM"],
+      "WKS": [
+        "KSR",
+        "TWW",
+        "MEF",
+        "NAC",
+        "AUS",
+        "ETS",
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "LOP": {
+      "TUM": ["TIS", "SIH", "TUM"],
+      "WKS": [
+        "YUL",
+        "KSR",
+        "TWW",
+        "MEF",
+        "NAC",
+        "AUS",
+        "ETS",
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "TIS": {
+      "TUM": ["SIH", "TUM"],
+      "WKS": [
+        "LOP",
+        "YUL",
+        "KSR",
+        "TWW",
+        "MEF",
+        "NAC",
+        "AUS",
+        "ETS",
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "SIH": {
+      "TUM": ["TUM"],
+      "WKS": [
+        "TIS",
+        "LOP",
+        "YUL",
+        "KSR",
+        "TWW",
+        "MEF",
+        "NAC",
+        "AUS",
+        "ETS",
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    },
+    "TUM": {
+      "TUM": [],
+      "WKS": [
+        "SIH",
+        "TIS",
+        "LOP",
+        "YUL",
+        "KSR",
+        "TWW",
+        "MEF",
+        "NAC",
+        "AUS",
+        "ETS",
+        "HUH",
+        "HOM",
+        "TKW",
+        "SUW",
+        "KAT",
+        "DIH",
+        "HIK",
+        "TAW",
+        "CKT",
+        "STW",
+        "CIO",
+        "SHM",
+        "TSH",
+        "HEO",
+        "MOS",
+        "WKS"
+      ]
+    }
+  },
+  "TCL": {
+    "TUC": {
+      "HOK": ["SUN", "TSY", "LAK", "NAC", "OLY", "KOW", "HOK"],
+      "TUC": []
+    },
+    "SUN": {
+      "HOK": ["TSY", "LAK", "NAC", "OLY", "KOW", "HOK"],
+      "TUC": ["TUC"]
+    },
+    "TSY": {
+      "HOK": ["LAK", "NAC", "OLY", "KOW", "HOK"],
+      "TUC": ["SUN", "TUC"]
+    },
+    "LAK": {
+      "HOK": ["NAC", "OLY", "KOW", "HOK"],
+      "TUC": ["TSY", "SUN", "TUC"]
+    },
+    "NAC": {
+      "HOK": ["OLY", "KOW", "HOK"],
+      "TUC": ["LAK", "TSY", "SUN", "TUC"]
+    },
+    "OLY": {
+      "HOK": ["KOW", "HOK"],
+      "TUC": ["NAC", "LAK", "TSY", "SUN", "TUC"]
+    },
+    "KOW": {
+      "HOK": ["HOK"],
+      "TUC": ["OLY", "NAC", "LAK", "TSY", "SUN", "TUC"]
+    },
+    "HOK": {
+      "HOK": [],
+      "TUC": ["KOW", "OLY", "NAC", "LAK", "TSY", "SUN", "TUC"]
+    }
+  },
+  "TKL": {
+    "POA": {
+      "NOP": ["HAH", "TKO", "TIK", "YAT", "QUB", "NOP"],
+      "POA": []
+    },
+    "HAH": {
+      "NOP": ["TKO", "TIK", "YAT", "QUB", "NOP"],
+      "POA": ["POA"]
+    },
+    "TKO": {
+      "NOP": ["TIK", "YAT", "QUB", "NOP"],
+      "POA": ["HAH", "POA"],
+      "LHP": ["LHP"]
+    },
+    "TIK": {
+      "NOP": ["YAT", "QUB", "NOP"],
+      "POA": ["TKO", "HAH", "POA"],
+      "LHP": ["TKO", "LHP"]
+    },
+    "YAT": {
+      "NOP": ["QUB", "NOP"],
+      "POA": ["TIK", "TKO", "HAH", "POA"],
+      "LHP": ["TIK", "TKO", "LHP"]
+    },
+    "QUB": {
+      "NOP": ["NOP"],
+      "POA": ["YAT", "TIK", "TKO", "HAH", "POA"],
+      "LHP": ["YAT", "TIK", "TKO", "LHP"]
+    },
+    "NOP": {
+      "NOP": [],
+      "POA": ["QUB", "YAT", "TIK", "TKO", "HAH", "POA"],
+      "LHP": ["QUB", "YAT", "TIK", "TKO", "LHP"]
+    },
+    "LHP": {
+      "LHP": [],
+      "NOP": ["TKO", "TIK", "YAT", "QUB", "NOP"]
+    }
+  },
+  "TWL": {
+    "TSW": {
+      "CEN": [
+        "TWH",
+        "KWH",
+        "KWF",
+        "LAK",
+        "MEF",
+        "LCK",
+        "CSW",
+        "SSP",
+        "PRE",
+        "MOK",
+        "YMT",
+        "JOR",
+        "TST",
+        "ADM",
+        "CEN"
+      ],
+      "TSW": []
+    },
+    "TWH": {
+      "CEN": [
+        "KWH",
+        "KWF",
+        "LAK",
+        "MEF",
+        "LCK",
+        "CSW",
+        "SSP",
+        "PRE",
+        "MOK",
+        "YMT",
+        "JOR",
+        "TST",
+        "ADM",
+        "CEN"
+      ],
+      "TSW": ["TSW"]
+    },
+    "KWH": {
+      "CEN": [
+        "KWF",
+        "LAK",
+        "MEF",
+        "LCK",
+        "CSW",
+        "SSP",
+        "PRE",
+        "MOK",
+        "YMT",
+        "JOR",
+        "TST",
+        "ADM",
+        "CEN"
+      ],
+      "TSW": ["TWH", "TSW"]
+    },
+    "KWF": {
+      "CEN": [
+        "LAK",
+        "MEF",
+        "LCK",
+        "CSW",
+        "SSP",
+        "PRE",
+        "MOK",
+        "YMT",
+        "JOR",
+        "TST",
+        "ADM",
+        "CEN"
+      ],
+      "TSW": ["KWH", "TWH", "TSW"]
+    },
+    "LAK": {
+      "CEN": [
+        "MEF",
+        "LCK",
+        "CSW",
+        "SSP",
+        "PRE",
+        "MOK",
+        "YMT",
+        "JOR",
+        "TST",
+        "ADM",
+        "CEN"
+      ],
+      "TSW": ["KWF", "KWH", "TWH", "TSW"]
+    },
+    "MEF": {
+      "CEN": [
+        "LCK",
+        "CSW",
+        "SSP",
+        "PRE",
+        "MOK",
+        "YMT",
+        "JOR",
+        "TST",
+        "ADM",
+        "CEN"
+      ],
+      "TSW": ["LAK", "KWF", "KWH", "TWH", "TSW"]
+    },
+    "LCK": {
+      "CEN": ["CSW", "SSP", "PRE", "MOK", "YMT", "JOR", "TST", "ADM", "CEN"],
+      "TSW": ["MEF", "LAK", "KWF", "KWH", "TWH", "TSW"]
+    },
+    "CSW": {
+      "CEN": ["SSP", "PRE", "MOK", "YMT", "JOR", "TST", "ADM", "CEN"],
+      "TSW": ["LCK", "MEF", "LAK", "KWF", "KWH", "TWH", "TSW"]
+    },
+    "SSP": {
+      "CEN": ["PRE", "MOK", "YMT", "JOR", "TST", "ADM", "CEN"],
+      "TSW": ["CSW", "LCK", "MEF", "LAK", "KWF", "KWH", "TWH", "TSW"]
+    },
+    "PRE": {
+      "CEN": ["MOK", "YMT", "JOR", "TST", "ADM", "CEN"],
+      "TSW": ["SSP", "CSW", "LCK", "MEF", "LAK", "KWF", "KWH", "TWH", "TSW"]
+    },
+    "MOK": {
+      "CEN": ["YMT", "JOR", "TST", "ADM", "CEN"],
+      "TSW": [
+        "PRE",
+        "SSP",
+        "CSW",
+        "LCK",
+        "MEF",
+        "LAK",
+        "KWF",
+        "KWH",
+        "TWH",
+        "TSW"
+      ]
+    },
+    "YMT": {
+      "CEN": ["JOR", "TST", "ADM", "CEN"],
+      "TSW": [
+        "MOK",
+        "PRE",
+        "SSP",
+        "CSW",
+        "LCK",
+        "MEF",
+        "LAK",
+        "KWF",
+        "KWH",
+        "TWH",
+        "TSW"
+      ]
+    },
+    "JOR": {
+      "CEN": ["TST", "ADM", "CEN"],
+      "TSW": [
+        "YMT",
+        "MOK",
+        "PRE",
+        "SSP",
+        "CSW",
+        "LCK",
+        "MEF",
+        "LAK",
+        "KWF",
+        "KWH",
+        "TWH",
+        "TSW"
+      ]
+    },
+    "TST": {
+      "CEN": ["ADM", "CEN"],
+      "TSW": [
+        "JOR",
+        "YMT",
+        "MOK",
+        "PRE",
+        "SSP",
+        "CSW",
+        "LCK",
+        "MEF",
+        "LAK",
+        "KWF",
+        "KWH",
+        "TWH",
+        "TSW"
+      ]
+    },
+    "ADM": {
+      "CEN": ["CEN"],
+      "TSW": [
+        "TST",
+        "JOR",
+        "YMT",
+        "MOK",
+        "PRE",
+        "SSP",
+        "CSW",
+        "LCK",
+        "MEF",
+        "LAK",
+        "KWF",
+        "KWH",
+        "TWH",
+        "TSW"
+      ]
+    },
+    "CEN": {
+      "CEN": [],
+      "TSW": [
+        "ADM",
+        "TST",
+        "JOR",
+        "YMT",
+        "MOK",
+        "PRE",
+        "SSP",
+        "CSW",
+        "LCK",
+        "MEF",
+        "LAK",
+        "KWF",
+        "KWH",
+        "TWH",
+        "TSW"
+      ]
+    }
+  },
+  "SIL": {
+    "ADM": {
+      "SOH": ["OCP", "WCH", "LET", "SOH"],
+      "ADM": []
+    },
+    "OCP": {
+      "SOH": ["WCH", "LET", "SOH"],
+      "ADM": ["ADM"]
+    },
+    "WCH": {
+      "SOH": ["LET", "SOH"],
+      "ADM": ["OCP", "ADM"]
+    },
+    "LET": {
+      "SOH": ["SOH"],
+      "ADM": ["WCH", "OCP", "ADM"]
+    },
+    "SOH": {
+      "SOH": [],
+      "ADM": ["LET", "WCH", "OCP", "ADM"]
+    }
+  }
+}

@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_20O" Direction="O">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>003504</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>天寰, 沐安街</name_tc>
+    <name_en>Victoria Skye, Muk On Street</name_en>
+    <lat>22.328841932091</lat>
+    <long>114.20220607053</long>
+    <name_sc>天寰, 沐安街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>003369</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>德朗邨, 承啟道</name_tc>
+    <name_en>Tak Long Estate, Shing Kai Road</name_en>
+    <lat>22.330536462091</lat>
+    <long>114.20469159053</long>
+    <name_sc>德朗邨, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>003505</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>沐虹街, 承啟道</name_tc>
+    <name_en>Muk Hung Street, Shing Kai Road</name_en>
+    <lat>22.332201092091</lat>
+    <long>114.20465053053</long>
+    <name_sc>沐虹街, 承启道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>001576</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>譽港灣, 太子道東</name_tc>
+    <name_en>The Latitude, Prince Edward Road East</name_en>
+    <lat>22.332077002091</lat>
+    <long>114.19680000053</long>
+    <name_sc>誉港湾, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>001577</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富豪東方酒店, 太子道東</name_tc>
+    <name_en>Regal Oriental Hotel, Prince Edward Road East</name_en>
+    <lat>22.327146622091</lat>
+    <long>114.19053280053</long>
+    <name_sc>富豪东方酒店, 太子道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>003057</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>亞皆老街遊樂場, 亞皆老街</name_tc>
+    <name_en>Argyle Street Playground, Argyle Street</name_en>
+    <lat>22.326603352091</lat>
+    <long>114.18867775053</long>
+    <name_sc>亚皆老街游乐场, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>003058</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍城警署, 亞皆老街</name_tc>
+    <name_en>Kowloon City Police Station, Argyle Street</name_en>
+    <lat>22.324508762091</lat>
+    <long>114.18490319053</long>
+    <name_sc>九龙城警署, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>003059</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>雅麗居, 亞皆老街</name_tc>
+    <name_en>The Astrid, Argyle Street</name_en>
+    <lat>22.323276432091</lat>
+    <long>114.18222676053</long>
+    <name_sc>雅丽居, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>003060</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>九龍醫院主座及西翼大樓, 亞皆老街</name_tc>
+    <name_en>Kowloon Hospital Main Building and West Wing, Argyle Street</name_en>
+    <lat>22.321846692091</lat>
+    <long>114.17908587053</long>
+    <name_sc>九龙医院主座及西翼大楼, 亚皆老街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>001626</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>萬基大廈, 窩打老道</name_tc>
+    <name_en>Man Kee Mansion, Waterloo Road</name_en>
+    <lat>22.320013062091</lat>
+    <long>114.17668017053</long>
+    <name_sc>万基大厦, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>001627</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>何文田街, 窩打老道</name_tc>
+    <name_en>Ho Man Tin Street, Waterloo Road</name_en>
+    <lat>22.317680232091</lat>
+    <long>114.17493643053</long>
+    <name_sc>何文田街, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>003508</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>廣華醫院, 窩打老道</name_tc>
+    <name_en>Kwong Wah Hospital, Waterloo Road</name_en>
+    <lat>22.314378552091</lat>
+    <long>114.17250059053</long>
+    <name_sc>广华医院, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>003509</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>油麻地消防局, 窩打老道</name_tc>
+    <name_en>Yau Ma Tei Fire Station, Waterloo Road</name_en>
+    <lat>22.313373302091</lat>
+    <long>114.17175601053</long>
+    <name_sc>油麻地消防局, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>003510</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>上海街, 窩打老道</name_tc>
+    <name_en>Shanghai Street, Waterloo Road</name_en>
+    <lat>22.312665572091</lat>
+    <long>114.16921461053</long>
+    <name_sc>上海街, 窝打老道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002864</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>富榮花園, 海泓道</name_tc>
+    <name_en>Charming Garden, Hoi Wang Road</name_en>
+    <lat>22.314561402091</lat>
+    <long>114.16411322053</long>
+    <name_sc>富荣花园, 海泓道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002876</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>柏景灣, 海泓道</name_tc>
+    <name_en>Park Avenue, Hoi Wang Road</name_en>
+    <lat>22.316186392091</lat>
+    <long>114.16371633053</long>
+    <name_sc>柏景湾, 海泓道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002878</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>帝柏海灣, 櫻桃街</name_tc>
+    <name_en>Central Park, Cherry Street</name_en>
+    <lat>22.317851152091</lat>
+    <long>114.16189949053</long>
+    <name_sc>帝柏海湾, 樱桃街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>003511</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>奧運站, 深旺道</name_tc>
+    <name_en>Olympic Station, Sham Mong Road</name_en>
+    <lat>22.318440772091</lat>
+    <long>114.16036899053</long>
+    <name_sc>奥运站, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>003512</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>君匯港, 深旺道</name_tc>
+    <name_en>Harbour Green, Sham Mong Road</name_en>
+    <lat>22.321902502091</lat>
+    <long>114.15970244053</long>
+    <name_sc>君汇港, 深旺道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>001603</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>維港灣</name_tc>
+    <name_en>Island Harbourview</name_en>
+    <lat>22.318871332091</lat>
+    <long>114.15882688053</long>
+    <name_sc>维港湾</name_sc>
+  </Station>
+</Route>

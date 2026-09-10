@@ -1,0 +1,243 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="NLB_37">
+  <Station>
+    <seq>1</seq>
+    <stopId>161</stopId>
+    <stopName_c>元朗港鐵站</stopName_c>
+    <stopName_s>元朗港铁站</stopName_s>
+    <stopName_e>Yuen Long MTR Station</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.44618900</lat>
+    <lng>114.03481600</lng>
+  </Station>
+  <Station>
+    <seq>2</seq>
+    <stopId>135</stopId>
+    <stopName_c>又新街</stopName_c>
+    <stopName_s>又新街</stopName_s>
+    <stopName_e>Yau San Street</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.44430800</lat>
+    <lng>114.03125200</lng>
+  </Station>
+  <Station>
+    <seq>3</seq>
+    <stopId>136</stopId>
+    <stopName_c>大棠路</stopName_c>
+    <stopName_s>大棠路</stopName_s>
+    <stopName_e>Tai Tong Road</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.44435500</lat>
+    <lng>114.02825500</lng>
+  </Station>
+  <Station>
+    <seq>4</seq>
+    <stopId>137</stopId>
+    <stopName_c>元朗警署</stopName_c>
+    <stopName_s>元朗警署</stopName_s>
+    <stopName_e>Yuen Long Police Station</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.44438300</lat>
+    <lng>114.02408500</lng>
+  </Station>
+  <Station>
+    <seq>5</seq>
+    <stopId>138</stopId>
+    <stopName_c>水邊村</stopName_c>
+    <stopName_s>水边村</stopName_s>
+    <stopName_e>Shui Pin Tsuen</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.44440700</lat>
+    <lng>114.02078100</lng>
+  </Station>
+  <Station>
+    <seq>6</seq>
+    <stopId>139</stopId>
+    <stopName_c>元朗公園</stopName_c>
+    <stopName_s>元朗公园</stopName_s>
+    <stopName_e>Yuen Long Park</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.44411700</lat>
+    <lng>114.01901300</lng>
+  </Station>
+  <Station>
+    <seq>7</seq>
+    <stopId>140</stopId>
+    <stopName_c>朗邊</stopName_c>
+    <stopName_s>朗边</stopName_s>
+    <stopName_e>Long Bin</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.44338600</lat>
+    <lng>114.01479900</lng>
+  </Station>
+  <Station>
+    <seq>8</seq>
+    <stopId>141</stopId>
+    <stopName_c>屏山</stopName_c>
+    <stopName_s>屏山</stopName_s>
+    <stopName_e>Ping Shan</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.44167400</lat>
+    <lng>114.01037800</lng>
+  </Station>
+  <Station>
+    <seq>9</seq>
+    <stopId>142</stopId>
+    <stopName_c>新起村</stopName_c>
+    <stopName_s>新起村</stopName_s>
+    <stopName_e>San Hei Tsuen</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.44001900</lat>
+    <lng>114.00763600</lng>
+  </Station>
+  <Station>
+    <seq>10</seq>
+    <stopId>197</stopId>
+    <stopName_c>灰沙圍</stopName_c>
+    <stopName_s>灰沙围</stopName_s>
+    <stopName_e>Fui Sha Wai</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.43866900</lat>
+    <lng>114.00540400</lng>
+  </Station>
+  <Station>
+    <seq>11</seq>
+    <stopId>199</stopId>
+    <stopName_c>大道村</stopName_c>
+    <stopName_s>大道村</stopName_s>
+    <stopName_e>Tai Tao Tsuen</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.43653300</lat>
+    <lng>114.00211500</lng>
+  </Station>
+  <Station>
+    <seq>12</seq>
+    <stopId>302</stopId>
+    <stopName_c>尚城</stopName_c>
+    <stopName_s>尚城</stopName_s>
+    <stopName_e>Uptown</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.43530000</lat>
+    <lng>114.00031400</lng>
+  </Station>
+  <Station>
+    <seq>13</seq>
+    <stopId>200</stopId>
+    <stopName_c>洪水橋輕鐵站</stopName_c>
+    <stopName_s>洪水桥轻铁站</stopName_s>
+    <stopName_e>Hung Shui Kiu LTR Station</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.43351800</lat>
+    <lng>113.99781500</lng>
+  </Station>
+  <Station>
+    <seq>14</seq>
+    <stopId>201</stopId>
+    <stopName_c>鍾屋村輕鐵站</stopName_c>
+    <stopName_s>钟屋村轻铁站</stopName_s>
+    <stopName_e>Chung Uk Tsuen LTR Station</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.42958700</lat>
+    <lng>113.99258700</lng>
+  </Station>
+  <Station>
+    <seq>15</seq>
+    <stopId>195</stopId>
+    <stopName_c>亦園村</stopName_c>
+    <stopName_s>亦园村</stopName_s>
+    <stopName_e>Yick Yuen Tsuen</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.42739600</lat>
+    <lng>113.99036600</lng>
+  </Station>
+  <Station>
+    <seq>16</seq>
+    <stopId>148</stopId>
+    <stopName_c>泥圍</stopName_c>
+    <stopName_s>泥围</stopName_s>
+    <stopName_e>Nai Wai</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.42362300</lat>
+    <lng>113.98679600</lng>
+  </Station>
+  <Station>
+    <seq>17</seq>
+    <stopId>149</stopId>
+    <stopName_c>福亨村</stopName_c>
+    <stopName_s>福亨村</stopName_s>
+    <stopName_e>Fuk Hang Tsuen</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.42236000</lat>
+    <lng>113.98564000</lng>
+  </Station>
+  <Station>
+    <seq>18</seq>
+    <stopId>150</stopId>
+    <stopName_c>妙法寺</stopName_c>
+    <stopName_s>妙法寺</stopName_s>
+    <stopName_e>Miu Fat Buddhist Monastery</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.42043900</lat>
+    <lng>113.98387800</lng>
+  </Station>
+  <Station>
+    <seq>19</seq>
+    <stopId>151</stopId>
+    <stopName_c>藍地輕鐵站</stopName_c>
+    <stopName_s>蓝地轻铁站</stopName_s>
+    <stopName_e>Lam Tei LTR Station</stopName_e>
+    <stopLocation_c>青山公路</stopLocation_c>
+    <stopLocation_s>青山公路</stopLocation_s>
+    <stopLocation_e>Castle Peak Road</stopLocation_e>
+    <lat>22.41832800</lat>
+    <lng>113.98238500</lng>
+  </Station>
+  <Station>
+    <seq>20</seq>
+    <stopId>152</stopId>
+    <stopName_c>深圳灣口岸</stopName_c>
+    <stopName_s>深圳湾口岸</stopName_s>
+    <stopName_e>Shenzhen Bay Port</stopName_e>
+    <stopLocation_c>深圳灣口岸</stopLocation_c>
+    <stopLocation_s>深圳湾口岸</stopLocation_s>
+    <stopLocation_e>Shenzhen Bay Port</stopLocation_e>
+    <lat>22.49743300</lat>
+    <lng>113.95050900</lng>
+  </Station>
+</Route>

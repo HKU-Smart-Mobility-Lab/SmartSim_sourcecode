@@ -1,0 +1,366 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Route ID="CTB_76I" Direction="I">
+  <Station>
+    <co>CTB</co>
+    <seq>1</seq>
+    <stop>002485</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>伊利沙伯體育館, 皇后大道東</name_tc>
+    <name_en>Queen Elizabeth Stadium, Queen's Road East</name_en>
+    <lat>22.274920852091</lat>
+    <long>114.17867690053</long>
+    <name_sc>伊利沙伯体育馆, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>2</seq>
+    <stop>002469</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>禮頓道, 摩理臣山道</name_tc>
+    <name_en>Leighton Road, Morrison Hill Road</name_en>
+    <lat>22.276257182091</lat>
+    <long>114.18045880053</long>
+    <name_sc>礼顿道, 摩理臣山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>3</seq>
+    <stop>002455</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>勿地臣街, 禮頓道</name_tc>
+    <name_en>Matheson Street, Leighton Road</name_en>
+    <lat>22.277006672091</lat>
+    <long>114.18180360053</long>
+    <name_sc>勿地臣街, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>4</seq>
+    <stop>002456</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>雲翠大廈, 禮頓道</name_tc>
+    <name_en>Bonaventure House, Leighton Road</name_en>
+    <lat>22.277441222091</lat>
+    <long>114.18464429053</long>
+    <name_sc>云翠大厦, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>5</seq>
+    <stop>002474</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>邊寧頓街</name_tc>
+    <name_en>Pennington Street</name_en>
+    <lat>22.278458822091</lat>
+    <long>114.18603081053</long>
+    <name_sc>边宁顿街</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>6</seq>
+    <stop>002457</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>加路連山道, 禮頓道</name_tc>
+    <name_en>Caroline Hill Road, Leighton Road</name_en>
+    <lat>22.277432082091</lat>
+    <long>114.18577553053</long>
+    <name_sc>加路连山道, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>7</seq>
+    <stop>002567</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>禮頓中心, 禮頓道</name_tc>
+    <name_en>Leighton Centre, Leighton Road</name_en>
+    <lat>22.277364802091</lat>
+    <long>114.18298954053</long>
+    <name_sc>礼顿中心, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>8</seq>
+    <stop>002458</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>紀利華木球會, 禮頓道</name_tc>
+    <name_en>Craigengower Cricket Club, Leighton Road</name_en>
+    <lat>22.276970692091</lat>
+    <long>114.18220985053</long>
+    <name_sc>纪利华木球会, 礼顿道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>9</seq>
+    <stop>002558</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>跑馬地馬場, 摩理臣山道</name_tc>
+    <name_en>Happy Valley Racecourse, Morrison Hill Road</name_en>
+    <lat>22.275441072091</lat>
+    <long>114.18030536053</long>
+    <name_sc>跑马地马场, 摩理臣山道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>10</seq>
+    <stop>002486</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>錫克廟, 皇后大道東</name_tc>
+    <name_en>Khalsa Diwan Sikh Temple, Queen's Road East</name_en>
+    <lat>22.274802192091</lat>
+    <long>114.17851714053</long>
+    <name_sc>锡克庙, 皇后大道东</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>11</seq>
+    <stop>002494</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>肇輝臺, 司徒拔道</name_tc>
+    <name_en>Shiu Fai Terrace, Stubbs Road</name_en>
+    <lat>22.270625942091</lat>
+    <long>114.17857535053</long>
+    <name_sc>肇辉台, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>12</seq>
+    <stop>002495</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>司徒拔道休憩處, 司徒拔道</name_tc>
+    <name_en>Stubbs Road Sitting-out Area, Stubbs Road</name_en>
+    <lat>22.268871652091</lat>
+    <long>114.17941913053</long>
+    <name_sc>司徒拔道休憩处, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>13</seq>
+    <stop>002496</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>東山臺, 司徒拔道</name_tc>
+    <name_en>Tung Shan Terrace, Stubbs Road</name_en>
+    <lat>22.268090162091</lat>
+    <long>114.18216103053</long>
+    <name_sc>东山台, 司徒拔道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>14</seq>
+    <stop>002541</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>大坑道, 黃泥涌峽道</name_tc>
+    <name_en>Tai Hang Road, Wong Nai Chung Gap Road</name_en>
+    <lat>22.263508692091</lat>
+    <long>114.18521560053</long>
+    <name_sc>大坑道, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>15</seq>
+    <stop>002542</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港網球中心, 黃泥涌峽道</name_tc>
+    <name_en>Hong Kong Tennis Centre, Wong Nai Chung Gap Road</name_en>
+    <lat>22.260060482091</lat>
+    <long>114.19182820053</long>
+    <name_sc>香港网球中心, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>16</seq>
+    <stop>002543</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃泥涌水塘公園, 黃泥涌峽道</name_tc>
+    <name_en>Wong Nai Chung Reservoir Park, Wong Nai Chung Gap Road</name_en>
+    <lat>22.257475342091</lat>
+    <long>114.19318927053</long>
+    <name_sc>黄泥涌水塘公园, 黄泥涌峡道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>17</seq>
+    <stop>002219</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>深水灣道, 南風道</name_tc>
+    <name_en>Deep Water Bay Road, Nam Fung Road</name_en>
+    <lat>22.253695262091</lat>
+    <long>114.18563568053</long>
+    <name_sc>深水湾道, 南风道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>18</seq>
+    <stop>002220</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>南島中學, 南風道</name_tc>
+    <name_en>South Island School, Nam Fung Road</name_en>
+    <lat>22.254248372091</lat>
+    <long>114.18092482053</long>
+    <name_sc>南岛中学, 南风道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>19</seq>
+    <stop>002217</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹坑老人服務大樓, 南風道</name_tc>
+    <name_en>Wong Chuk Hang Complex for the Elderly, Nam Fung Road</name_en>
+    <lat>22.250621152091</lat>
+    <long>114.17457698053</long>
+    <name_sc>黄竹坑老人服务大楼, 南风道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>20</seq>
+    <stop>002354</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹坑體育館, 黃竹坑道</name_tc>
+    <name_en>Wong Chuk Hang Sports Centre, Wong Chuk Hang Road</name_en>
+    <lat>22.249915342091</lat>
+    <long>114.17331087053</long>
+    <name_sc>黄竹坑体育馆, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>21</seq>
+    <stop>002355</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹坑遊樂場, 黃竹坑道</name_tc>
+    <name_en>Wong Chuk Hang Recreation Ground, Wong Chuk Hang Road</name_en>
+    <lat>22.250122902091</lat>
+    <long>114.16985106053</long>
+    <name_sc>黄竹坑游乐场, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>22</seq>
+    <stop>003451</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>黃竹坑站</name_tc>
+    <name_en>Wong Chuk Hang Station</name_en>
+    <lat>22.248175452091</lat>
+    <long>114.16834820053</long>
+    <name_sc>黄竹坑站</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>23</seq>
+    <stop>002357</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>南朗山道, 黃竹坑道</name_tc>
+    <name_en>Nam Long Shan Road, Wong Chuk Hang Road</name_en>
+    <lat>22.248327512091</lat>
+    <long>114.16606157053</long>
+    <name_sc>南朗山道, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>24</seq>
+    <stop>002358</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>勝利工廠大廈, 黃竹坑道</name_tc>
+    <name_en>Victory Factory Building, Wong Chuk Hang Road</name_en>
+    <lat>22.248392422091</lat>
+    <long>114.16314899053</long>
+    <name_sc>胜利工厂大厦, 黄竹坑道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>25</seq>
+    <stop>002160</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>逸港居, 香港仔海傍道</name_tc>
+    <name_en>Ocean Court, Aberdeen Praya Road</name_en>
+    <lat>22.247488362091</lat>
+    <long>114.15902634053</long>
+    <name_sc>逸港居, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>26</seq>
+    <stop>002161</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>香港仔海濱公園, 香港仔海傍道</name_tc>
+    <name_en>Aberdeen Promenade, Aberdeen Praya Road</name_en>
+    <lat>22.246983922091</lat>
+    <long>114.15584999053</long>
+    <name_sc>香港仔海滨公园, 香港仔海傍道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>27</seq>
+    <stop>002164</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>崇文街, 香港仔水塘道</name_tc>
+    <name_en>Tsung Man Street, Aberdeen Reservoir Road</name_en>
+    <lat>22.249666202091</lat>
+    <long>114.15592867053</long>
+    <name_sc>崇文街, 香港仔水塘道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>28</seq>
+    <stop>002165</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>漁光村白沙樓, 香港仔水塘道</name_tc>
+    <name_en>Pak Sha Lau Yue Kwong Chuen, Aberdeen Reservoir Road</name_en>
+    <lat>22.251493752091</lat>
+    <long>114.15661982053</long>
+    <name_sc>渔光村白沙楼, 香港仔水塘道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>29</seq>
+    <stop>002365</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>漁光村海鷗樓, 漁光道</name_tc>
+    <name_en>Hoy Au Lau Yue Kwong Chuen, Yue Kwong Road</name_en>
+    <lat>22.251929752091</lat>
+    <long>114.15786263053</long>
+    <name_sc>渔光村海鸥楼, 渔光道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>30</seq>
+    <stop>002366</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>扶康會康復中心, 漁光道</name_tc>
+    <name_en>Fu Hong Society Rehabilitation Centre, Yue Kwong Road</name_en>
+    <lat>22.249937652091</lat>
+    <long>114.15891285053</long>
+    <name_sc>扶康会康复中心, 渔光道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>31</seq>
+    <stop>002367</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>石排灣邨, 漁光道</name_tc>
+    <name_en>Shek Pai Wan Estate, Yue Kwong Road</name_en>
+    <lat>22.248231762091</lat>
+    <long>114.15774788053</long>
+    <name_sc>石排湾邨, 渔光道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>32</seq>
+    <stop>002368</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>漁暉苑日暉閣, 漁光道</name_tc>
+    <name_en>Yat Fai House Yue Fai Court, Yue Kwong Road</name_en>
+    <lat>22.248786452091</lat>
+    <long>114.15676886053</long>
+    <name_sc>渔晖苑日晖阁, 渔光道</name_sc>
+  </Station>
+  <Station>
+    <co>CTB</co>
+    <seq>33</seq>
+    <stop>002369</stop>
+    <data_timestamp>2023-02-14T05:00:04+08:00</data_timestamp>
+    <name_tc>石排灣</name_tc>
+    <name_en>Shek Pai Wan</name_en>
+    <lat>22.249828512091</lat>
+    <long>114.15721795053</long>
+    <name_sc>石排湾</name_sc>
+  </Station>
+</Route>
